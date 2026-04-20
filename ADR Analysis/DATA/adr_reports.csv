@@ -1,0 +1,1001 @@
+ReportID,ReportDate,ReportYear,ReporterType,Country,PatientAge,PatientGender,AgeGroup,DrugName,DrugClass,RouteOfAdmin,DosePerDay_mg,DurationOfUse_days,AdverseEvent,SOC,Seriousness,Severity,Causality,Outcome,Dechallenge,Rechallenge,Concomitant_Drugs,Hospitalised
+PV00001,2022-05-10,2022,Patient,Germany,69,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,750,15,Headache,Neurological,Non-Serious,Moderate,Possible,Recovered,Yes,Yes,2,Yes
+PV00002,2020-05-10,2020,Nurse,India,41,Male,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,500,22,Fatigue,General,Non-Serious,Mild,Possible,Unknown,Yes,Yes,1,Yes
+PV00003,2022-08-13,2022,Pharmacist,Japan,81,Male,>60,Amoxicillin,Antibiotic,Oral,500,21,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Possible,Recovered,Yes,No,0,No
+PV00004,2021-04-19,2021,Nurse,Canada,66,Male,>60,Ondansetron,Antiemetic,IV,750,59,Nausea,Gastrointestinal,Non-Serious,Mild,Certain,Unknown,No,Yes,5,Yes
+PV00005,2021-11-17,2021,Nurse,USA,79,Male,>60,Ondansetron,Antiemetic,IV,50,51,Anaphylaxis,Immunological,Serious,Mild,Unclassified,Recovering,No,No,4,No
+PV00006,2021-10-08,2021,Physician,Japan,68,Female,>60,Ondansetron,Antiemetic,IV,500,21,Vomiting,Gastrointestinal,Non-Serious,Moderate,Certain,Unknown,Yes,Not Done,5,No
+PV00007,2023-10-01,2023,Pharmacist,USA,26,Female,<30,Heparin,Anticoagulant,IV,500,53,Constipation,Gastrointestinal,Non-Serious,Mild,Probable,Recovering,Yes,Not Done,3,Yes
+PV00008,2020-02-04,2020,Pharmacist,USA,25,Male,<30,Ondansetron,Antiemetic,IV,1000,14,Bleeding,Haematological,Serious,Mild,Probable,Not Recovered,No,No,5,No
+PV00009,2021-07-19,2021,Patient,Germany,23,Male,<30,Insulin Glargine,Antidiabetic,Subcutaneous,200,42,Hepatotoxicity,Hepatic,Serious,Moderate,Certain,Not Recovered,Unknown,No,3,Yes
+PV00010,2020-07-20,2020,Nurse,Japan,51,Male,46-60,Paracetamol,Analgesic,Oral,100,36,Skin Rash,Dermatological,Non-Serious,Moderate,Unclassified,Recovered,No,Not Done,3,Yes
+PV00011,2020-10-22,2020,Physician,Canada,79,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,100,21,Anaphylaxis,Immunological,Serious,Mild,Probable,Not Recovered,No,No,1,Yes
+PV00012,2021-01-14,2021,Nurse,Japan,77,Female,>60,Amoxicillin,Antibiotic,Oral,100,45,Insomnia,Neurological,Non-Serious,Mild,Unlikely,Recovered,Unknown,No,0,Yes
+PV00013,2021-10-09,2021,Hospital,Australia,18,Male,<30,Warfarin,Anticoagulant,Oral,750,24,Dizziness,Neurological,Non-Serious,Mild,Probable,Not Recovered,Unknown,Not Done,2,No
+PV00014,2021-01-13,2021,Pharmacist,UK,50,Female,46-60,Morphine,Opioid Analgesic,IV,200,5,Insomnia,Neurological,Non-Serious,Severe,Possible,Unknown,Unknown,No,0,Yes
+PV00015,2022-07-18,2022,Pharmacist,Japan,29,Male,<30,Ondansetron,Antiemetic,IV,100,33,Vomiting,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Unknown,Yes,2,No
+PV00016,2021-12-26,2021,Patient,India,61,Female,>60,Omeprazole,PPI,Oral,500,27,Constipation,Gastrointestinal,Non-Serious,Moderate,Probable,Unknown,Unknown,Not Done,2,Yes
+PV00017,2022-10-25,2022,Patient,USA,18,Female,<30,Insulin Glargine,Antidiabetic,Subcutaneous,1000,26,Fatigue,General,Non-Serious,Mild,Probable,Recovered,No,No,1,Yes
+PV00018,2022-06-10,2022,Pharmacist,USA,59,Female,46-60,Lisinopril,ACE Inhibitor,Oral,500,13,Nausea,Gastrointestinal,Non-Serious,Mild,Unlikely,Recovering,Unknown,No,4,Yes
+PV00019,2021-04-29,2021,Hospital,India,21,Male,<30,Atorvastatin,Statin,Oral,500,23,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovered,Unknown,No,4,No
+PV00020,2023-06-20,2023,Patient,Germany,49,Female,46-60,Aspirin,Antiplatelet,Oral,1000,22,Headache,Neurological,Non-Serious,Severe,Possible,Recovered,Yes,Yes,4,Yes
+PV00021,2022-03-06,2022,Hospital,UK,23,Male,<30,Metformin,Antidiabetic,Oral,1000,28,Agranulocytosis,Haematological,Serious,Mild,Possible,Fatal,Yes,Not Done,1,No
+PV00022,2023-06-02,2023,Hospital,Japan,79,Female,>60,Amlodipine,Calcium Blocker,Oral,500,1,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Not Recovered,Yes,Not Done,0,Yes
+PV00023,2023-10-14,2023,Patient,France,20,Female,<30,Ciprofloxacin,Antibiotic,Oral,750,6,Bleeding,Haematological,Serious,Moderate,Possible,Recovered,Unknown,No,2,Yes
+PV00024,2021-10-25,2021,Physician,Germany,61,Male,>60,Amoxicillin,Antibiotic,Oral,200,15,Hypotension,Cardiovascular,Serious,Mild,Probable,Recovering,Unknown,Yes,3,Yes
+PV00025,2021-03-17,2021,Physician,Canada,79,Male,>60,Metformin,Antidiabetic,Oral,50,52,Vomiting,Gastrointestinal,Non-Serious,Mild,Possible,Not Recovered,Yes,Not Done,4,Yes
+PV00026,2023-01-09,2023,Pharmacist,France,73,Male,>60,Warfarin,Anticoagulant,Oral,500,59,Agranulocytosis,Haematological,Serious,Moderate,Possible,Recovered,Yes,No,4,No
+PV00027,2023-11-27,2023,Nurse,Canada,18,Male,<30,Amoxicillin,Antibiotic,Oral,750,2,Headache,Neurological,Non-Serious,Moderate,Possible,Recovering,No,No,3,No
+PV00028,2020-07-21,2020,Nurse,Canada,72,Male,>60,Heparin,Anticoagulant,IV,50,56,Vomiting,Gastrointestinal,Non-Serious,Mild,Possible,Recovered,Yes,Yes,3,Yes
+PV00029,2022-01-21,2022,Nurse,UK,28,Female,<30,Amoxicillin,Antibiotic,Oral,100,16,Fatigue,General,Non-Serious,Severe,Probable,Recovered,No,No,4,Yes
+PV00030,2021-10-21,2021,Hospital,USA,20,Female,<30,Heparin,Anticoagulant,IV,1000,59,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Possible,Not Recovered,Yes,Not Done,3,Yes
+PV00031,2021-05-03,2021,Nurse,France,69,Male,>60,Metformin,Antidiabetic,Oral,250,33,Hypotension,Cardiovascular,Serious,Mild,Possible,Not Recovered,Yes,No,2,Yes
+PV00032,2021-04-17,2021,Patient,France,74,Male,>60,Atorvastatin,Statin,Oral,250,50,Nephrotoxicity,Renal,Serious,Severe,Unlikely,Recovered,No,No,3,No
+PV00033,2020-12-11,2020,Physician,India,33,Female,30-45,Atorvastatin,Statin,Oral,100,48,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Recovered,Unknown,No,5,Yes
+PV00034,2021-03-28,2021,Hospital,UK,29,Female,<30,Aspirin,Antiplatelet,Oral,500,37,Insomnia,Neurological,Non-Serious,Severe,Probable,Recovered,Yes,Not Done,2,Yes
+PV00035,2020-07-26,2020,Physician,Germany,65,Male,>60,Heparin,Anticoagulant,IV,500,3,Skin Rash,Dermatological,Non-Serious,Severe,Possible,Fatal,No,Yes,3,Yes
+PV00036,2023-12-16,2023,Physician,Japan,53,Male,46-60,Paracetamol,Analgesic,Oral,500,40,Constipation,Gastrointestinal,Non-Serious,Moderate,Certain,Recovered,Unknown,Not Done,2,No
+PV00037,2022-07-02,2022,Patient,Germany,42,Male,30-45,Morphine,Opioid Analgesic,IV,750,46,Tachycardia,Cardiovascular,Serious,Moderate,Possible,Recovering,No,No,0,Yes
+PV00038,2022-03-11,2022,Physician,India,50,Female,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,200,14,Bleeding,Haematological,Serious,Mild,Possible,Recovering,No,Not Done,2,Yes
+PV00039,2021-10-01,2021,Patient,UK,34,Male,30-45,Metformin,Antidiabetic,Oral,500,33,Fatigue,General,Non-Serious,Moderate,Possible,Recovering,No,Yes,5,Yes
+PV00040,2020-02-07,2020,Hospital,Australia,47,Male,46-60,Ibuprofen,NSAID,Oral,250,38,Bleeding,Haematological,Serious,Mild,Unlikely,Recovering,Unknown,Not Done,1,Yes
+PV00041,2022-03-08,2022,Physician,UK,38,Female,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,750,33,Fatigue,General,Non-Serious,Moderate,Possible,Recovered,No,Yes,4,Yes
+PV00042,2021-10-20,2021,Patient,Germany,65,Male,>60,Ciprofloxacin,Antibiotic,Oral,200,4,Fatigue,General,Non-Serious,Mild,Possible,Recovered,Unknown,No,3,Yes
+PV00043,2021-04-21,2021,Physician,USA,47,Female,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,200,46,Tachycardia,Cardiovascular,Serious,Severe,Probable,Recovered,Unknown,No,4,No
+PV00044,2020-06-29,2020,Pharmacist,Australia,63,Female,>60,Aspirin,Antiplatelet,Oral,1000,31,Nausea,Gastrointestinal,Non-Serious,Severe,Unlikely,Recovered,Yes,Not Done,4,No
+PV00045,2023-03-30,2023,Physician,UK,49,Male,46-60,Amlodipine,Calcium Blocker,Oral,50,3,QT Prolongation,Cardiovascular,Serious,Mild,Possible,Unknown,Unknown,Yes,1,No
+PV00046,2021-11-16,2021,Pharmacist,India,84,Male,>60,Paracetamol,Analgesic,Oral,250,24,Fatigue,General,Non-Serious,Mild,Possible,Recovered,No,No,2,Yes
+PV00047,2022-02-23,2022,Pharmacist,USA,19,Male,<30,Morphine,Opioid Analgesic,IV,750,40,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovered,No,Not Done,4,No
+PV00048,2022-01-28,2022,Pharmacist,UK,59,Male,46-60,Paracetamol,Analgesic,Oral,1000,26,Dizziness,Neurological,Non-Serious,Severe,Unlikely,Unknown,No,Yes,1,Yes
+PV00049,2020-02-05,2020,Pharmacist,Australia,24,Female,<30,Ciprofloxacin,Antibiotic,Oral,1000,45,Anaphylaxis,Immunological,Serious,Mild,Certain,Recovered,Yes,Not Done,5,Yes
+PV00050,2023-01-20,2023,Pharmacist,France,32,Female,30-45,Omeprazole,PPI,Oral,100,34,Vomiting,Gastrointestinal,Non-Serious,Mild,Possible,Recovered,No,No,0,Yes
+PV00051,2021-07-28,2021,Patient,Australia,75,Male,>60,Amoxicillin,Antibiotic,Oral,250,22,Nausea,Gastrointestinal,Non-Serious,Moderate,Certain,Recovered,Yes,No,5,No
+PV00052,2022-12-13,2022,Hospital,Canada,32,Female,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,750,43,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Possible,Not Recovered,Yes,Yes,3,No
+PV00053,2023-01-31,2023,Physician,Japan,22,Female,<30,Atorvastatin,Statin,Oral,50,4,Insomnia,Neurological,Non-Serious,Severe,Probable,Recovered,No,Not Done,2,No
+PV00054,2022-07-24,2022,Hospital,Germany,72,Male,>60,Omeprazole,PPI,Oral,250,52,Constipation,Gastrointestinal,Non-Serious,Mild,Unclassified,Not Recovered,No,Yes,2,No
+PV00055,2020-04-29,2020,Nurse,USA,34,Male,30-45,Aspirin,Antiplatelet,Oral,200,19,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Certain,Recovered,Unknown,No,4,No
+PV00056,2022-03-01,2022,Patient,Japan,79,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,500,9,Headache,Neurological,Non-Serious,Moderate,Certain,Unknown,No,No,1,No
+PV00057,2021-05-02,2021,Nurse,UK,65,Male,>60,Amlodipine,Calcium Blocker,Oral,250,45,Dizziness,Neurological,Non-Serious,Mild,Unclassified,Not Recovered,Unknown,Not Done,4,No
+PV00058,2022-05-10,2022,Patient,Germany,39,Male,30-45,Omeprazole,PPI,Oral,200,55,Fatigue,General,Non-Serious,Mild,Possible,Recovered,No,Not Done,5,No
+PV00059,2023-08-01,2023,Pharmacist,France,74,Female,>60,Lisinopril,ACE Inhibitor,Oral,750,14,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Certain,Recovered,Unknown,Yes,5,Yes
+PV00060,2020-08-05,2020,Pharmacist,Australia,33,Female,30-45,Warfarin,Anticoagulant,Oral,50,26,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Possible,Recovered,Yes,Yes,5,Yes
+PV00061,2021-06-05,2021,Hospital,USA,40,Male,30-45,Aspirin,Antiplatelet,Oral,250,54,Vomiting,Gastrointestinal,Non-Serious,Moderate,Certain,Recovered,No,No,1,Yes
+PV00062,2021-03-17,2021,Pharmacist,UK,36,Female,30-45,Ciprofloxacin,Antibiotic,Oral,250,32,Nephrotoxicity,Renal,Serious,Severe,Possible,Recovered,Unknown,Not Done,1,Yes
+PV00063,2022-05-01,2022,Pharmacist,France,49,Female,46-60,Morphine,Opioid Analgesic,IV,100,24,Headache,Neurological,Non-Serious,Moderate,Possible,Recovered,Yes,Not Done,4,Yes
+PV00064,2023-12-21,2023,Nurse,Canada,68,Female,>60,Morphine,Opioid Analgesic,IV,100,37,Headache,Neurological,Non-Serious,Moderate,Unlikely,Recovering,No,Not Done,2,No
+PV00065,2020-10-11,2020,Nurse,France,61,Female,>60,Heparin,Anticoagulant,IV,100,13,Fatigue,General,Non-Serious,Mild,Probable,Recovered,No,Yes,1,No
+PV00066,2021-12-27,2021,Pharmacist,Australia,52,Female,46-60,Ondansetron,Antiemetic,IV,750,17,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Probable,Recovering,No,Yes,5,No
+PV00067,2020-04-24,2020,Hospital,USA,51,Female,46-60,Amoxicillin,Antibiotic,Oral,200,41,Tachycardia,Cardiovascular,Serious,Moderate,Possible,Recovered,Yes,Yes,2,Yes
+PV00068,2023-10-31,2023,Nurse,Japan,46,Male,46-60,Omeprazole,PPI,Oral,50,36,Dizziness,Neurological,Non-Serious,Moderate,Unclassified,Recovering,No,Not Done,4,No
+PV00069,2020-07-10,2020,Nurse,Japan,41,Male,30-45,Omeprazole,PPI,Oral,1000,35,Vomiting,Gastrointestinal,Non-Serious,Severe,Possible,Recovered,Unknown,Not Done,5,Yes
+PV00070,2023-10-24,2023,Physician,Canada,54,Female,46-60,Heparin,Anticoagulant,IV,250,55,Insomnia,Neurological,Non-Serious,Moderate,Unlikely,Recovered,No,No,0,No
+PV00071,2021-08-18,2021,Pharmacist,Australia,79,Male,>60,Amlodipine,Calcium Blocker,Oral,250,48,Fatigue,General,Non-Serious,Mild,Probable,Recovered,No,No,3,Yes
+PV00072,2021-03-20,2021,Pharmacist,France,29,Female,<30,Omeprazole,PPI,Oral,750,41,Anaphylaxis,Immunological,Serious,Severe,Probable,Unknown,Yes,Not Done,3,Yes
+PV00073,2022-06-03,2022,Nurse,UK,33,Male,30-45,Morphine,Opioid Analgesic,IV,50,5,Nephrotoxicity,Renal,Serious,Mild,Probable,Recovering,No,Yes,3,Yes
+PV00074,2023-03-20,2023,Nurse,Canada,70,Female,>60,Warfarin,Anticoagulant,Oral,100,16,Nephrotoxicity,Renal,Serious,Moderate,Certain,Recovering,No,No,5,No
+PV00075,2023-04-01,2023,Physician,France,22,Female,<30,Ondansetron,Antiemetic,IV,1000,23,QT Prolongation,Cardiovascular,Serious,Moderate,Possible,Unknown,Yes,Not Done,0,Yes
+PV00076,2021-05-06,2021,Physician,India,75,Male,>60,Ibuprofen,NSAID,Oral,1000,17,Hypotension,Cardiovascular,Serious,Mild,Certain,Not Recovered,Yes,Yes,1,Yes
+PV00077,2022-08-03,2022,Nurse,USA,26,Male,<30,Paracetamol,Analgesic,Oral,100,27,Dizziness,Neurological,Non-Serious,Moderate,Certain,Recovered,Unknown,Yes,2,No
+PV00078,2023-10-20,2023,Hospital,USA,25,Female,<30,Ciprofloxacin,Antibiotic,Oral,100,1,Tachycardia,Cardiovascular,Serious,Severe,Probable,Unknown,Yes,No,4,Yes
+PV00079,2022-12-29,2022,Nurse,Japan,21,Female,<30,Paracetamol,Analgesic,Oral,500,31,Nausea,Gastrointestinal,Non-Serious,Moderate,Probable,Not Recovered,Unknown,Yes,1,Yes
+PV00080,2020-02-08,2020,Patient,USA,36,Male,30-45,Paracetamol,Analgesic,Oral,750,3,Hypotension,Cardiovascular,Serious,Mild,Possible,Recovering,Unknown,Yes,3,No
+PV00081,2022-06-13,2022,Hospital,Canada,78,Female,>60,Amlodipine,Calcium Blocker,Oral,50,41,QT Prolongation,Cardiovascular,Serious,Moderate,Possible,Recovered,Yes,No,0,No
+PV00082,2023-10-24,2023,Nurse,UK,80,Female,>60,Metformin,Antidiabetic,Oral,750,25,QT Prolongation,Cardiovascular,Serious,Severe,Probable,Unknown,No,Yes,3,No
+PV00083,2021-11-02,2021,Nurse,Australia,62,Female,>60,Paracetamol,Analgesic,Oral,250,45,Fatigue,General,Non-Serious,Mild,Unlikely,Recovering,No,Yes,2,Yes
+PV00084,2023-06-04,2023,Nurse,Japan,53,Male,46-60,Warfarin,Anticoagulant,Oral,1000,19,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Possible,Recovering,No,Yes,5,No
+PV00085,2023-12-09,2023,Pharmacist,Canada,32,Male,30-45,Heparin,Anticoagulant,IV,250,1,Anaphylaxis,Immunological,Serious,Moderate,Possible,Unknown,No,No,0,No
+PV00086,2023-09-15,2023,Physician,Germany,29,Female,<30,Morphine,Opioid Analgesic,IV,500,32,Constipation,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Yes,Yes,4,No
+PV00087,2023-02-19,2023,Nurse,France,25,Male,<30,Lisinopril,ACE Inhibitor,Oral,750,28,Fatigue,General,Non-Serious,Moderate,Probable,Recovered,No,Yes,3,Yes
+PV00088,2022-01-09,2022,Pharmacist,Australia,58,Female,46-60,Warfarin,Anticoagulant,Oral,750,27,Hypotension,Cardiovascular,Serious,Moderate,Possible,Recovered,Unknown,Not Done,3,No
+PV00089,2022-06-27,2022,Hospital,Canada,46,Female,46-60,Lisinopril,ACE Inhibitor,Oral,250,46,Fatigue,General,Non-Serious,Mild,Unclassified,Recovered,No,Not Done,4,No
+PV00090,2021-03-25,2021,Physician,Germany,64,Female,>60,Warfarin,Anticoagulant,Oral,100,10,Bleeding,Haematological,Serious,Severe,Unlikely,Recovered,No,Yes,0,Yes
+PV00091,2020-05-25,2020,Hospital,Australia,82,Female,>60,Amoxicillin,Antibiotic,Oral,200,32,Pruritus,Dermatological,Non-Serious,Severe,Probable,Not Recovered,Yes,Yes,0,No
+PV00092,2022-03-05,2022,Physician,UK,76,Male,>60,Amoxicillin,Antibiotic,Oral,200,49,Hepatotoxicity,Hepatic,Serious,Severe,Possible,Recovered,No,Yes,0,Yes
+PV00093,2022-04-02,2022,Nurse,USA,38,Male,30-45,Amlodipine,Calcium Blocker,Oral,750,6,Bleeding,Haematological,Serious,Moderate,Possible,Not Recovered,Yes,Not Done,2,No
+PV00094,2022-11-12,2022,Pharmacist,India,70,Female,>60,Lisinopril,ACE Inhibitor,Oral,200,37,Agranulocytosis,Haematological,Serious,Moderate,Unlikely,Recovered,No,No,4,Yes
+PV00095,2020-02-20,2020,Physician,India,18,Female,<30,Heparin,Anticoagulant,IV,250,45,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Probable,Recovering,Yes,Yes,1,No
+PV00096,2020-06-02,2020,Nurse,Germany,56,Male,46-60,Metformin,Antidiabetic,Oral,500,58,Hypotension,Cardiovascular,Serious,Moderate,Unlikely,Recovering,Unknown,No,3,No
+PV00097,2022-12-13,2022,Hospital,Japan,82,Female,>60,Morphine,Opioid Analgesic,IV,1000,44,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Unlikely,Recovered,No,Not Done,4,Yes
+PV00098,2021-07-31,2021,Pharmacist,Australia,31,Male,30-45,Paracetamol,Analgesic,Oral,750,11,Headache,Neurological,Non-Serious,Mild,Probable,Recovered,Unknown,Yes,5,Yes
+PV00099,2020-04-07,2020,Physician,Japan,67,Male,>60,Amoxicillin,Antibiotic,Oral,100,18,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Unknown,No,Not Done,3,No
+PV00100,2022-09-10,2022,Patient,France,55,Male,46-60,Warfarin,Anticoagulant,Oral,200,15,Vomiting,Gastrointestinal,Non-Serious,Mild,Possible,Fatal,Yes,Not Done,4,Yes
+PV00101,2022-06-18,2022,Physician,Germany,46,Male,46-60,Morphine,Opioid Analgesic,IV,250,10,Tachycardia,Cardiovascular,Serious,Severe,Possible,Recovered,Unknown,Yes,4,No
+PV00102,2020-02-22,2020,Pharmacist,Australia,51,Male,46-60,Heparin,Anticoagulant,IV,50,2,Dizziness,Neurological,Non-Serious,Mild,Possible,Recovered,Unknown,Not Done,2,No
+PV00103,2023-04-21,2023,Patient,Japan,40,Female,30-45,Lisinopril,ACE Inhibitor,Oral,750,16,Headache,Neurological,Non-Serious,Mild,Probable,Recovering,No,Not Done,3,No
+PV00104,2020-10-07,2020,Patient,Australia,73,Male,>60,Lisinopril,ACE Inhibitor,Oral,250,3,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Possible,Unknown,Yes,Yes,4,Yes
+PV00105,2023-11-27,2023,Patient,India,68,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,1000,21,Insomnia,Neurological,Non-Serious,Mild,Probable,Recovered,Yes,No,4,No
+PV00106,2021-10-06,2021,Nurse,France,18,Male,<30,Morphine,Opioid Analgesic,IV,500,41,Tachycardia,Cardiovascular,Serious,Mild,Unlikely,Recovered,Yes,No,1,No
+PV00107,2023-01-01,2023,Physician,UK,62,Female,>60,Omeprazole,PPI,Oral,750,26,Anaphylaxis,Immunological,Serious,Moderate,Possible,Recovered,No,No,5,No
+PV00108,2020-02-17,2020,Physician,Canada,80,Male,>60,Warfarin,Anticoagulant,Oral,250,17,Nephrotoxicity,Renal,Serious,Mild,Unlikely,Not Recovered,No,No,4,Yes
+PV00109,2021-12-19,2021,Hospital,France,69,Male,>60,Ondansetron,Antiemetic,IV,750,47,Nephrotoxicity,Renal,Serious,Mild,Possible,Recovering,No,Yes,5,Yes
+PV00110,2020-12-30,2020,Nurse,India,19,Female,<30,Amlodipine,Calcium Blocker,Oral,750,26,Hepatotoxicity,Hepatic,Serious,Mild,Probable,Not Recovered,Yes,No,5,Yes
+PV00111,2022-03-16,2022,Nurse,USA,35,Female,30-45,Morphine,Opioid Analgesic,IV,750,35,Bleeding,Haematological,Serious,Mild,Probable,Not Recovered,Yes,Not Done,3,Yes
+PV00112,2023-07-20,2023,Physician,Japan,56,Female,46-60,Ciprofloxacin,Antibiotic,Oral,500,39,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Recovered,Yes,Yes,4,Yes
+PV00113,2023-11-18,2023,Patient,Australia,42,Male,30-45,Lisinopril,ACE Inhibitor,Oral,250,3,Headache,Neurological,Non-Serious,Moderate,Possible,Recovering,No,No,5,No
+PV00114,2021-09-14,2021,Pharmacist,UK,51,Male,46-60,Amoxicillin,Antibiotic,Oral,250,8,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Possible,Recovered,Yes,No,4,No
+PV00115,2021-11-22,2021,Physician,Australia,23,Female,<30,Ibuprofen,NSAID,Oral,1000,26,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Probable,Recovering,Unknown,No,5,No
+PV00116,2021-10-23,2021,Nurse,Canada,50,Female,46-60,Heparin,Anticoagulant,IV,500,21,Dizziness,Neurological,Non-Serious,Mild,Probable,Recovered,No,Not Done,2,No
+PV00117,2020-12-15,2020,Pharmacist,Japan,79,Male,>60,Lisinopril,ACE Inhibitor,Oral,750,31,Anaphylaxis,Immunological,Serious,Mild,Unlikely,Recovered,Yes,No,4,Yes
+PV00118,2022-07-08,2022,Pharmacist,France,53,Female,46-60,Ibuprofen,NSAID,Oral,250,31,Agranulocytosis,Haematological,Serious,Severe,Possible,Unknown,Yes,Yes,5,No
+PV00119,2021-07-27,2021,Hospital,France,68,Female,>60,Heparin,Anticoagulant,IV,50,57,Headache,Neurological,Non-Serious,Moderate,Possible,Recovering,Yes,Not Done,4,Yes
+PV00120,2020-11-21,2020,Patient,Canada,61,Male,>60,Omeprazole,PPI,Oral,250,26,Dizziness,Neurological,Non-Serious,Mild,Possible,Recovering,Unknown,Not Done,0,No
+PV00121,2021-07-12,2021,Hospital,Japan,29,Female,<30,Insulin Glargine,Antidiabetic,Subcutaneous,1000,1,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Probable,Recovering,No,Not Done,2,No
+PV00122,2022-06-20,2022,Physician,Germany,20,Male,<30,Heparin,Anticoagulant,IV,500,50,Fatigue,General,Non-Serious,Moderate,Possible,Recovering,Unknown,Not Done,1,No
+PV00123,2023-04-06,2023,Physician,France,30,Female,30-45,Amoxicillin,Antibiotic,Oral,50,2,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Yes,Not Done,0,No
+PV00124,2023-12-13,2023,Physician,Australia,32,Male,30-45,Morphine,Opioid Analgesic,IV,200,30,Nausea,Gastrointestinal,Non-Serious,Mild,Unlikely,Not Recovered,No,No,1,No
+PV00125,2021-08-10,2021,Pharmacist,UK,26,Female,<30,Atorvastatin,Statin,Oral,500,35,Hypotension,Cardiovascular,Serious,Mild,Possible,Recovering,Yes,Yes,4,No
+PV00126,2022-05-22,2022,Pharmacist,Germany,28,Female,<30,Paracetamol,Analgesic,Oral,500,37,Hypotension,Cardiovascular,Serious,Mild,Probable,Recovered,No,Not Done,4,No
+PV00127,2021-07-27,2021,Nurse,Australia,43,Male,30-45,Lisinopril,ACE Inhibitor,Oral,1000,4,Tachycardia,Cardiovascular,Serious,Mild,Possible,Recovering,Unknown,Not Done,5,Yes
+PV00128,2021-02-25,2021,Patient,Japan,49,Female,46-60,Metformin,Antidiabetic,Oral,500,33,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Possible,Recovered,Unknown,No,0,No
+PV00129,2022-03-31,2022,Nurse,USA,83,Male,>60,Heparin,Anticoagulant,IV,250,40,Bleeding,Haematological,Serious,Mild,Possible,Recovered,Yes,No,2,No
+PV00130,2023-04-17,2023,Nurse,Australia,24,Female,<30,Paracetamol,Analgesic,Oral,50,8,Bleeding,Haematological,Serious,Moderate,Probable,Fatal,Yes,Not Done,0,Yes
+PV00131,2021-02-23,2021,Patient,Germany,44,Female,30-45,Morphine,Opioid Analgesic,IV,1000,29,Constipation,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Unknown,No,0,Yes
+PV00132,2021-05-31,2021,Pharmacist,USA,83,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,750,59,Pruritus,Dermatological,Non-Serious,Moderate,Probable,Recovering,Unknown,Not Done,3,Yes
+PV00133,2020-01-15,2020,Patient,UK,69,Male,>60,Warfarin,Anticoagulant,Oral,500,29,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Possible,Recovered,Yes,No,4,No
+PV00134,2023-12-05,2023,Pharmacist,Canada,19,Male,<30,Ciprofloxacin,Antibiotic,Oral,100,31,QT Prolongation,Cardiovascular,Serious,Moderate,Possible,Not Recovered,Unknown,Not Done,2,No
+PV00135,2020-01-11,2020,Nurse,Australia,37,Female,30-45,Heparin,Anticoagulant,IV,1000,10,Skin Rash,Dermatological,Non-Serious,Mild,Probable,Recovered,Unknown,No,1,Yes
+PV00136,2020-12-28,2020,Pharmacist,Japan,63,Male,>60,Lisinopril,ACE Inhibitor,Oral,1000,12,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Probable,Recovered,Unknown,No,0,Yes
+PV00137,2021-11-13,2021,Hospital,USA,77,Male,>60,Ondansetron,Antiemetic,IV,200,12,Nephrotoxicity,Renal,Serious,Mild,Unclassified,Not Recovered,No,No,4,No
+PV00138,2023-11-02,2023,Pharmacist,France,48,Female,46-60,Paracetamol,Analgesic,Oral,50,9,Nephrotoxicity,Renal,Serious,Moderate,Possible,Unknown,Yes,Not Done,5,No
+PV00139,2023-12-01,2023,Physician,France,28,Male,<30,Morphine,Opioid Analgesic,IV,750,1,Constipation,Gastrointestinal,Non-Serious,Mild,Unclassified,Not Recovered,Unknown,No,5,No
+PV00140,2022-10-21,2022,Patient,France,74,Male,>60,Metformin,Antidiabetic,Oral,50,54,Dizziness,Neurological,Non-Serious,Moderate,Possible,Recovered,Yes,Yes,0,Yes
+PV00141,2023-03-06,2023,Nurse,Canada,70,Male,>60,Morphine,Opioid Analgesic,IV,250,10,Fatigue,General,Non-Serious,Severe,Certain,Recovered,Unknown,Not Done,3,No
+PV00142,2020-03-15,2020,Physician,France,42,Female,30-45,Paracetamol,Analgesic,Oral,750,38,Dizziness,Neurological,Non-Serious,Mild,Probable,Not Recovered,Unknown,No,0,No
+PV00143,2022-08-12,2022,Nurse,Germany,60,Male,46-60,Aspirin,Antiplatelet,Oral,250,44,Hepatotoxicity,Hepatic,Serious,Severe,Probable,Recovering,No,Yes,3,No
+PV00144,2020-06-25,2020,Patient,Germany,50,Male,46-60,Amlodipine,Calcium Blocker,Oral,250,29,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovered,Yes,No,4,Yes
+PV00145,2022-08-24,2022,Patient,Germany,66,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,50,17,Pruritus,Dermatological,Non-Serious,Severe,Probable,Recovered,Yes,Not Done,3,Yes
+PV00146,2023-10-15,2023,Pharmacist,Germany,80,Male,>60,Metformin,Antidiabetic,Oral,500,49,Fatigue,General,Non-Serious,Mild,Probable,Recovered,No,Yes,2,Yes
+PV00147,2021-12-23,2021,Patient,UK,73,Male,>60,Warfarin,Anticoagulant,Oral,500,32,Dizziness,Neurological,Non-Serious,Moderate,Possible,Recovered,Yes,Not Done,2,Yes
+PV00148,2022-02-07,2022,Pharmacist,Canada,35,Female,30-45,Atorvastatin,Statin,Oral,1000,14,Nausea,Gastrointestinal,Non-Serious,Moderate,Possible,Recovering,Yes,Yes,0,No
+PV00149,2022-08-04,2022,Physician,USA,55,Female,46-60,Aspirin,Antiplatelet,Oral,500,4,Dizziness,Neurological,Non-Serious,Mild,Unlikely,Unknown,No,No,1,No
+PV00150,2023-11-04,2023,Hospital,Germany,51,Male,46-60,Amlodipine,Calcium Blocker,Oral,250,33,Insomnia,Neurological,Non-Serious,Mild,Probable,Not Recovered,Unknown,Yes,4,No
+PV00151,2022-04-12,2022,Nurse,Japan,25,Male,<30,Lisinopril,ACE Inhibitor,Oral,250,57,Nausea,Gastrointestinal,Non-Serious,Mild,Probable,Recovering,Unknown,Yes,4,No
+PV00152,2022-01-30,2022,Patient,UK,71,Male,>60,Ciprofloxacin,Antibiotic,Oral,50,47,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Unlikely,Recovering,Yes,Yes,1,No
+PV00153,2020-04-05,2020,Hospital,Australia,52,Female,46-60,Paracetamol,Analgesic,Oral,250,24,Insomnia,Neurological,Non-Serious,Moderate,Unlikely,Not Recovered,No,Not Done,3,No
+PV00154,2020-06-30,2020,Nurse,Germany,54,Male,46-60,Metformin,Antidiabetic,Oral,250,21,Headache,Neurological,Non-Serious,Moderate,Probable,Recovered,No,No,1,No
+PV00155,2020-05-30,2020,Nurse,Canada,24,Male,<30,Omeprazole,PPI,Oral,200,21,QT Prolongation,Cardiovascular,Serious,Mild,Probable,Recovering,Unknown,No,3,No
+PV00156,2022-03-25,2022,Physician,USA,19,Male,<30,Atorvastatin,Statin,Oral,50,5,Agranulocytosis,Haematological,Serious,Mild,Probable,Recovered,No,Yes,3,No
+PV00157,2020-09-17,2020,Hospital,Canada,37,Male,30-45,Ondansetron,Antiemetic,IV,500,37,Dizziness,Neurological,Non-Serious,Moderate,Possible,Recovered,Unknown,Yes,3,No
+PV00158,2021-08-15,2021,Hospital,Australia,41,Male,30-45,Ibuprofen,NSAID,Oral,200,10,QT Prolongation,Cardiovascular,Serious,Moderate,Unclassified,Recovering,No,Yes,0,Yes
+PV00159,2021-06-04,2021,Physician,Canada,31,Male,30-45,Atorvastatin,Statin,Oral,1000,40,Agranulocytosis,Haematological,Serious,Moderate,Possible,Recovered,Unknown,No,5,Yes
+PV00160,2021-10-27,2021,Nurse,India,21,Male,<30,Ondansetron,Antiemetic,IV,1000,58,Tachycardia,Cardiovascular,Serious,Severe,Possible,Recovering,Unknown,Not Done,5,No
+PV00161,2020-05-07,2020,Patient,Canada,35,Female,30-45,Aspirin,Antiplatelet,Oral,750,21,Skin Rash,Dermatological,Non-Serious,Severe,Possible,Recovered,No,Yes,4,Yes
+PV00162,2022-09-24,2022,Pharmacist,India,42,Female,30-45,Heparin,Anticoagulant,IV,50,58,Dizziness,Neurological,Non-Serious,Moderate,Probable,Recovered,Yes,Not Done,2,Yes
+PV00163,2023-08-03,2023,Pharmacist,Canada,74,Female,>60,Omeprazole,PPI,Oral,200,6,QT Prolongation,Cardiovascular,Serious,Moderate,Probable,Recovering,No,Not Done,4,No
+PV00164,2023-11-25,2023,Pharmacist,UK,27,Male,<30,Ondansetron,Antiemetic,IV,50,26,Insomnia,Neurological,Non-Serious,Moderate,Unlikely,Recovered,Unknown,Yes,1,Yes
+PV00165,2023-10-18,2023,Hospital,France,71,Female,>60,Warfarin,Anticoagulant,Oral,250,1,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Possible,Recovered,No,No,4,Yes
+PV00166,2023-08-12,2023,Nurse,USA,28,Male,<30,Ondansetron,Antiemetic,IV,200,11,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Possible,Recovered,No,Not Done,2,No
+PV00167,2020-04-07,2020,Nurse,India,71,Male,>60,Amlodipine,Calcium Blocker,Oral,100,55,Bleeding,Haematological,Serious,Moderate,Unclassified,Not Recovered,Yes,Yes,0,No
+PV00168,2022-01-20,2022,Patient,USA,53,Female,46-60,Amoxicillin,Antibiotic,Oral,200,20,Dizziness,Neurological,Non-Serious,Mild,Unlikely,Not Recovered,Yes,No,2,No
+PV00169,2020-03-13,2020,Pharmacist,Canada,43,Female,30-45,Atorvastatin,Statin,Oral,500,9,Dizziness,Neurological,Non-Serious,Mild,Possible,Not Recovered,Yes,No,1,Yes
+PV00170,2022-11-28,2022,Patient,Japan,42,Female,30-45,Omeprazole,PPI,Oral,50,35,Nausea,Gastrointestinal,Non-Serious,Severe,Unlikely,Recovering,Unknown,No,5,No
+PV00171,2020-10-01,2020,Patient,UK,29,Female,<30,Warfarin,Anticoagulant,Oral,50,37,Headache,Neurological,Non-Serious,Mild,Unclassified,Recovered,Unknown,No,1,No
+PV00172,2020-01-12,2020,Nurse,Japan,74,Male,>60,Metformin,Antidiabetic,Oral,100,16,QT Prolongation,Cardiovascular,Serious,Severe,Possible,Not Recovered,Unknown,Yes,4,No
+PV00173,2021-04-10,2021,Patient,UK,42,Female,30-45,Heparin,Anticoagulant,IV,100,25,Bleeding,Haematological,Serious,Moderate,Possible,Recovered,Yes,Not Done,1,Yes
+PV00174,2023-08-04,2023,Patient,Canada,64,Male,>60,Amlodipine,Calcium Blocker,Oral,1000,10,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Unclassified,Recovering,Unknown,Not Done,5,Yes
+PV00175,2020-11-30,2020,Pharmacist,UK,24,Male,<30,Amoxicillin,Antibiotic,Oral,200,53,Headache,Neurological,Non-Serious,Moderate,Probable,Recovered,Unknown,Yes,2,Yes
+PV00176,2022-09-21,2022,Hospital,France,56,Female,46-60,Atorvastatin,Statin,Oral,1000,18,Agranulocytosis,Haematological,Serious,Moderate,Possible,Recovering,Unknown,Not Done,2,No
+PV00177,2023-01-26,2023,Physician,France,77,Male,>60,Heparin,Anticoagulant,IV,250,3,Anaphylaxis,Immunological,Serious,Moderate,Probable,Not Recovered,No,Not Done,3,No
+PV00178,2021-05-11,2021,Hospital,USA,56,Male,46-60,Ondansetron,Antiemetic,IV,200,4,Tachycardia,Cardiovascular,Serious,Moderate,Probable,Recovering,No,No,4,No
+PV00179,2023-02-05,2023,Patient,USA,59,Female,46-60,Aspirin,Antiplatelet,Oral,1000,2,Vomiting,Gastrointestinal,Non-Serious,Mild,Unlikely,Recovered,Unknown,Yes,4,No
+PV00180,2023-07-21,2023,Hospital,Germany,30,Male,30-45,Lisinopril,ACE Inhibitor,Oral,250,32,Insomnia,Neurological,Non-Serious,Severe,Certain,Recovered,No,Not Done,4,No
+PV00181,2021-04-21,2021,Physician,Canada,79,Male,>60,Amlodipine,Calcium Blocker,Oral,250,53,Dizziness,Neurological,Non-Serious,Moderate,Possible,Recovered,Unknown,Yes,0,Yes
+PV00182,2022-07-14,2022,Hospital,UK,27,Female,<30,Aspirin,Antiplatelet,Oral,250,25,Hypotension,Cardiovascular,Serious,Mild,Possible,Not Recovered,No,No,0,No
+PV00183,2023-12-23,2023,Hospital,India,20,Female,<30,Omeprazole,PPI,Oral,750,14,QT Prolongation,Cardiovascular,Serious,Mild,Unlikely,Not Recovered,Unknown,Not Done,4,No
+PV00184,2021-03-07,2021,Nurse,Australia,42,Male,30-45,Metformin,Antidiabetic,Oral,500,1,Anaphylaxis,Immunological,Serious,Severe,Certain,Recovered,No,Not Done,0,Yes
+PV00185,2020-07-05,2020,Patient,Japan,29,Male,<30,Ibuprofen,NSAID,Oral,200,58,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Probable,Recovering,Yes,Not Done,5,Yes
+PV00186,2022-12-21,2022,Patient,UK,28,Female,<30,Warfarin,Anticoagulant,Oral,750,13,Fatigue,General,Non-Serious,Severe,Possible,Recovered,Unknown,Not Done,3,Yes
+PV00187,2023-08-26,2023,Patient,Australia,80,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,50,53,QT Prolongation,Cardiovascular,Serious,Severe,Probable,Recovered,Yes,Yes,0,No
+PV00188,2022-01-22,2022,Pharmacist,UK,58,Male,46-60,Ondansetron,Antiemetic,IV,100,58,Agranulocytosis,Haematological,Serious,Moderate,Probable,Recovered,Yes,No,0,Yes
+PV00189,2023-01-27,2023,Patient,UK,26,Male,<30,Amlodipine,Calcium Blocker,Oral,750,20,Fatigue,General,Non-Serious,Severe,Probable,Recovered,Unknown,No,1,Yes
+PV00190,2023-03-14,2023,Nurse,India,79,Male,>60,Atorvastatin,Statin,Oral,750,24,Skin Rash,Dermatological,Non-Serious,Severe,Possible,Recovering,No,No,4,Yes
+PV00191,2023-10-12,2023,Nurse,Germany,31,Female,30-45,Lisinopril,ACE Inhibitor,Oral,1000,34,Constipation,Gastrointestinal,Non-Serious,Moderate,Probable,Recovered,Unknown,Yes,4,No
+PV00192,2023-05-03,2023,Hospital,France,26,Male,<30,Ondansetron,Antiemetic,IV,200,25,Agranulocytosis,Haematological,Serious,Severe,Certain,Recovered,No,No,0,No
+PV00193,2023-11-19,2023,Pharmacist,UK,22,Female,<30,Amlodipine,Calcium Blocker,Oral,100,59,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Probable,Recovered,No,Yes,2,No
+PV00194,2023-04-14,2023,Hospital,USA,22,Male,<30,Heparin,Anticoagulant,IV,750,26,Hepatotoxicity,Hepatic,Serious,Moderate,Unclassified,Recovered,No,Yes,3,Yes
+PV00195,2023-08-17,2023,Nurse,USA,57,Male,46-60,Warfarin,Anticoagulant,Oral,1000,32,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Unclassified,Recovering,Yes,No,1,No
+PV00196,2023-08-05,2023,Nurse,Canada,57,Female,46-60,Morphine,Opioid Analgesic,IV,50,6,Nausea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Recovered,Yes,No,2,Yes
+PV00197,2022-03-26,2022,Physician,Canada,76,Male,>60,Ibuprofen,NSAID,Oral,200,41,Hypotension,Cardiovascular,Serious,Mild,Probable,Unknown,Yes,Yes,3,Yes
+PV00198,2021-02-25,2021,Nurse,France,80,Male,>60,Warfarin,Anticoagulant,Oral,1000,7,Agranulocytosis,Haematological,Serious,Severe,Unclassified,Recovering,Unknown,Yes,1,Yes
+PV00199,2021-11-02,2021,Pharmacist,Japan,27,Male,<30,Aspirin,Antiplatelet,Oral,1000,43,Tachycardia,Cardiovascular,Serious,Mild,Unclassified,Recovered,Yes,No,1,Yes
+PV00200,2020-10-21,2020,Nurse,France,29,Male,<30,Warfarin,Anticoagulant,Oral,100,2,Headache,Neurological,Non-Serious,Mild,Possible,Unknown,Yes,Yes,0,No
+PV00201,2021-03-23,2021,Hospital,Germany,77,Male,>60,Paracetamol,Analgesic,Oral,750,24,Fatigue,General,Non-Serious,Severe,Probable,Recovered,Unknown,Yes,1,No
+PV00202,2023-12-06,2023,Hospital,Japan,80,Female,>60,Omeprazole,PPI,Oral,100,15,Nausea,Gastrointestinal,Non-Serious,Severe,Probable,Unknown,Yes,Not Done,3,Yes
+PV00203,2022-11-06,2022,Hospital,India,81,Male,>60,Amlodipine,Calcium Blocker,Oral,500,12,Hepatotoxicity,Hepatic,Serious,Mild,Possible,Recovered,No,No,1,Yes
+PV00204,2023-07-17,2023,Physician,Canada,67,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,200,47,Nephrotoxicity,Renal,Serious,Severe,Possible,Recovered,Yes,No,4,Yes
+PV00205,2020-01-29,2020,Physician,Canada,24,Female,<30,Ciprofloxacin,Antibiotic,Oral,100,11,Headache,Neurological,Non-Serious,Severe,Probable,Not Recovered,Unknown,No,2,Yes
+PV00206,2023-12-24,2023,Pharmacist,UK,75,Female,>60,Heparin,Anticoagulant,IV,750,34,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Possible,Recovering,Yes,Not Done,4,No
+PV00207,2023-01-03,2023,Pharmacist,India,46,Male,46-60,Aspirin,Antiplatelet,Oral,50,52,Bleeding,Haematological,Serious,Severe,Unlikely,Recovered,No,No,2,No
+PV00208,2022-04-28,2022,Physician,Germany,44,Female,30-45,Heparin,Anticoagulant,IV,200,44,Fatigue,General,Non-Serious,Mild,Possible,Unknown,No,No,4,Yes
+PV00209,2020-03-24,2020,Patient,Japan,76,Female,>60,Heparin,Anticoagulant,IV,50,6,Anaphylaxis,Immunological,Serious,Moderate,Possible,Recovered,No,Not Done,1,No
+PV00210,2023-03-31,2023,Nurse,France,55,Female,46-60,Morphine,Opioid Analgesic,IV,100,35,Nephrotoxicity,Renal,Serious,Mild,Possible,Recovered,No,Not Done,3,No
+PV00211,2022-12-19,2022,Nurse,UK,44,Female,30-45,Ondansetron,Antiemetic,IV,50,46,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Certain,Recovered,Unknown,No,2,No
+PV00212,2020-07-17,2020,Patient,Australia,63,Female,>60,Metformin,Antidiabetic,Oral,750,3,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Probable,Unknown,No,Not Done,1,No
+PV00213,2022-07-04,2022,Physician,Canada,20,Female,<30,Atorvastatin,Statin,Oral,250,46,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Certain,Recovering,Unknown,No,5,No
+PV00214,2022-10-13,2022,Nurse,Canada,26,Male,<30,Insulin Glargine,Antidiabetic,Subcutaneous,750,22,Vomiting,Gastrointestinal,Non-Serious,Moderate,Probable,Not Recovered,Unknown,Not Done,2,Yes
+PV00215,2021-12-21,2021,Pharmacist,USA,81,Female,>60,Aspirin,Antiplatelet,Oral,50,8,Dizziness,Neurological,Non-Serious,Moderate,Possible,Recovered,Yes,Not Done,5,No
+PV00216,2020-01-11,2020,Pharmacist,France,49,Male,46-60,Ibuprofen,NSAID,Oral,500,45,Nephrotoxicity,Renal,Serious,Moderate,Unclassified,Unknown,No,No,2,No
+PV00217,2023-01-16,2023,Patient,Japan,68,Male,>60,Ondansetron,Antiemetic,IV,500,41,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Unclassified,Recovered,No,Not Done,5,No
+PV00218,2021-11-03,2021,Pharmacist,France,37,Male,30-45,Amoxicillin,Antibiotic,Oral,750,10,Headache,Neurological,Non-Serious,Moderate,Unclassified,Recovered,Unknown,No,0,Yes
+PV00219,2021-08-11,2021,Hospital,Australia,50,Female,46-60,Warfarin,Anticoagulant,Oral,100,52,Tachycardia,Cardiovascular,Serious,Mild,Probable,Unknown,Unknown,No,1,Yes
+PV00220,2020-05-01,2020,Pharmacist,France,63,Male,>60,Metformin,Antidiabetic,Oral,250,50,Dizziness,Neurological,Non-Serious,Severe,Certain,Recovering,Yes,Not Done,2,No
+PV00221,2021-09-26,2021,Hospital,Australia,78,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,500,6,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovering,No,Yes,0,Yes
+PV00222,2023-09-03,2023,Pharmacist,UK,25,Male,<30,Ondansetron,Antiemetic,IV,50,20,Hepatotoxicity,Hepatic,Serious,Mild,Unlikely,Recovered,Yes,No,3,Yes
+PV00223,2023-11-14,2023,Hospital,UK,21,Female,<30,Ibuprofen,NSAID,Oral,250,58,Fatigue,General,Non-Serious,Moderate,Possible,Recovered,Unknown,Yes,3,Yes
+PV00224,2022-08-28,2022,Nurse,Japan,31,Female,30-45,Warfarin,Anticoagulant,Oral,500,18,Nephrotoxicity,Renal,Serious,Mild,Probable,Recovered,Unknown,Yes,4,Yes
+PV00225,2022-01-19,2022,Hospital,Canada,36,Female,30-45,Ibuprofen,NSAID,Oral,250,36,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Recovered,Yes,Not Done,2,Yes
+PV00226,2022-07-02,2022,Physician,USA,61,Female,>60,Ondansetron,Antiemetic,IV,500,19,Dizziness,Neurological,Non-Serious,Mild,Unclassified,Unknown,Unknown,Yes,2,No
+PV00227,2022-01-24,2022,Pharmacist,Canada,45,Female,30-45,Atorvastatin,Statin,Oral,750,35,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Recovered,Unknown,No,3,Yes
+PV00228,2022-05-11,2022,Patient,USA,66,Female,>60,Warfarin,Anticoagulant,Oral,100,21,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Recovered,Unknown,Not Done,3,Yes
+PV00229,2022-08-13,2022,Hospital,Canada,37,Male,30-45,Paracetamol,Analgesic,Oral,100,24,Insomnia,Neurological,Non-Serious,Moderate,Possible,Recovering,Unknown,Yes,1,Yes
+PV00230,2020-11-30,2020,Pharmacist,Japan,83,Female,>60,Metformin,Antidiabetic,Oral,750,34,Vomiting,Gastrointestinal,Non-Serious,Moderate,Possible,Unknown,Unknown,Not Done,1,Yes
+PV00231,2023-06-14,2023,Patient,France,29,Female,<30,Lisinopril,ACE Inhibitor,Oral,750,18,Fatigue,General,Non-Serious,Moderate,Possible,Recovered,Yes,Not Done,3,No
+PV00232,2022-07-28,2022,Physician,UK,59,Male,46-60,Warfarin,Anticoagulant,Oral,750,14,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Probable,Fatal,No,No,4,No
+PV00233,2020-11-13,2020,Pharmacist,Canada,58,Female,46-60,Lisinopril,ACE Inhibitor,Oral,500,54,Pruritus,Dermatological,Non-Serious,Severe,Possible,Recovering,Unknown,No,0,No
+PV00234,2022-04-17,2022,Hospital,USA,19,Female,<30,Omeprazole,PPI,Oral,500,17,Dizziness,Neurological,Non-Serious,Mild,Unclassified,Recovered,No,Yes,4,No
+PV00235,2023-12-18,2023,Pharmacist,USA,22,Female,<30,Metformin,Antidiabetic,Oral,100,12,Tachycardia,Cardiovascular,Serious,Mild,Unclassified,Recovering,Yes,No,2,No
+PV00236,2021-09-21,2021,Pharmacist,Canada,27,Female,<30,Heparin,Anticoagulant,IV,100,14,Constipation,Gastrointestinal,Non-Serious,Mild,Possible,Recovering,Unknown,Not Done,0,No
+PV00237,2020-05-12,2020,Nurse,France,18,Female,<30,Amoxicillin,Antibiotic,Oral,500,20,Skin Rash,Dermatological,Non-Serious,Moderate,Unclassified,Recovered,No,No,5,Yes
+PV00238,2023-02-18,2023,Pharmacist,Canada,45,Female,30-45,Metformin,Antidiabetic,Oral,100,43,Nephrotoxicity,Renal,Serious,Moderate,Possible,Recovering,Yes,Yes,0,No
+PV00239,2020-06-04,2020,Hospital,India,61,Female,>60,Lisinopril,ACE Inhibitor,Oral,200,47,Constipation,Gastrointestinal,Non-Serious,Severe,Probable,Recovered,Yes,No,1,Yes
+PV00240,2022-08-26,2022,Nurse,Canada,19,Female,<30,Morphine,Opioid Analgesic,IV,1000,37,Tachycardia,Cardiovascular,Serious,Severe,Certain,Recovered,Yes,No,5,Yes
+PV00241,2022-04-16,2022,Hospital,Australia,76,Male,>60,Paracetamol,Analgesic,Oral,200,33,Fatigue,General,Non-Serious,Moderate,Certain,Recovered,Yes,No,4,No
+PV00242,2020-05-05,2020,Hospital,USA,60,Female,46-60,Ondansetron,Antiemetic,IV,1000,34,Fatigue,General,Non-Serious,Mild,Unclassified,Recovering,Yes,Yes,2,No
+PV00243,2022-07-07,2022,Pharmacist,Germany,67,Female,>60,Ibuprofen,NSAID,Oral,1000,44,Anaphylaxis,Immunological,Serious,Moderate,Probable,Recovered,Unknown,Not Done,3,No
+PV00244,2022-01-15,2022,Pharmacist,Canada,67,Male,>60,Amlodipine,Calcium Blocker,Oral,50,55,Vomiting,Gastrointestinal,Non-Serious,Mild,Probable,Not Recovered,No,Not Done,4,No
+PV00245,2020-03-26,2020,Hospital,Canada,22,Male,<30,Atorvastatin,Statin,Oral,200,47,Constipation,Gastrointestinal,Non-Serious,Moderate,Unlikely,Unknown,Yes,No,1,No
+PV00246,2020-04-23,2020,Hospital,Australia,47,Female,46-60,Paracetamol,Analgesic,Oral,750,18,Anaphylaxis,Immunological,Serious,Moderate,Unlikely,Recovering,No,Yes,3,No
+PV00247,2022-03-11,2022,Patient,India,63,Female,>60,Ibuprofen,NSAID,Oral,500,1,Headache,Neurological,Non-Serious,Mild,Possible,Recovered,Unknown,No,4,No
+PV00248,2023-05-28,2023,Physician,France,79,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,750,2,Insomnia,Neurological,Non-Serious,Severe,Certain,Unknown,Yes,Not Done,0,No
+PV00249,2022-02-19,2022,Physician,Germany,65,Male,>60,Atorvastatin,Statin,Oral,500,9,Hypotension,Cardiovascular,Serious,Mild,Probable,Recovered,Yes,No,1,No
+PV00250,2020-01-19,2020,Pharmacist,Japan,21,Female,<30,Omeprazole,PPI,Oral,750,6,Dizziness,Neurological,Non-Serious,Severe,Unlikely,Recovered,Unknown,Not Done,4,No
+PV00251,2023-09-29,2023,Pharmacist,Canada,18,Male,<30,Heparin,Anticoagulant,IV,500,54,Vomiting,Gastrointestinal,Non-Serious,Moderate,Probable,Recovering,Unknown,No,1,No
+PV00252,2022-07-05,2022,Patient,Canada,32,Female,30-45,Ibuprofen,NSAID,Oral,500,19,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Recovered,Unknown,Not Done,0,No
+PV00253,2020-04-11,2020,Patient,Australia,52,Male,46-60,Paracetamol,Analgesic,Oral,100,26,Agranulocytosis,Haematological,Serious,Moderate,Probable,Recovering,Yes,No,1,No
+PV00254,2022-10-23,2022,Nurse,Canada,63,Female,>60,Ciprofloxacin,Antibiotic,Oral,200,21,Pruritus,Dermatological,Non-Serious,Severe,Possible,Recovering,Unknown,Not Done,4,No
+PV00255,2021-10-26,2021,Patient,UK,43,Female,30-45,Warfarin,Anticoagulant,Oral,250,12,Headache,Neurological,Non-Serious,Mild,Possible,Recovered,No,Yes,3,No
+PV00256,2020-02-12,2020,Patient,France,32,Female,30-45,Ciprofloxacin,Antibiotic,Oral,250,48,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Possible,Not Recovered,Yes,Yes,2,No
+PV00257,2021-02-10,2021,Physician,Germany,38,Female,30-45,Morphine,Opioid Analgesic,IV,100,43,Fatigue,General,Non-Serious,Mild,Possible,Fatal,Yes,Yes,0,Yes
+PV00258,2021-12-15,2021,Nurse,Canada,53,Male,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,50,51,Hypotension,Cardiovascular,Serious,Mild,Unclassified,Recovered,Unknown,No,1,Yes
+PV00259,2021-05-08,2021,Pharmacist,Japan,69,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,500,27,Dizziness,Neurological,Non-Serious,Severe,Possible,Recovering,Unknown,No,1,No
+PV00260,2021-10-31,2021,Patient,India,53,Female,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,200,18,Pruritus,Dermatological,Non-Serious,Mild,Unclassified,Not Recovered,Yes,Not Done,5,Yes
+PV00261,2023-10-06,2023,Pharmacist,India,24,Male,<30,Amlodipine,Calcium Blocker,Oral,250,44,Vomiting,Gastrointestinal,Non-Serious,Mild,Possible,Not Recovered,No,No,0,Yes
+PV00262,2021-03-20,2021,Patient,USA,59,Male,46-60,Morphine,Opioid Analgesic,IV,50,42,Bleeding,Haematological,Serious,Severe,Possible,Recovered,No,No,5,No
+PV00263,2023-04-10,2023,Hospital,France,18,Female,<30,Insulin Glargine,Antidiabetic,Subcutaneous,100,56,Fatigue,General,Non-Serious,Moderate,Probable,Recovered,No,Yes,5,Yes
+PV00264,2021-12-26,2021,Patient,UK,38,Female,30-45,Ibuprofen,NSAID,Oral,750,28,Skin Rash,Dermatological,Non-Serious,Mild,Probable,Recovering,Yes,Not Done,1,No
+PV00265,2021-08-06,2021,Hospital,Japan,59,Male,46-60,Ondansetron,Antiemetic,IV,100,24,Bleeding,Haematological,Serious,Mild,Probable,Not Recovered,No,Not Done,1,No
+PV00266,2021-06-14,2021,Pharmacist,France,41,Male,30-45,Metformin,Antidiabetic,Oral,100,36,Nephrotoxicity,Renal,Serious,Moderate,Possible,Recovered,No,Yes,3,Yes
+PV00267,2020-08-29,2020,Patient,Canada,72,Male,>60,Warfarin,Anticoagulant,Oral,250,5,Nephrotoxicity,Renal,Serious,Mild,Possible,Fatal,No,Not Done,4,Yes
+PV00268,2023-12-26,2023,Physician,France,39,Male,30-45,Warfarin,Anticoagulant,Oral,50,37,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovering,No,Yes,1,No
+PV00269,2023-07-01,2023,Physician,Australia,74,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,750,25,Muscle Pain,Musculoskeletal,Non-Serious,Severe,Probable,Recovering,No,Not Done,2,Yes
+PV00270,2023-10-29,2023,Nurse,Canada,59,Female,46-60,Amoxicillin,Antibiotic,Oral,100,39,Dizziness,Neurological,Non-Serious,Moderate,Certain,Recovered,No,Not Done,5,No
+PV00271,2023-05-26,2023,Pharmacist,USA,36,Male,30-45,Ondansetron,Antiemetic,IV,1000,38,Fatigue,General,Non-Serious,Moderate,Probable,Recovered,Unknown,No,4,No
+PV00272,2020-03-13,2020,Hospital,Germany,53,Male,46-60,Metformin,Antidiabetic,Oral,50,8,Insomnia,Neurological,Non-Serious,Mild,Probable,Recovering,Unknown,Not Done,4,Yes
+PV00273,2022-04-07,2022,Pharmacist,France,66,Female,>60,Atorvastatin,Statin,Oral,50,2,Anaphylaxis,Immunological,Serious,Moderate,Certain,Recovering,Yes,Not Done,5,No
+PV00274,2020-03-07,2020,Hospital,Japan,67,Female,>60,Ondansetron,Antiemetic,IV,100,54,Vomiting,Gastrointestinal,Non-Serious,Mild,Possible,Recovered,No,Not Done,1,Yes
+PV00275,2022-02-08,2022,Physician,Japan,61,Female,>60,Amlodipine,Calcium Blocker,Oral,750,38,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Possible,Recovering,No,Yes,5,Yes
+PV00276,2021-03-28,2021,Patient,USA,61,Male,>60,Paracetamol,Analgesic,Oral,250,13,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Recovered,Unknown,Yes,1,Yes
+PV00277,2021-10-31,2021,Nurse,UK,79,Male,>60,Morphine,Opioid Analgesic,IV,200,57,Agranulocytosis,Haematological,Serious,Severe,Certain,Recovered,Yes,Not Done,3,No
+PV00278,2020-08-24,2020,Nurse,Japan,20,Female,<30,Ibuprofen,NSAID,Oral,1000,23,Nephrotoxicity,Renal,Serious,Mild,Probable,Unknown,Yes,Not Done,3,Yes
+PV00279,2020-10-12,2020,Hospital,Japan,82,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,100,21,Hepatotoxicity,Hepatic,Serious,Mild,Probable,Not Recovered,Unknown,Yes,0,Yes
+PV00280,2021-04-04,2021,Nurse,Japan,33,Male,30-45,Heparin,Anticoagulant,IV,200,38,Nausea,Gastrointestinal,Non-Serious,Mild,Certain,Recovered,Unknown,No,1,Yes
+PV00281,2020-12-26,2020,Patient,Germany,83,Female,>60,Amoxicillin,Antibiotic,Oral,100,21,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Probable,Recovering,Unknown,Yes,2,Yes
+PV00282,2023-12-01,2023,Pharmacist,USA,69,Male,>60,Ondansetron,Antiemetic,IV,100,26,QT Prolongation,Cardiovascular,Serious,Moderate,Possible,Unknown,Yes,Not Done,2,Yes
+PV00283,2020-12-07,2020,Physician,Japan,32,Male,30-45,Lisinopril,ACE Inhibitor,Oral,100,37,Constipation,Gastrointestinal,Non-Serious,Mild,Possible,Recovered,No,Yes,5,Yes
+PV00284,2023-03-27,2023,Patient,Germany,62,Male,>60,Ondansetron,Antiemetic,IV,500,24,Vomiting,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,Unknown,Not Done,3,No
+PV00285,2020-03-13,2020,Patient,UK,31,Female,30-45,Paracetamol,Analgesic,Oral,100,15,Constipation,Gastrointestinal,Non-Serious,Moderate,Probable,Recovering,Unknown,Not Done,1,Yes
+PV00286,2020-09-22,2020,Hospital,UK,37,Female,30-45,Omeprazole,PPI,Oral,50,25,Bleeding,Haematological,Serious,Moderate,Possible,Recovered,Unknown,Not Done,5,No
+PV00287,2023-02-07,2023,Nurse,Canada,82,Male,>60,Amlodipine,Calcium Blocker,Oral,200,16,Agranulocytosis,Haematological,Serious,Moderate,Probable,Recovering,Unknown,No,0,No
+PV00288,2022-11-14,2022,Hospital,France,23,Female,<30,Atorvastatin,Statin,Oral,100,13,Bleeding,Haematological,Serious,Mild,Certain,Recovered,Yes,Yes,0,No
+PV00289,2022-11-01,2022,Hospital,Japan,62,Female,>60,Heparin,Anticoagulant,IV,50,32,Dizziness,Neurological,Non-Serious,Mild,Possible,Unknown,No,Not Done,3,Yes
+PV00290,2022-09-15,2022,Patient,USA,35,Female,30-45,Omeprazole,PPI,Oral,100,6,Hypotension,Cardiovascular,Serious,Mild,Certain,Recovering,No,No,2,Yes
+PV00291,2022-10-07,2022,Nurse,India,48,Male,46-60,Amlodipine,Calcium Blocker,Oral,200,5,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Recovered,Yes,Yes,2,Yes
+PV00292,2023-06-30,2023,Physician,Germany,67,Female,>60,Lisinopril,ACE Inhibitor,Oral,200,31,Pruritus,Dermatological,Non-Serious,Moderate,Unclassified,Recovered,Yes,Not Done,2,Yes
+PV00293,2023-09-14,2023,Hospital,Germany,38,Male,30-45,Ciprofloxacin,Antibiotic,Oral,750,28,Agranulocytosis,Haematological,Serious,Mild,Probable,Recovering,No,Yes,3,No
+PV00294,2022-02-23,2022,Hospital,Canada,21,Female,<30,Ondansetron,Antiemetic,IV,250,37,Bleeding,Haematological,Serious,Moderate,Probable,Recovering,No,No,3,No
+PV00295,2023-06-08,2023,Nurse,Canada,55,Female,46-60,Amlodipine,Calcium Blocker,Oral,50,50,Agranulocytosis,Haematological,Serious,Mild,Unlikely,Recovered,Yes,No,4,No
+PV00296,2020-06-03,2020,Pharmacist,India,24,Male,<30,Omeprazole,PPI,Oral,750,28,Vomiting,Gastrointestinal,Non-Serious,Moderate,Probable,Recovered,No,Not Done,4,No
+PV00297,2021-01-20,2021,Pharmacist,Japan,72,Male,>60,Warfarin,Anticoagulant,Oral,200,27,Dizziness,Neurological,Non-Serious,Moderate,Unlikely,Recovering,Unknown,Yes,1,No
+PV00298,2022-06-19,2022,Nurse,France,56,Female,46-60,Amlodipine,Calcium Blocker,Oral,1000,1,Anaphylaxis,Immunological,Serious,Mild,Unlikely,Recovering,No,Yes,4,No
+PV00299,2021-11-02,2021,Hospital,India,62,Female,>60,Atorvastatin,Statin,Oral,100,36,Dizziness,Neurological,Non-Serious,Mild,Probable,Recovering,Unknown,Yes,4,Yes
+PV00300,2020-07-01,2020,Pharmacist,Germany,69,Male,>60,Heparin,Anticoagulant,IV,250,53,Vomiting,Gastrointestinal,Non-Serious,Moderate,Probable,Recovered,Yes,Not Done,3,Yes
+PV00301,2023-12-16,2023,Physician,France,69,Female,>60,Aspirin,Antiplatelet,Oral,200,42,Pruritus,Dermatological,Non-Serious,Moderate,Unlikely,Unknown,Unknown,No,0,Yes
+PV00302,2021-02-28,2021,Physician,Australia,26,Female,<30,Aspirin,Antiplatelet,Oral,50,1,Fatigue,General,Non-Serious,Severe,Certain,Recovered,Unknown,No,1,Yes
+PV00303,2020-08-19,2020,Physician,UK,75,Male,>60,Amlodipine,Calcium Blocker,Oral,50,21,QT Prolongation,Cardiovascular,Serious,Severe,Possible,Recovered,Yes,Yes,5,No
+PV00304,2020-03-19,2020,Nurse,USA,66,Female,>60,Heparin,Anticoagulant,IV,1000,17,Hepatotoxicity,Hepatic,Serious,Mild,Possible,Recovered,No,No,3,No
+PV00305,2020-03-27,2020,Physician,India,82,Male,>60,Paracetamol,Analgesic,Oral,200,37,Hypotension,Cardiovascular,Serious,Mild,Certain,Not Recovered,Yes,No,0,No
+PV00306,2021-02-11,2021,Physician,UK,68,Female,>60,Omeprazole,PPI,Oral,50,35,Fatigue,General,Non-Serious,Mild,Unclassified,Not Recovered,Yes,No,1,No
+PV00307,2020-12-31,2020,Physician,Germany,48,Male,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,500,36,Anaphylaxis,Immunological,Serious,Mild,Unlikely,Recovering,Yes,Not Done,3,No
+PV00308,2021-03-17,2021,Patient,India,68,Male,>60,Warfarin,Anticoagulant,Oral,750,5,Vomiting,Gastrointestinal,Non-Serious,Moderate,Unlikely,Recovered,Yes,No,1,Yes
+PV00309,2022-09-18,2022,Nurse,USA,55,Male,46-60,Amoxicillin,Antibiotic,Oral,1000,48,Insomnia,Neurological,Non-Serious,Severe,Probable,Not Recovered,No,Yes,0,Yes
+PV00310,2021-04-07,2021,Pharmacist,USA,83,Female,>60,Paracetamol,Analgesic,Oral,250,50,Nephrotoxicity,Renal,Serious,Mild,Probable,Recovered,Unknown,Not Done,0,No
+PV00311,2020-08-04,2020,Physician,Canada,58,Female,46-60,Aspirin,Antiplatelet,Oral,100,58,Headache,Neurological,Non-Serious,Moderate,Unlikely,Recovered,Unknown,Not Done,3,No
+PV00312,2022-02-08,2022,Patient,France,29,Male,<30,Ondansetron,Antiemetic,IV,750,54,Anaphylaxis,Immunological,Serious,Moderate,Unclassified,Recovering,No,Yes,3,No
+PV00313,2021-06-05,2021,Hospital,Japan,28,Female,<30,Amlodipine,Calcium Blocker,Oral,100,15,Nephrotoxicity,Renal,Serious,Mild,Possible,Recovered,Yes,Not Done,2,No
+PV00314,2021-02-17,2021,Patient,UK,39,Male,30-45,Ondansetron,Antiemetic,IV,50,20,Hypotension,Cardiovascular,Serious,Mild,Probable,Fatal,No,Not Done,4,Yes
+PV00315,2023-05-30,2023,Physician,USA,49,Female,46-60,Ciprofloxacin,Antibiotic,Oral,200,55,Nephrotoxicity,Renal,Serious,Severe,Probable,Recovering,Yes,No,4,No
+PV00316,2022-10-18,2022,Physician,UK,30,Male,30-45,Ibuprofen,NSAID,Oral,100,21,Tachycardia,Cardiovascular,Serious,Severe,Possible,Recovering,No,No,3,No
+PV00317,2020-08-22,2020,Hospital,USA,39,Male,30-45,Metformin,Antidiabetic,Oral,200,25,Nausea,Gastrointestinal,Non-Serious,Severe,Certain,Recovered,Unknown,Not Done,4,No
+PV00318,2020-10-09,2020,Nurse,Japan,69,Male,>60,Heparin,Anticoagulant,IV,200,50,Nephrotoxicity,Renal,Serious,Mild,Possible,Not Recovered,Yes,Not Done,4,Yes
+PV00319,2021-02-24,2021,Nurse,UK,39,Male,30-45,Paracetamol,Analgesic,Oral,750,33,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Probable,Recovering,Yes,No,4,No
+PV00320,2020-04-17,2020,Pharmacist,Japan,47,Male,46-60,Warfarin,Anticoagulant,Oral,50,47,Agranulocytosis,Haematological,Serious,Severe,Possible,Recovered,No,No,1,No
+PV00321,2020-05-08,2020,Pharmacist,France,33,Female,30-45,Lisinopril,ACE Inhibitor,Oral,200,44,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Unclassified,Recovered,Unknown,Not Done,1,Yes
+PV00322,2023-11-29,2023,Physician,Japan,27,Male,<30,Lisinopril,ACE Inhibitor,Oral,200,46,Headache,Neurological,Non-Serious,Moderate,Probable,Recovered,No,Not Done,4,No
+PV00323,2021-05-14,2021,Nurse,UK,26,Female,<30,Ondansetron,Antiemetic,IV,200,36,Anaphylaxis,Immunological,Serious,Mild,Unlikely,Recovered,No,No,0,Yes
+PV00324,2023-12-12,2023,Patient,Australia,31,Male,30-45,Lisinopril,ACE Inhibitor,Oral,250,53,Anaphylaxis,Immunological,Serious,Mild,Probable,Recovered,Unknown,Not Done,5,No
+PV00325,2023-05-19,2023,Patient,Japan,73,Female,>60,Paracetamol,Analgesic,Oral,250,37,Hypotension,Cardiovascular,Serious,Mild,Probable,Recovering,No,Yes,1,Yes
+PV00326,2022-10-10,2022,Hospital,India,41,Male,30-45,Paracetamol,Analgesic,Oral,750,35,Fatigue,General,Non-Serious,Mild,Possible,Recovered,Unknown,No,4,Yes
+PV00327,2022-07-30,2022,Nurse,France,55,Male,46-60,Lisinopril,ACE Inhibitor,Oral,1000,4,Bleeding,Haematological,Serious,Mild,Probable,Recovered,Yes,Not Done,3,No
+PV00328,2020-12-01,2020,Nurse,Japan,31,Male,30-45,Amoxicillin,Antibiotic,Oral,750,58,Tachycardia,Cardiovascular,Serious,Moderate,Possible,Recovering,Yes,No,1,No
+PV00329,2021-08-16,2021,Physician,Canada,47,Female,46-60,Paracetamol,Analgesic,Oral,500,19,Nephrotoxicity,Renal,Serious,Mild,Unlikely,Recovering,Unknown,Not Done,5,Yes
+PV00330,2021-10-25,2021,Hospital,India,39,Female,30-45,Metformin,Antidiabetic,Oral,100,45,Hypotension,Cardiovascular,Serious,Moderate,Unclassified,Recovered,Unknown,Not Done,3,No
+PV00331,2020-01-19,2020,Physician,USA,81,Female,>60,Ondansetron,Antiemetic,IV,50,48,Anaphylaxis,Immunological,Serious,Mild,Probable,Not Recovered,No,Yes,0,Yes
+PV00332,2022-04-10,2022,Hospital,UK,35,Female,30-45,Lisinopril,ACE Inhibitor,Oral,250,52,Hepatotoxicity,Hepatic,Serious,Mild,Unlikely,Not Recovered,No,Yes,0,No
+PV00333,2020-06-09,2020,Physician,UK,62,Female,>60,Metformin,Antidiabetic,Oral,50,17,Bleeding,Haematological,Serious,Moderate,Possible,Recovered,No,No,5,No
+PV00334,2020-03-18,2020,Nurse,USA,64,Female,>60,Lisinopril,ACE Inhibitor,Oral,200,11,Pruritus,Dermatological,Non-Serious,Moderate,Unclassified,Recovered,No,Not Done,3,No
+PV00335,2020-05-17,2020,Physician,India,78,Female,>60,Ibuprofen,NSAID,Oral,50,50,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Possible,Recovering,No,Not Done,5,Yes
+PV00336,2022-01-26,2022,Pharmacist,UK,68,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,500,19,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Fatal,No,Not Done,4,No
+PV00337,2020-02-18,2020,Pharmacist,UK,81,Female,>60,Lisinopril,ACE Inhibitor,Oral,750,21,Hypotension,Cardiovascular,Serious,Moderate,Possible,Recovered,Unknown,Not Done,3,No
+PV00338,2022-10-06,2022,Hospital,Japan,56,Male,46-60,Omeprazole,PPI,Oral,250,35,Nausea,Gastrointestinal,Non-Serious,Moderate,Possible,Not Recovered,No,Yes,5,Yes
+PV00339,2023-10-19,2023,Physician,UK,63,Male,>60,Amoxicillin,Antibiotic,Oral,500,57,Tachycardia,Cardiovascular,Serious,Moderate,Possible,Unknown,No,No,5,Yes
+PV00340,2022-05-25,2022,Nurse,Canada,41,Female,30-45,Lisinopril,ACE Inhibitor,Oral,750,42,Headache,Neurological,Non-Serious,Mild,Probable,Recovered,Unknown,No,3,No
+PV00341,2021-09-23,2021,Nurse,UK,31,Female,30-45,Paracetamol,Analgesic,Oral,200,10,Headache,Neurological,Non-Serious,Mild,Unlikely,Recovered,Unknown,Not Done,4,No
+PV00342,2022-04-20,2022,Pharmacist,Canada,61,Male,>60,Morphine,Opioid Analgesic,IV,750,45,Constipation,Gastrointestinal,Non-Serious,Severe,Certain,Recovering,Yes,Yes,2,No
+PV00343,2020-07-14,2020,Pharmacist,Japan,74,Female,>60,Metformin,Antidiabetic,Oral,750,50,Skin Rash,Dermatological,Non-Serious,Moderate,Probable,Fatal,No,Not Done,1,Yes
+PV00344,2023-05-11,2023,Nurse,UK,49,Female,46-60,Paracetamol,Analgesic,Oral,100,20,Nephrotoxicity,Renal,Serious,Mild,Unlikely,Recovered,Unknown,Yes,1,No
+PV00345,2023-08-29,2023,Nurse,India,31,Male,30-45,Warfarin,Anticoagulant,Oral,200,37,Dizziness,Neurological,Non-Serious,Severe,Probable,Recovering,No,Yes,1,No
+PV00346,2022-09-10,2022,Hospital,France,54,Female,46-60,Atorvastatin,Statin,Oral,500,49,Pruritus,Dermatological,Non-Serious,Moderate,Unclassified,Recovering,No,Not Done,0,No
+PV00347,2021-02-28,2021,Physician,India,78,Female,>60,Omeprazole,PPI,Oral,100,33,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Probable,Recovered,Yes,No,5,Yes
+PV00348,2021-08-15,2021,Nurse,France,50,Female,46-60,Warfarin,Anticoagulant,Oral,100,24,Hypotension,Cardiovascular,Serious,Mild,Unlikely,Not Recovered,Unknown,Not Done,0,Yes
+PV00349,2020-06-25,2020,Hospital,Canada,56,Female,46-60,Paracetamol,Analgesic,Oral,1000,17,Headache,Neurological,Non-Serious,Moderate,Probable,Not Recovered,Unknown,Yes,1,No
+PV00350,2020-01-22,2020,Pharmacist,Australia,22,Female,<30,Amlodipine,Calcium Blocker,Oral,50,48,Pruritus,Dermatological,Non-Serious,Mild,Certain,Fatal,Yes,No,2,No
+PV00351,2023-01-14,2023,Physician,Germany,56,Female,46-60,Ibuprofen,NSAID,Oral,1000,12,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Possible,Not Recovered,Yes,Not Done,1,No
+PV00352,2020-08-30,2020,Hospital,UK,81,Female,>60,Heparin,Anticoagulant,IV,100,49,Constipation,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Yes,Yes,3,Yes
+PV00353,2021-01-10,2021,Hospital,UK,32,Female,30-45,Paracetamol,Analgesic,Oral,500,40,Hepatotoxicity,Hepatic,Serious,Severe,Unlikely,Fatal,No,Not Done,2,No
+PV00354,2020-02-27,2020,Hospital,USA,57,Female,46-60,Warfarin,Anticoagulant,Oral,1000,28,Insomnia,Neurological,Non-Serious,Moderate,Certain,Recovered,Yes,No,5,Yes
+PV00355,2022-12-03,2022,Pharmacist,Canada,20,Male,<30,Warfarin,Anticoagulant,Oral,100,33,Dizziness,Neurological,Non-Serious,Mild,Unlikely,Recovered,Yes,Not Done,0,No
+PV00356,2023-12-21,2023,Nurse,Japan,67,Female,>60,Lisinopril,ACE Inhibitor,Oral,750,19,Dizziness,Neurological,Non-Serious,Moderate,Probable,Recovered,No,Yes,3,Yes
+PV00357,2020-06-12,2020,Patient,France,58,Female,46-60,Omeprazole,PPI,Oral,750,37,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Unlikely,Recovered,No,No,5,Yes
+PV00358,2022-04-07,2022,Patient,USA,59,Female,46-60,Heparin,Anticoagulant,IV,750,20,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Probable,Recovering,Unknown,No,4,Yes
+PV00359,2020-10-09,2020,Patient,Australia,20,Female,<30,Omeprazole,PPI,Oral,200,50,Pruritus,Dermatological,Non-Serious,Mild,Possible,Recovering,No,Not Done,4,Yes
+PV00360,2021-11-18,2021,Physician,India,49,Female,46-60,Paracetamol,Analgesic,Oral,750,43,Agranulocytosis,Haematological,Serious,Mild,Unlikely,Unknown,Yes,Not Done,2,No
+PV00361,2021-10-10,2021,Nurse,India,49,Male,46-60,Aspirin,Antiplatelet,Oral,250,12,Headache,Neurological,Non-Serious,Moderate,Probable,Unknown,No,Yes,4,Yes
+PV00362,2021-10-31,2021,Patient,USA,38,Male,30-45,Morphine,Opioid Analgesic,IV,1000,13,Bleeding,Haematological,Serious,Mild,Unclassified,Unknown,Unknown,No,2,No
+PV00363,2020-05-10,2020,Nurse,Australia,44,Male,30-45,Metformin,Antidiabetic,Oral,50,33,Hepatotoxicity,Hepatic,Serious,Mild,Unlikely,Recovered,Unknown,Not Done,5,Yes
+PV00364,2020-08-14,2020,Pharmacist,France,22,Male,<30,Omeprazole,PPI,Oral,50,28,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Unlikely,Recovering,Yes,Yes,2,Yes
+PV00365,2023-11-01,2023,Patient,USA,77,Male,>60,Amlodipine,Calcium Blocker,Oral,50,11,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Possible,Recovered,No,Not Done,1,Yes
+PV00366,2021-08-10,2021,Physician,USA,20,Male,<30,Lisinopril,ACE Inhibitor,Oral,250,28,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Probable,Recovered,Yes,No,1,No
+PV00367,2023-12-11,2023,Pharmacist,UK,79,Male,>60,Morphine,Opioid Analgesic,IV,250,21,Bleeding,Haematological,Serious,Moderate,Unclassified,Not Recovered,Yes,Not Done,1,Yes
+PV00368,2023-01-03,2023,Pharmacist,UK,75,Female,>60,Paracetamol,Analgesic,Oral,200,57,Skin Rash,Dermatological,Non-Serious,Moderate,Possible,Not Recovered,No,Not Done,3,No
+PV00369,2022-05-11,2022,Pharmacist,USA,28,Male,<30,Heparin,Anticoagulant,IV,50,15,Pruritus,Dermatological,Non-Serious,Mild,Certain,Not Recovered,Unknown,Not Done,1,No
+PV00370,2021-04-27,2021,Pharmacist,Germany,83,Female,>60,Ibuprofen,NSAID,Oral,1000,40,QT Prolongation,Cardiovascular,Serious,Mild,Possible,Recovered,No,Not Done,3,Yes
+PV00371,2022-08-25,2022,Physician,Australia,18,Female,<30,Amoxicillin,Antibiotic,Oral,1000,55,Fatigue,General,Non-Serious,Mild,Possible,Recovering,Yes,Not Done,0,Yes
+PV00372,2020-05-22,2020,Physician,Germany,64,Female,>60,Ciprofloxacin,Antibiotic,Oral,750,21,Nephrotoxicity,Renal,Serious,Mild,Probable,Recovering,No,No,5,Yes
+PV00373,2021-07-04,2021,Physician,Canada,34,Male,30-45,Amoxicillin,Antibiotic,Oral,500,9,Agranulocytosis,Haematological,Serious,Moderate,Possible,Recovered,No,Yes,0,No
+PV00374,2023-06-28,2023,Hospital,UK,23,Female,<30,Heparin,Anticoagulant,IV,200,27,Insomnia,Neurological,Non-Serious,Moderate,Probable,Recovered,No,Yes,5,Yes
+PV00375,2021-09-03,2021,Pharmacist,India,31,Male,30-45,Paracetamol,Analgesic,Oral,200,53,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Probable,Unknown,Yes,No,5,No
+PV00376,2021-02-27,2021,Nurse,USA,42,Female,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,250,24,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Unclassified,Recovered,Unknown,Not Done,0,Yes
+PV00377,2022-06-17,2022,Hospital,Germany,68,Female,>60,Warfarin,Anticoagulant,Oral,50,42,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Unknown,Yes,Not Done,5,No
+PV00378,2023-01-01,2023,Nurse,Germany,80,Male,>60,Omeprazole,PPI,Oral,200,59,Insomnia,Neurological,Non-Serious,Moderate,Possible,Recovering,Yes,Yes,3,Yes
+PV00379,2023-02-17,2023,Hospital,India,31,Male,30-45,Morphine,Opioid Analgesic,IV,250,38,QT Prolongation,Cardiovascular,Serious,Mild,Certain,Recovered,No,Not Done,0,Yes
+PV00380,2021-11-03,2021,Physician,UK,81,Male,>60,Metformin,Antidiabetic,Oral,750,56,Nausea,Gastrointestinal,Non-Serious,Mild,Unlikely,Recovered,No,No,0,No
+PV00381,2020-11-29,2020,Patient,USA,76,Male,>60,Atorvastatin,Statin,Oral,750,30,Hepatotoxicity,Hepatic,Serious,Moderate,Certain,Fatal,Yes,No,1,No
+PV00382,2023-02-24,2023,Hospital,USA,58,Male,46-60,Warfarin,Anticoagulant,Oral,200,55,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Unlikely,Recovered,No,No,3,No
+PV00383,2022-02-17,2022,Pharmacist,Australia,52,Male,46-60,Aspirin,Antiplatelet,Oral,200,46,Agranulocytosis,Haematological,Serious,Severe,Possible,Recovered,Yes,Not Done,3,Yes
+PV00384,2022-10-09,2022,Physician,Germany,84,Male,>60,Amoxicillin,Antibiotic,Oral,50,9,Muscle Pain,Musculoskeletal,Non-Serious,Severe,Possible,Not Recovered,Yes,No,0,No
+PV00385,2023-08-17,2023,Physician,Japan,25,Male,<30,Omeprazole,PPI,Oral,1000,23,Dizziness,Neurological,Non-Serious,Moderate,Probable,Recovered,Yes,No,0,Yes
+PV00386,2020-01-26,2020,Physician,Canada,36,Female,30-45,Omeprazole,PPI,Oral,1000,52,Anaphylaxis,Immunological,Serious,Moderate,Possible,Recovering,Yes,Not Done,3,Yes
+PV00387,2020-06-27,2020,Physician,France,46,Male,46-60,Atorvastatin,Statin,Oral,250,4,Hypotension,Cardiovascular,Serious,Moderate,Probable,Recovered,No,No,3,No
+PV00388,2021-08-01,2021,Patient,Germany,62,Female,>60,Metformin,Antidiabetic,Oral,50,22,Fatigue,General,Non-Serious,Mild,Probable,Recovering,No,Not Done,0,No
+PV00389,2023-01-15,2023,Patient,France,18,Male,<30,Ciprofloxacin,Antibiotic,Oral,250,38,Constipation,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Yes,Not Done,3,Yes
+PV00390,2021-12-30,2021,Pharmacist,Canada,23,Female,<30,Atorvastatin,Statin,Oral,50,27,Nausea,Gastrointestinal,Non-Serious,Mild,Probable,Unknown,Unknown,Not Done,4,Yes
+PV00391,2020-05-21,2020,Patient,USA,57,Female,46-60,Ibuprofen,NSAID,Oral,1000,35,Nausea,Gastrointestinal,Non-Serious,Moderate,Possible,Recovering,Yes,Not Done,4,Yes
+PV00392,2023-08-18,2023,Patient,USA,66,Male,>60,Omeprazole,PPI,Oral,100,49,Agranulocytosis,Haematological,Serious,Mild,Certain,Recovered,Yes,Yes,1,No
+PV00393,2020-12-06,2020,Physician,USA,56,Female,46-60,Ciprofloxacin,Antibiotic,Oral,750,53,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovered,Unknown,Yes,5,No
+PV00394,2023-09-29,2023,Pharmacist,Germany,26,Male,<30,Metformin,Antidiabetic,Oral,250,37,Insomnia,Neurological,Non-Serious,Mild,Unlikely,Recovering,No,No,2,No
+PV00395,2020-07-01,2020,Nurse,Australia,56,Female,46-60,Morphine,Opioid Analgesic,IV,200,41,Nephrotoxicity,Renal,Serious,Mild,Possible,Recovered,Yes,Yes,2,Yes
+PV00396,2020-01-01,2020,Physician,UK,63,Male,>60,Atorvastatin,Statin,Oral,100,40,Insomnia,Neurological,Non-Serious,Moderate,Possible,Unknown,No,No,4,No
+PV00397,2021-03-20,2021,Pharmacist,France,29,Female,<30,Omeprazole,PPI,Oral,1000,48,Headache,Neurological,Non-Serious,Mild,Possible,Unknown,No,No,4,No
+PV00398,2023-03-22,2023,Patient,India,25,Male,<30,Heparin,Anticoagulant,IV,100,27,Headache,Neurological,Non-Serious,Mild,Possible,Not Recovered,Yes,No,0,Yes
+PV00399,2022-04-29,2022,Hospital,India,64,Female,>60,Metformin,Antidiabetic,Oral,250,18,Hypotension,Cardiovascular,Serious,Mild,Probable,Recovering,Unknown,No,1,No
+PV00400,2021-02-15,2021,Nurse,Germany,36,Male,30-45,Heparin,Anticoagulant,IV,250,40,Skin Rash,Dermatological,Non-Serious,Moderate,Certain,Recovered,Yes,No,0,Yes
+PV00401,2022-08-16,2022,Physician,Germany,56,Male,46-60,Ondansetron,Antiemetic,IV,50,29,Dizziness,Neurological,Non-Serious,Moderate,Probable,Recovering,Yes,Yes,1,No
+PV00402,2020-07-28,2020,Physician,India,31,Female,30-45,Ibuprofen,NSAID,Oral,1000,51,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Possible,Fatal,Yes,Yes,3,No
+PV00403,2021-09-20,2021,Patient,USA,44,Male,30-45,Ondansetron,Antiemetic,IV,1000,2,Dizziness,Neurological,Non-Serious,Moderate,Unlikely,Unknown,Yes,No,1,Yes
+PV00404,2020-09-24,2020,Nurse,France,58,Female,46-60,Atorvastatin,Statin,Oral,1000,35,Insomnia,Neurological,Non-Serious,Moderate,Certain,Recovered,Yes,No,4,No
+PV00405,2020-02-18,2020,Patient,Australia,79,Male,>60,Atorvastatin,Statin,Oral,100,31,Hepatotoxicity,Hepatic,Serious,Moderate,Unlikely,Recovered,No,Yes,4,Yes
+PV00406,2023-02-04,2023,Patient,France,71,Male,>60,Paracetamol,Analgesic,Oral,750,18,Constipation,Gastrointestinal,Non-Serious,Moderate,Certain,Recovering,No,Not Done,5,No
+PV00407,2023-04-26,2023,Pharmacist,Japan,47,Female,46-60,Aspirin,Antiplatelet,Oral,250,44,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Fatal,Yes,Not Done,0,Yes
+PV00408,2020-01-23,2020,Patient,France,80,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,250,40,Fatigue,General,Non-Serious,Severe,Certain,Recovered,Unknown,No,5,No
+PV00409,2021-11-09,2021,Patient,UK,50,Female,46-60,Morphine,Opioid Analgesic,IV,250,34,Insomnia,Neurological,Non-Serious,Mild,Possible,Recovered,Yes,No,0,Yes
+PV00410,2021-07-12,2021,Nurse,Canada,82,Male,>60,Aspirin,Antiplatelet,Oral,1000,20,Tachycardia,Cardiovascular,Serious,Mild,Possible,Recovered,Unknown,Yes,2,Yes
+PV00411,2022-10-03,2022,Hospital,India,60,Male,46-60,Metformin,Antidiabetic,Oral,200,31,Hypotension,Cardiovascular,Serious,Moderate,Possible,Recovered,Yes,Not Done,4,No
+PV00412,2022-07-18,2022,Hospital,Canada,25,Male,<30,Ibuprofen,NSAID,Oral,100,48,Skin Rash,Dermatological,Non-Serious,Mild,Unclassified,Recovering,Unknown,Not Done,3,No
+PV00413,2022-04-16,2022,Patient,UK,67,Male,>60,Morphine,Opioid Analgesic,IV,750,30,Insomnia,Neurological,Non-Serious,Mild,Possible,Unknown,Unknown,Yes,3,No
+PV00414,2023-03-24,2023,Physician,USA,43,Male,30-45,Amlodipine,Calcium Blocker,Oral,250,46,Bleeding,Haematological,Serious,Mild,Probable,Recovered,Yes,Yes,1,Yes
+PV00415,2020-05-04,2020,Patient,Germany,23,Female,<30,Aspirin,Antiplatelet,Oral,50,15,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Probable,Not Recovered,Yes,No,4,Yes
+PV00416,2020-05-03,2020,Pharmacist,UK,59,Male,46-60,Morphine,Opioid Analgesic,IV,50,37,Anaphylaxis,Immunological,Serious,Moderate,Possible,Unknown,Yes,Not Done,0,No
+PV00417,2020-03-17,2020,Physician,Canada,46,Female,46-60,Metformin,Antidiabetic,Oral,500,59,Hepatotoxicity,Hepatic,Serious,Severe,Probable,Recovered,No,No,5,Yes
+PV00418,2020-10-31,2020,Patient,UK,54,Female,46-60,Atorvastatin,Statin,Oral,750,13,QT Prolongation,Cardiovascular,Serious,Moderate,Unlikely,Not Recovered,Unknown,Not Done,2,No
+PV00419,2023-10-09,2023,Patient,Australia,20,Male,<30,Amoxicillin,Antibiotic,Oral,250,32,Insomnia,Neurological,Non-Serious,Moderate,Probable,Recovering,Yes,Yes,3,Yes
+PV00420,2020-10-26,2020,Hospital,India,38,Female,30-45,Ciprofloxacin,Antibiotic,Oral,1000,11,Insomnia,Neurological,Non-Serious,Moderate,Probable,Recovering,Yes,Not Done,4,No
+PV00421,2023-02-08,2023,Hospital,USA,30,Male,30-45,Morphine,Opioid Analgesic,IV,750,34,Constipation,Gastrointestinal,Non-Serious,Moderate,Possible,Unknown,No,Yes,3,No
+PV00422,2022-01-31,2022,Patient,UK,41,Male,30-45,Ciprofloxacin,Antibiotic,Oral,200,19,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Unknown,Yes,0,No
+PV00423,2020-03-04,2020,Pharmacist,USA,53,Female,46-60,Lisinopril,ACE Inhibitor,Oral,100,27,Nausea,Gastrointestinal,Non-Serious,Severe,Possible,Recovering,No,No,3,Yes
+PV00424,2021-01-29,2021,Nurse,Japan,38,Male,30-45,Ciprofloxacin,Antibiotic,Oral,250,39,Nausea,Gastrointestinal,Non-Serious,Mild,Unlikely,Recovered,Yes,No,5,No
+PV00425,2022-06-01,2022,Nurse,USA,29,Female,<30,Morphine,Opioid Analgesic,IV,500,19,Nephrotoxicity,Renal,Serious,Moderate,Certain,Not Recovered,No,Not Done,5,Yes
+PV00426,2023-06-05,2023,Physician,Australia,72,Male,>60,Atorvastatin,Statin,Oral,1000,38,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Possible,Recovered,Yes,No,2,No
+PV00427,2022-01-30,2022,Nurse,UK,81,Female,>60,Metformin,Antidiabetic,Oral,100,51,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Unknown,Unknown,Yes,1,Yes
+PV00428,2022-02-10,2022,Physician,Japan,68,Female,>60,Ibuprofen,NSAID,Oral,750,7,Constipation,Gastrointestinal,Non-Serious,Severe,Probable,Recovered,Unknown,Yes,3,No
+PV00429,2020-12-02,2020,Pharmacist,Germany,62,Male,>60,Atorvastatin,Statin,Oral,200,49,Vomiting,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,No,Not Done,2,No
+PV00430,2022-04-16,2022,Physician,India,76,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,100,13,Bleeding,Haematological,Serious,Severe,Probable,Not Recovered,No,Not Done,1,No
+PV00431,2023-10-04,2023,Nurse,USA,39,Female,30-45,Atorvastatin,Statin,Oral,50,22,Vomiting,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,No,Not Done,5,No
+PV00432,2023-05-12,2023,Pharmacist,Australia,38,Male,30-45,Amoxicillin,Antibiotic,Oral,100,2,Headache,Neurological,Non-Serious,Mild,Possible,Recovering,Yes,No,5,Yes
+PV00433,2023-04-01,2023,Patient,USA,64,Female,>60,Warfarin,Anticoagulant,Oral,250,19,Nephrotoxicity,Renal,Serious,Mild,Unclassified,Recovered,Unknown,Not Done,5,No
+PV00434,2021-08-01,2021,Pharmacist,France,24,Female,<30,Atorvastatin,Statin,Oral,200,1,Hepatotoxicity,Hepatic,Serious,Mild,Possible,Recovered,Yes,No,4,No
+PV00435,2020-07-06,2020,Patient,India,25,Male,<30,Lisinopril,ACE Inhibitor,Oral,1000,9,Tachycardia,Cardiovascular,Serious,Moderate,Unlikely,Recovering,Yes,Not Done,0,Yes
+PV00436,2022-07-30,2022,Hospital,Germany,51,Female,46-60,Metformin,Antidiabetic,Oral,1000,14,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovered,Unknown,Yes,2,No
+PV00437,2022-06-28,2022,Nurse,Germany,20,Female,<30,Heparin,Anticoagulant,IV,500,13,Muscle Pain,Musculoskeletal,Non-Serious,Severe,Certain,Unknown,No,No,2,Yes
+PV00438,2022-12-25,2022,Nurse,UK,33,Male,30-45,Omeprazole,PPI,Oral,50,40,Vomiting,Gastrointestinal,Non-Serious,Mild,Unlikely,Recovered,Yes,Yes,5,Yes
+PV00439,2020-11-17,2020,Nurse,Germany,77,Female,>60,Atorvastatin,Statin,Oral,50,2,Vomiting,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,Unknown,Yes,1,No
+PV00440,2022-06-22,2022,Hospital,Japan,56,Male,46-60,Ibuprofen,NSAID,Oral,250,23,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Possible,Unknown,Unknown,No,4,No
+PV00441,2020-11-16,2020,Hospital,Japan,70,Male,>60,Amlodipine,Calcium Blocker,Oral,1000,17,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Unclassified,Recovering,Yes,No,4,Yes
+PV00442,2023-08-29,2023,Hospital,USA,36,Male,30-45,Atorvastatin,Statin,Oral,50,25,Insomnia,Neurological,Non-Serious,Mild,Unlikely,Recovering,No,Not Done,5,No
+PV00443,2021-10-21,2021,Nurse,France,27,Female,<30,Morphine,Opioid Analgesic,IV,250,32,QT Prolongation,Cardiovascular,Serious,Moderate,Possible,Recovered,Yes,Yes,4,No
+PV00444,2022-04-26,2022,Nurse,Canada,41,Female,30-45,Omeprazole,PPI,Oral,50,22,Dizziness,Neurological,Non-Serious,Moderate,Probable,Unknown,Unknown,Yes,1,Yes
+PV00445,2023-08-06,2023,Physician,Canada,29,Female,<30,Ciprofloxacin,Antibiotic,Oral,200,18,Agranulocytosis,Haematological,Serious,Severe,Possible,Recovered,No,No,0,No
+PV00446,2022-09-17,2022,Pharmacist,UK,74,Male,>60,Heparin,Anticoagulant,IV,1000,49,Agranulocytosis,Haematological,Serious,Moderate,Certain,Recovered,No,Not Done,5,No
+PV00447,2021-01-24,2021,Nurse,USA,67,Female,>60,Ondansetron,Antiemetic,IV,750,5,Anaphylaxis,Immunological,Serious,Severe,Certain,Unknown,Yes,No,0,Yes
+PV00448,2020-05-16,2020,Hospital,Canada,82,Female,>60,Morphine,Opioid Analgesic,IV,1000,27,QT Prolongation,Cardiovascular,Serious,Severe,Possible,Unknown,Yes,Not Done,2,Yes
+PV00449,2023-01-11,2023,Hospital,India,30,Female,30-45,Metformin,Antidiabetic,Oral,100,49,Bleeding,Haematological,Serious,Mild,Unclassified,Recovering,Yes,Yes,0,Yes
+PV00450,2021-04-15,2021,Nurse,India,75,Male,>60,Heparin,Anticoagulant,IV,50,26,Vomiting,Gastrointestinal,Non-Serious,Moderate,Unclassified,Not Recovered,No,Not Done,1,Yes
+PV00451,2020-01-23,2020,Nurse,USA,64,Female,>60,Warfarin,Anticoagulant,Oral,500,21,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Unknown,Unknown,Yes,3,Yes
+PV00452,2021-03-06,2021,Nurse,Canada,28,Female,<30,Ibuprofen,NSAID,Oral,100,25,Agranulocytosis,Haematological,Serious,Mild,Probable,Not Recovered,No,Yes,3,No
+PV00453,2022-03-20,2022,Nurse,India,54,Female,46-60,Ciprofloxacin,Antibiotic,Oral,50,17,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Unclassified,Recovering,Yes,Not Done,0,Yes
+PV00454,2020-08-14,2020,Pharmacist,Australia,64,Male,>60,Heparin,Anticoagulant,IV,750,44,Hypotension,Cardiovascular,Serious,Mild,Unlikely,Recovered,Unknown,No,4,Yes
+PV00455,2023-01-28,2023,Pharmacist,India,30,Female,30-45,Heparin,Anticoagulant,IV,100,31,Nausea,Gastrointestinal,Non-Serious,Moderate,Probable,Fatal,Yes,No,5,No
+PV00456,2023-01-28,2023,Patient,France,73,Female,>60,Ciprofloxacin,Antibiotic,Oral,250,45,Tachycardia,Cardiovascular,Serious,Moderate,Certain,Recovered,No,Yes,3,No
+PV00457,2022-10-23,2022,Physician,India,35,Female,30-45,Warfarin,Anticoagulant,Oral,500,28,Muscle Pain,Musculoskeletal,Non-Serious,Severe,Certain,Recovering,Unknown,Not Done,5,No
+PV00458,2022-12-24,2022,Physician,France,71,Female,>60,Amlodipine,Calcium Blocker,Oral,200,36,Constipation,Gastrointestinal,Non-Serious,Mild,Certain,Recovering,Yes,No,0,No
+PV00459,2021-07-18,2021,Patient,Germany,71,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,200,44,Anaphylaxis,Immunological,Serious,Mild,Possible,Recovered,Yes,Not Done,5,Yes
+PV00460,2022-05-17,2022,Patient,UK,41,Female,30-45,Morphine,Opioid Analgesic,IV,750,14,Vomiting,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,Unknown,Yes,0,No
+PV00461,2023-04-20,2023,Nurse,India,29,Female,<30,Warfarin,Anticoagulant,Oral,250,52,Tachycardia,Cardiovascular,Serious,Mild,Possible,Unknown,Unknown,Not Done,3,Yes
+PV00462,2020-04-28,2020,Patient,Australia,82,Female,>60,Ibuprofen,NSAID,Oral,750,28,Hypotension,Cardiovascular,Serious,Mild,Probable,Recovered,Yes,Not Done,3,Yes
+PV00463,2020-06-23,2020,Patient,UK,44,Female,30-45,Warfarin,Anticoagulant,Oral,100,30,Headache,Neurological,Non-Serious,Mild,Probable,Recovered,Unknown,No,4,Yes
+PV00464,2020-02-02,2020,Patient,Japan,42,Male,30-45,Amoxicillin,Antibiotic,Oral,750,55,Hepatotoxicity,Hepatic,Serious,Moderate,Probable,Recovered,No,No,2,No
+PV00465,2023-06-05,2023,Physician,France,24,Female,<30,Paracetamol,Analgesic,Oral,1000,47,Bleeding,Haematological,Serious,Moderate,Possible,Not Recovered,Yes,Not Done,0,Yes
+PV00466,2023-05-22,2023,Nurse,Australia,62,Male,>60,Lisinopril,ACE Inhibitor,Oral,1000,59,Pruritus,Dermatological,Non-Serious,Mild,Certain,Recovered,No,Yes,1,Yes
+PV00467,2023-05-13,2023,Hospital,France,45,Female,30-45,Atorvastatin,Statin,Oral,250,15,Pruritus,Dermatological,Non-Serious,Mild,Possible,Recovering,Yes,No,0,Yes
+PV00468,2021-08-30,2021,Pharmacist,Canada,22,Female,<30,Ondansetron,Antiemetic,IV,200,20,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Unclassified,Recovered,Unknown,Yes,0,Yes
+PV00469,2023-01-18,2023,Pharmacist,UK,34,Male,30-45,Lisinopril,ACE Inhibitor,Oral,1000,44,Tachycardia,Cardiovascular,Serious,Moderate,Unlikely,Not Recovered,No,Yes,2,Yes
+PV00470,2023-09-24,2023,Nurse,France,62,Female,>60,Paracetamol,Analgesic,Oral,250,11,QT Prolongation,Cardiovascular,Serious,Severe,Possible,Unknown,No,Yes,3,Yes
+PV00471,2022-12-08,2022,Patient,Germany,82,Female,>60,Amlodipine,Calcium Blocker,Oral,50,47,Pruritus,Dermatological,Non-Serious,Severe,Probable,Recovering,Yes,Not Done,0,Yes
+PV00472,2023-06-19,2023,Patient,Australia,63,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,750,26,Hypotension,Cardiovascular,Serious,Mild,Certain,Recovering,Yes,Yes,2,No
+PV00473,2022-08-03,2022,Physician,India,71,Female,>60,Amlodipine,Calcium Blocker,Oral,100,38,Insomnia,Neurological,Non-Serious,Moderate,Probable,Recovering,No,No,4,No
+PV00474,2021-03-28,2021,Pharmacist,Canada,63,Female,>60,Ciprofloxacin,Antibiotic,Oral,250,6,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Unlikely,Recovering,No,No,1,Yes
+PV00475,2023-05-31,2023,Pharmacist,UK,63,Male,>60,Atorvastatin,Statin,Oral,100,30,Nephrotoxicity,Renal,Serious,Moderate,Unlikely,Recovering,Yes,Not Done,4,Yes
+PV00476,2020-11-26,2020,Patient,India,50,Male,46-60,Paracetamol,Analgesic,Oral,50,13,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Probable,Recovering,No,Not Done,0,No
+PV00477,2021-08-02,2021,Physician,USA,33,Male,30-45,Ondansetron,Antiemetic,IV,500,35,Fatigue,General,Non-Serious,Moderate,Possible,Unknown,Unknown,Yes,5,Yes
+PV00478,2020-12-22,2020,Nurse,USA,28,Female,<30,Ciprofloxacin,Antibiotic,Oral,250,25,Headache,Neurological,Non-Serious,Severe,Probable,Recovered,Unknown,No,1,No
+PV00479,2023-11-14,2023,Physician,Australia,43,Male,30-45,Ciprofloxacin,Antibiotic,Oral,750,4,Dizziness,Neurological,Non-Serious,Severe,Possible,Recovered,No,Not Done,0,Yes
+PV00480,2020-09-01,2020,Hospital,UK,60,Female,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,500,16,Muscle Pain,Musculoskeletal,Non-Serious,Severe,Unlikely,Recovered,No,Yes,5,Yes
+PV00481,2023-12-21,2023,Pharmacist,Germany,82,Male,>60,Warfarin,Anticoagulant,Oral,250,39,Headache,Neurological,Non-Serious,Moderate,Unclassified,Not Recovered,No,Not Done,4,Yes
+PV00482,2020-05-16,2020,Physician,France,61,Female,>60,Ibuprofen,NSAID,Oral,100,37,QT Prolongation,Cardiovascular,Serious,Mild,Probable,Unknown,Yes,Not Done,1,No
+PV00483,2020-06-18,2020,Physician,USA,60,Male,46-60,Ibuprofen,NSAID,Oral,50,40,Hypotension,Cardiovascular,Serious,Severe,Possible,Recovered,Unknown,Not Done,4,No
+PV00484,2022-06-07,2022,Physician,Australia,44,Male,30-45,Atorvastatin,Statin,Oral,750,29,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,Unknown,Yes,0,No
+PV00485,2023-06-24,2023,Physician,UK,71,Female,>60,Warfarin,Anticoagulant,Oral,50,27,Tachycardia,Cardiovascular,Serious,Severe,Possible,Recovering,Yes,No,0,No
+PV00486,2022-09-06,2022,Physician,USA,84,Female,>60,Ondansetron,Antiemetic,IV,750,20,Anaphylaxis,Immunological,Serious,Moderate,Unclassified,Unknown,Yes,Yes,2,Yes
+PV00487,2020-09-30,2020,Nurse,Australia,34,Female,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,200,45,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Recovered,Unknown,Yes,3,No
+PV00488,2020-04-23,2020,Nurse,Japan,82,Male,>60,Heparin,Anticoagulant,IV,50,1,Anaphylaxis,Immunological,Serious,Mild,Unclassified,Recovered,No,No,1,No
+PV00489,2022-11-30,2022,Pharmacist,USA,76,Female,>60,Ciprofloxacin,Antibiotic,Oral,750,41,Agranulocytosis,Haematological,Serious,Mild,Unclassified,Recovered,Yes,Not Done,4,Yes
+PV00490,2022-01-02,2022,Hospital,France,58,Male,46-60,Heparin,Anticoagulant,IV,250,4,Skin Rash,Dermatological,Non-Serious,Moderate,Possible,Recovering,Unknown,Not Done,2,No
+PV00491,2021-02-06,2021,Patient,India,43,Female,30-45,Atorvastatin,Statin,Oral,1000,45,Constipation,Gastrointestinal,Non-Serious,Mild,Unlikely,Unknown,Unknown,Not Done,4,Yes
+PV00492,2021-04-06,2021,Nurse,India,38,Male,30-45,Lisinopril,ACE Inhibitor,Oral,250,4,Agranulocytosis,Haematological,Serious,Severe,Unlikely,Recovering,Yes,No,4,No
+PV00493,2021-07-06,2021,Patient,USA,25,Male,<30,Aspirin,Antiplatelet,Oral,750,48,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Unlikely,Recovered,No,Not Done,0,Yes
+PV00494,2021-02-24,2021,Hospital,India,32,Female,30-45,Lisinopril,ACE Inhibitor,Oral,100,1,Hepatotoxicity,Hepatic,Serious,Moderate,Unlikely,Not Recovered,Yes,Not Done,4,Yes
+PV00495,2022-09-20,2022,Pharmacist,USA,53,Female,46-60,Amlodipine,Calcium Blocker,Oral,1000,29,Agranulocytosis,Haematological,Serious,Moderate,Possible,Recovered,No,No,0,Yes
+PV00496,2021-04-15,2021,Pharmacist,Japan,66,Male,>60,Ibuprofen,NSAID,Oral,500,53,Tachycardia,Cardiovascular,Serious,Mild,Possible,Recovered,No,Yes,5,Yes
+PV00497,2021-11-11,2021,Nurse,France,70,Female,>60,Lisinopril,ACE Inhibitor,Oral,50,57,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Certain,Recovered,No,Yes,0,No
+PV00498,2021-11-10,2021,Nurse,India,27,Male,<30,Ciprofloxacin,Antibiotic,Oral,250,7,Nausea,Gastrointestinal,Non-Serious,Mild,Certain,Recovered,Unknown,Not Done,2,Yes
+PV00499,2022-04-23,2022,Hospital,Germany,64,Female,>60,Heparin,Anticoagulant,IV,500,38,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,Unknown,Not Done,4,No
+PV00500,2020-11-01,2020,Pharmacist,France,75,Male,>60,Ibuprofen,NSAID,Oral,1000,30,Hepatotoxicity,Hepatic,Serious,Mild,Possible,Not Recovered,No,Not Done,5,No
+PV00501,2023-11-06,2023,Physician,Germany,74,Female,>60,Ciprofloxacin,Antibiotic,Oral,50,48,Hepatotoxicity,Hepatic,Serious,Severe,Unlikely,Unknown,Yes,No,5,No
+PV00502,2021-10-22,2021,Physician,India,71,Female,>60,Heparin,Anticoagulant,IV,750,8,Bleeding,Haematological,Serious,Moderate,Certain,Recovering,Yes,No,1,Yes
+PV00503,2021-03-18,2021,Hospital,Germany,49,Male,46-60,Heparin,Anticoagulant,IV,200,34,QT Prolongation,Cardiovascular,Serious,Moderate,Possible,Unknown,Yes,Yes,1,No
+PV00504,2021-03-11,2021,Patient,USA,34,Male,30-45,Amoxicillin,Antibiotic,Oral,750,47,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Unlikely,Recovered,No,Yes,0,Yes
+PV00505,2021-07-16,2021,Hospital,UK,80,Female,>60,Ondansetron,Antiemetic,IV,750,36,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Possible,Recovered,No,Yes,2,Yes
+PV00506,2022-10-03,2022,Pharmacist,UK,18,Female,<30,Amlodipine,Calcium Blocker,Oral,500,23,QT Prolongation,Cardiovascular,Serious,Mild,Unlikely,Recovered,Unknown,Yes,1,Yes
+PV00507,2021-04-21,2021,Nurse,Japan,58,Female,46-60,Omeprazole,PPI,Oral,500,9,Constipation,Gastrointestinal,Non-Serious,Mild,Probable,Unknown,Unknown,Not Done,2,Yes
+PV00508,2021-07-14,2021,Nurse,UK,80,Female,>60,Warfarin,Anticoagulant,Oral,200,12,Nephrotoxicity,Renal,Serious,Moderate,Possible,Recovering,Yes,No,0,No
+PV00509,2023-01-28,2023,Hospital,Germany,84,Female,>60,Heparin,Anticoagulant,IV,750,32,Fatigue,General,Non-Serious,Mild,Unclassified,Recovered,Yes,Yes,2,No
+PV00510,2021-05-02,2021,Pharmacist,Canada,52,Male,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,750,14,Hepatotoxicity,Hepatic,Serious,Moderate,Unclassified,Recovered,Unknown,Yes,3,No
+PV00511,2022-07-13,2022,Hospital,Australia,76,Female,>60,Amlodipine,Calcium Blocker,Oral,750,19,Agranulocytosis,Haematological,Serious,Moderate,Possible,Recovering,No,Yes,4,Yes
+PV00512,2020-10-09,2020,Physician,Germany,82,Male,>60,Aspirin,Antiplatelet,Oral,50,16,Nephrotoxicity,Renal,Serious,Severe,Probable,Not Recovered,No,Yes,2,No
+PV00513,2021-12-16,2021,Physician,Australia,36,Male,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,1000,16,Tachycardia,Cardiovascular,Serious,Mild,Unlikely,Recovered,Yes,Not Done,3,Yes
+PV00514,2023-03-20,2023,Hospital,Germany,61,Male,>60,Ibuprofen,NSAID,Oral,500,2,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Possible,Not Recovered,Unknown,Not Done,5,No
+PV00515,2021-01-09,2021,Physician,Japan,73,Female,>60,Amoxicillin,Antibiotic,Oral,750,3,Muscle Pain,Musculoskeletal,Non-Serious,Severe,Unclassified,Recovering,No,No,3,No
+PV00516,2023-02-23,2023,Patient,Germany,29,Male,<30,Amlodipine,Calcium Blocker,Oral,750,53,Vomiting,Gastrointestinal,Non-Serious,Mild,Probable,Recovering,Unknown,No,0,Yes
+PV00517,2021-07-22,2021,Pharmacist,Australia,22,Male,<30,Morphine,Opioid Analgesic,IV,1000,28,Hepatotoxicity,Hepatic,Serious,Moderate,Certain,Not Recovered,No,Yes,5,Yes
+PV00518,2020-01-19,2020,Physician,Japan,67,Male,>60,Atorvastatin,Statin,Oral,250,22,Skin Rash,Dermatological,Non-Serious,Mild,Certain,Recovered,No,Not Done,3,No
+PV00519,2023-03-10,2023,Patient,France,50,Female,46-60,Atorvastatin,Statin,Oral,50,20,Skin Rash,Dermatological,Non-Serious,Moderate,Possible,Recovered,Unknown,Yes,2,Yes
+PV00520,2022-01-29,2022,Hospital,Australia,71,Male,>60,Atorvastatin,Statin,Oral,1000,20,Anaphylaxis,Immunological,Serious,Mild,Probable,Recovered,No,Not Done,0,No
+PV00521,2020-08-05,2020,Hospital,USA,25,Male,<30,Metformin,Antidiabetic,Oral,100,29,Anaphylaxis,Immunological,Serious,Severe,Probable,Recovering,Unknown,Yes,3,No
+PV00522,2021-11-11,2021,Patient,Germany,79,Female,>60,Amlodipine,Calcium Blocker,Oral,50,5,Fatigue,General,Non-Serious,Mild,Possible,Recovered,Yes,Not Done,0,No
+PV00523,2022-02-16,2022,Hospital,France,20,Female,<30,Ibuprofen,NSAID,Oral,100,34,Hepatotoxicity,Hepatic,Serious,Moderate,Probable,Recovered,Unknown,Not Done,1,Yes
+PV00524,2020-01-22,2020,Hospital,Germany,55,Female,46-60,Metformin,Antidiabetic,Oral,100,26,Hepatotoxicity,Hepatic,Serious,Moderate,Certain,Recovered,Yes,Not Done,5,No
+PV00525,2021-07-06,2021,Hospital,Australia,37,Female,30-45,Omeprazole,PPI,Oral,200,54,Headache,Neurological,Non-Serious,Moderate,Possible,Recovered,Yes,Not Done,1,No
+PV00526,2023-08-25,2023,Physician,Australia,47,Female,46-60,Amlodipine,Calcium Blocker,Oral,250,34,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Probable,Recovering,Unknown,Yes,0,No
+PV00527,2023-09-11,2023,Hospital,India,65,Male,>60,Amlodipine,Calcium Blocker,Oral,100,41,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Probable,Recovered,Unknown,Yes,3,Yes
+PV00528,2021-08-17,2021,Physician,Germany,82,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,1000,26,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Recovered,Unknown,Not Done,2,No
+PV00529,2022-07-05,2022,Nurse,Canada,65,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,50,59,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,Yes,Yes,4,Yes
+PV00530,2022-05-30,2022,Physician,Germany,45,Female,30-45,Aspirin,Antiplatelet,Oral,500,45,Skin Rash,Dermatological,Non-Serious,Moderate,Probable,Recovering,No,No,0,No
+PV00531,2023-12-14,2023,Physician,Japan,27,Female,<30,Lisinopril,ACE Inhibitor,Oral,200,9,Nephrotoxicity,Renal,Serious,Severe,Probable,Recovering,Unknown,Yes,5,Yes
+PV00532,2022-04-21,2022,Hospital,India,34,Male,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,1000,50,Constipation,Gastrointestinal,Non-Serious,Moderate,Probable,Fatal,Unknown,Yes,4,No
+PV00533,2021-01-01,2021,Patient,USA,42,Male,30-45,Morphine,Opioid Analgesic,IV,200,15,Muscle Pain,Musculoskeletal,Non-Serious,Severe,Possible,Recovered,No,No,2,No
+PV00534,2020-02-12,2020,Hospital,Germany,34,Female,30-45,Omeprazole,PPI,Oral,100,57,Nausea,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,Yes,Not Done,0,No
+PV00535,2023-02-08,2023,Pharmacist,Australia,40,Female,30-45,Ondansetron,Antiemetic,IV,750,32,Fatigue,General,Non-Serious,Severe,Certain,Recovered,Unknown,Not Done,5,No
+PV00536,2022-08-01,2022,Physician,India,60,Male,46-60,Aspirin,Antiplatelet,Oral,50,34,Fatigue,General,Non-Serious,Mild,Possible,Not Recovered,Unknown,Not Done,1,No
+PV00537,2020-11-26,2020,Pharmacist,Canada,50,Male,46-60,Amlodipine,Calcium Blocker,Oral,200,16,Fatigue,General,Non-Serious,Mild,Unclassified,Not Recovered,Yes,No,5,Yes
+PV00538,2023-04-02,2023,Patient,Germany,36,Male,30-45,Atorvastatin,Statin,Oral,500,59,Skin Rash,Dermatological,Non-Serious,Mild,Unlikely,Recovered,Yes,Yes,5,Yes
+PV00539,2022-10-11,2022,Hospital,USA,82,Female,>60,Heparin,Anticoagulant,IV,750,56,Fatigue,General,Non-Serious,Severe,Probable,Not Recovered,No,Not Done,0,Yes
+PV00540,2020-10-21,2020,Hospital,France,23,Male,<30,Warfarin,Anticoagulant,Oral,750,49,Headache,Neurological,Non-Serious,Severe,Unclassified,Fatal,No,No,1,Yes
+PV00541,2023-04-25,2023,Hospital,USA,73,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,200,21,Hypotension,Cardiovascular,Serious,Moderate,Unlikely,Recovering,Yes,No,5,No
+PV00542,2021-02-23,2021,Hospital,UK,57,Female,46-60,Lisinopril,ACE Inhibitor,Oral,750,50,Anaphylaxis,Immunological,Serious,Moderate,Unclassified,Recovered,Unknown,Not Done,1,No
+PV00543,2021-05-26,2021,Physician,Canada,80,Female,>60,Ondansetron,Antiemetic,IV,100,11,Anaphylaxis,Immunological,Serious,Moderate,Probable,Recovering,Yes,Yes,4,No
+PV00544,2020-03-28,2020,Patient,France,71,Male,>60,Warfarin,Anticoagulant,Oral,750,4,Hepatotoxicity,Hepatic,Serious,Mild,Probable,Not Recovered,No,No,5,No
+PV00545,2022-11-27,2022,Physician,UK,18,Female,<30,Ondansetron,Antiemetic,IV,500,21,Bleeding,Haematological,Serious,Mild,Certain,Recovered,Unknown,Not Done,4,Yes
+PV00546,2021-09-12,2021,Pharmacist,Australia,84,Male,>60,Heparin,Anticoagulant,IV,500,47,Tachycardia,Cardiovascular,Serious,Moderate,Probable,Recovered,Unknown,Not Done,3,Yes
+PV00547,2020-10-09,2020,Hospital,India,29,Male,<30,Ciprofloxacin,Antibiotic,Oral,1000,56,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Probable,Not Recovered,Unknown,Not Done,1,No
+PV00548,2020-06-01,2020,Hospital,Australia,69,Male,>60,Ondansetron,Antiemetic,IV,50,45,Insomnia,Neurological,Non-Serious,Mild,Unclassified,Unknown,Unknown,Not Done,3,No
+PV00549,2023-10-17,2023,Pharmacist,Australia,66,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,250,58,Dizziness,Neurological,Non-Serious,Severe,Unlikely,Recovered,Yes,No,0,Yes
+PV00550,2022-10-07,2022,Pharmacist,UK,23,Male,<30,Omeprazole,PPI,Oral,750,45,Hepatotoxicity,Hepatic,Serious,Moderate,Probable,Fatal,Unknown,Yes,1,No
+PV00551,2021-02-17,2021,Nurse,Canada,84,Male,>60,Atorvastatin,Statin,Oral,750,57,Skin Rash,Dermatological,Non-Serious,Mild,Probable,Recovering,Yes,Yes,4,No
+PV00552,2023-10-27,2023,Pharmacist,India,49,Female,46-60,Amoxicillin,Antibiotic,Oral,200,47,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Possible,Not Recovered,Unknown,Yes,4,No
+PV00553,2021-04-29,2021,Physician,Canada,83,Female,>60,Omeprazole,PPI,Oral,50,6,Agranulocytosis,Haematological,Serious,Moderate,Probable,Recovering,Yes,Not Done,5,No
+PV00554,2022-07-26,2022,Nurse,Canada,49,Male,46-60,Heparin,Anticoagulant,IV,250,51,Tachycardia,Cardiovascular,Serious,Mild,Probable,Recovered,Unknown,Not Done,3,Yes
+PV00555,2023-06-11,2023,Hospital,Japan,51,Female,46-60,Amlodipine,Calcium Blocker,Oral,100,28,Tachycardia,Cardiovascular,Serious,Mild,Probable,Recovered,No,No,2,No
+PV00556,2023-11-06,2023,Pharmacist,France,32,Male,30-45,Ondansetron,Antiemetic,IV,500,28,Agranulocytosis,Haematological,Serious,Moderate,Unclassified,Recovered,Yes,Yes,0,Yes
+PV00557,2020-01-19,2020,Pharmacist,UK,79,Male,>60,Amlodipine,Calcium Blocker,Oral,100,3,Tachycardia,Cardiovascular,Serious,Moderate,Possible,Recovered,No,Not Done,1,Yes
+PV00558,2022-01-27,2022,Patient,USA,30,Female,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,1000,1,Hypotension,Cardiovascular,Serious,Moderate,Possible,Recovered,No,Not Done,0,No
+PV00559,2023-09-02,2023,Nurse,India,81,Male,>60,Lisinopril,ACE Inhibitor,Oral,750,29,Pruritus,Dermatological,Non-Serious,Moderate,Unclassified,Recovering,Yes,Yes,4,Yes
+PV00560,2020-10-31,2020,Hospital,India,43,Male,30-45,Paracetamol,Analgesic,Oral,100,3,Insomnia,Neurological,Non-Serious,Mild,Possible,Recovered,Unknown,Yes,0,Yes
+PV00561,2021-06-12,2021,Nurse,India,79,Male,>60,Atorvastatin,Statin,Oral,500,43,Tachycardia,Cardiovascular,Serious,Mild,Possible,Recovering,Unknown,Not Done,4,No
+PV00562,2022-03-04,2022,Nurse,France,49,Female,46-60,Metformin,Antidiabetic,Oral,500,16,Pruritus,Dermatological,Non-Serious,Mild,Possible,Recovering,Yes,Yes,0,No
+PV00563,2021-05-13,2021,Hospital,Australia,58,Male,46-60,Paracetamol,Analgesic,Oral,500,44,Dizziness,Neurological,Non-Serious,Mild,Unlikely,Recovering,Yes,Not Done,2,No
+PV00564,2022-08-19,2022,Nurse,Japan,36,Male,30-45,Morphine,Opioid Analgesic,IV,100,41,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Possible,Recovered,Yes,Yes,5,Yes
+PV00565,2023-06-09,2023,Pharmacist,USA,74,Female,>60,Amoxicillin,Antibiotic,Oral,1000,18,Muscle Pain,Musculoskeletal,Non-Serious,Severe,Probable,Recovered,Yes,No,5,Yes
+PV00566,2021-12-16,2021,Nurse,UK,23,Male,<30,Morphine,Opioid Analgesic,IV,50,47,Fatigue,General,Non-Serious,Moderate,Unclassified,Recovered,Unknown,Not Done,0,Yes
+PV00567,2021-11-15,2021,Physician,Japan,66,Female,>60,Morphine,Opioid Analgesic,IV,200,18,QT Prolongation,Cardiovascular,Serious,Mild,Unlikely,Recovered,Yes,No,4,No
+PV00568,2020-01-03,2020,Pharmacist,Australia,84,Male,>60,Ibuprofen,NSAID,Oral,250,54,Insomnia,Neurological,Non-Serious,Moderate,Possible,Not Recovered,No,Yes,3,Yes
+PV00569,2022-04-22,2022,Pharmacist,India,77,Female,>60,Warfarin,Anticoagulant,Oral,200,58,Constipation,Gastrointestinal,Non-Serious,Mild,Unclassified,Recovered,Unknown,Not Done,1,Yes
+PV00570,2023-07-03,2023,Physician,Japan,79,Male,>60,Paracetamol,Analgesic,Oral,500,49,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Possible,Recovered,Unknown,Yes,0,No
+PV00571,2023-03-05,2023,Nurse,Australia,53,Male,46-60,Omeprazole,PPI,Oral,100,9,Hepatotoxicity,Hepatic,Serious,Moderate,Unlikely,Not Recovered,No,Not Done,1,No
+PV00572,2020-02-13,2020,Nurse,Germany,81,Female,>60,Paracetamol,Analgesic,Oral,750,29,Hepatotoxicity,Hepatic,Serious,Mild,Possible,Recovered,No,Not Done,5,No
+PV00573,2021-02-04,2021,Patient,Canada,46,Female,46-60,Atorvastatin,Statin,Oral,200,16,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovering,Unknown,No,3,Yes
+PV00574,2022-07-26,2022,Pharmacist,USA,79,Male,>60,Heparin,Anticoagulant,IV,250,12,Headache,Neurological,Non-Serious,Moderate,Possible,Recovered,Yes,Not Done,2,No
+PV00575,2022-11-29,2022,Nurse,India,74,Male,>60,Ondansetron,Antiemetic,IV,100,45,Anaphylaxis,Immunological,Serious,Mild,Possible,Unknown,Yes,Yes,3,No
+PV00576,2023-05-15,2023,Physician,Australia,28,Female,<30,Morphine,Opioid Analgesic,IV,50,16,Constipation,Gastrointestinal,Non-Serious,Mild,Possible,Recovered,Yes,No,1,Yes
+PV00577,2021-10-19,2021,Hospital,Australia,40,Female,30-45,Paracetamol,Analgesic,Oral,250,32,Vomiting,Gastrointestinal,Non-Serious,Moderate,Possible,Recovering,Unknown,Not Done,2,Yes
+PV00578,2023-05-30,2023,Physician,Germany,55,Female,46-60,Ondansetron,Antiemetic,IV,250,1,Skin Rash,Dermatological,Non-Serious,Moderate,Unlikely,Recovering,Unknown,Not Done,5,No
+PV00579,2022-07-11,2022,Pharmacist,India,30,Male,30-45,Amoxicillin,Antibiotic,Oral,500,36,Vomiting,Gastrointestinal,Non-Serious,Severe,Certain,Not Recovered,No,Yes,3,Yes
+PV00580,2022-06-05,2022,Nurse,Canada,40,Female,30-45,Atorvastatin,Statin,Oral,1000,6,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Not Recovered,Unknown,No,0,No
+PV00581,2021-01-26,2021,Physician,USA,45,Male,30-45,Paracetamol,Analgesic,Oral,750,1,Pruritus,Dermatological,Non-Serious,Moderate,Probable,Recovered,Unknown,No,2,No
+PV00582,2022-04-07,2022,Pharmacist,France,22,Male,<30,Ibuprofen,NSAID,Oral,500,56,Tachycardia,Cardiovascular,Serious,Severe,Unlikely,Recovered,No,Not Done,5,Yes
+PV00583,2021-03-30,2021,Physician,USA,76,Female,>60,Warfarin,Anticoagulant,Oral,500,40,Skin Rash,Dermatological,Non-Serious,Moderate,Certain,Not Recovered,Unknown,No,0,No
+PV00584,2022-06-11,2022,Hospital,Australia,71,Female,>60,Metformin,Antidiabetic,Oral,500,38,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Unclassified,Recovered,Unknown,No,2,No
+PV00585,2021-04-02,2021,Patient,France,78,Male,>60,Paracetamol,Analgesic,Oral,1000,3,Agranulocytosis,Haematological,Serious,Severe,Probable,Recovered,Unknown,No,4,Yes
+PV00586,2022-03-13,2022,Nurse,Germany,30,Female,30-45,Lisinopril,ACE Inhibitor,Oral,50,52,Headache,Neurological,Non-Serious,Severe,Unlikely,Recovered,Unknown,Not Done,5,Yes
+PV00587,2021-05-15,2021,Hospital,India,65,Female,>60,Ondansetron,Antiemetic,IV,200,35,Anaphylaxis,Immunological,Serious,Mild,Certain,Unknown,Unknown,No,0,Yes
+PV00588,2020-07-25,2020,Patient,USA,49,Female,46-60,Warfarin,Anticoagulant,Oral,750,43,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Unclassified,Recovered,Unknown,Yes,4,No
+PV00589,2020-12-04,2020,Patient,UK,27,Male,<30,Ibuprofen,NSAID,Oral,500,25,Hepatotoxicity,Hepatic,Serious,Mild,Possible,Not Recovered,Unknown,Not Done,1,Yes
+PV00590,2022-07-27,2022,Pharmacist,Australia,78,Male,>60,Lisinopril,ACE Inhibitor,Oral,750,25,Pruritus,Dermatological,Non-Serious,Mild,Possible,Unknown,Yes,Yes,5,Yes
+PV00591,2021-06-23,2021,Physician,USA,72,Female,>60,Heparin,Anticoagulant,IV,100,5,Hypotension,Cardiovascular,Serious,Moderate,Possible,Recovered,Yes,Not Done,1,No
+PV00592,2023-02-10,2023,Nurse,Canada,21,Male,<30,Paracetamol,Analgesic,Oral,1000,42,Nausea,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,Unknown,No,2,No
+PV00593,2022-07-02,2022,Pharmacist,Australia,78,Female,>60,Morphine,Opioid Analgesic,IV,250,27,Insomnia,Neurological,Non-Serious,Moderate,Probable,Unknown,No,Yes,4,Yes
+PV00594,2023-09-28,2023,Hospital,India,61,Female,>60,Aspirin,Antiplatelet,Oral,250,41,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Unclassified,Recovered,Unknown,No,5,No
+PV00595,2022-12-23,2022,Hospital,France,82,Female,>60,Heparin,Anticoagulant,IV,50,7,Skin Rash,Dermatological,Non-Serious,Moderate,Probable,Not Recovered,No,Not Done,5,Yes
+PV00596,2021-12-21,2021,Physician,Canada,64,Female,>60,Aspirin,Antiplatelet,Oral,500,29,Pruritus,Dermatological,Non-Serious,Severe,Certain,Recovering,No,Not Done,0,No
+PV00597,2022-12-02,2022,Patient,France,76,Female,>60,Atorvastatin,Statin,Oral,100,15,Fatigue,General,Non-Serious,Severe,Unlikely,Unknown,Unknown,No,2,No
+PV00598,2023-04-22,2023,Nurse,Canada,45,Female,30-45,Atorvastatin,Statin,Oral,100,26,Agranulocytosis,Haematological,Serious,Moderate,Probable,Recovering,No,No,5,No
+PV00599,2022-05-25,2022,Pharmacist,USA,83,Male,>60,Lisinopril,ACE Inhibitor,Oral,500,40,Skin Rash,Dermatological,Non-Serious,Moderate,Possible,Recovered,Unknown,No,1,Yes
+PV00600,2021-10-01,2021,Pharmacist,UK,47,Female,46-60,Amlodipine,Calcium Blocker,Oral,100,20,QT Prolongation,Cardiovascular,Serious,Severe,Unlikely,Recovering,No,Yes,4,Yes
+PV00601,2023-06-16,2023,Hospital,Canada,76,Male,>60,Omeprazole,PPI,Oral,1000,56,Agranulocytosis,Haematological,Serious,Mild,Possible,Recovered,No,No,0,No
+PV00602,2020-06-27,2020,Physician,UK,52,Male,46-60,Amlodipine,Calcium Blocker,Oral,250,20,Insomnia,Neurological,Non-Serious,Mild,Possible,Recovering,Yes,Yes,0,No
+PV00603,2023-05-15,2023,Patient,Australia,25,Female,<30,Lisinopril,ACE Inhibitor,Oral,750,31,Headache,Neurological,Non-Serious,Moderate,Probable,Recovered,No,No,4,No
+PV00604,2022-08-02,2022,Patient,Germany,29,Female,<30,Ibuprofen,NSAID,Oral,50,17,Nausea,Gastrointestinal,Non-Serious,Severe,Unclassified,Recovered,Unknown,Not Done,2,Yes
+PV00605,2022-12-30,2022,Hospital,France,67,Female,>60,Ondansetron,Antiemetic,IV,200,44,Bleeding,Haematological,Serious,Mild,Possible,Recovered,Unknown,No,1,Yes
+PV00606,2021-07-17,2021,Pharmacist,UK,49,Female,46-60,Omeprazole,PPI,Oral,250,15,Constipation,Gastrointestinal,Non-Serious,Mild,Unclassified,Not Recovered,Unknown,No,3,No
+PV00607,2020-12-25,2020,Physician,USA,73,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,1000,11,Constipation,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Yes,No,3,Yes
+PV00608,2020-02-08,2020,Patient,Japan,27,Female,<30,Ibuprofen,NSAID,Oral,750,28,Anaphylaxis,Immunological,Serious,Mild,Possible,Recovered,No,No,4,No
+PV00609,2023-01-14,2023,Pharmacist,UK,43,Female,30-45,Ciprofloxacin,Antibiotic,Oral,250,4,Insomnia,Neurological,Non-Serious,Mild,Probable,Fatal,Yes,Yes,5,Yes
+PV00610,2020-01-31,2020,Pharmacist,Japan,19,Male,<30,Insulin Glargine,Antidiabetic,Subcutaneous,100,55,Tachycardia,Cardiovascular,Serious,Moderate,Possible,Recovered,Yes,Yes,5,Yes
+PV00611,2023-12-18,2023,Nurse,USA,27,Male,<30,Morphine,Opioid Analgesic,IV,50,46,Agranulocytosis,Haematological,Serious,Mild,Certain,Recovered,Yes,No,0,Yes
+PV00612,2023-06-24,2023,Pharmacist,Australia,82,Female,>60,Metformin,Antidiabetic,Oral,100,31,Nephrotoxicity,Renal,Serious,Mild,Unlikely,Recovered,No,Not Done,1,Yes
+PV00613,2022-02-28,2022,Physician,Canada,26,Male,<30,Atorvastatin,Statin,Oral,50,13,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Possible,Unknown,No,No,0,No
+PV00614,2020-04-15,2020,Nurse,UK,32,Female,30-45,Heparin,Anticoagulant,IV,500,15,Fatigue,General,Non-Serious,Mild,Probable,Recovering,Unknown,Not Done,0,Yes
+PV00615,2021-10-21,2021,Hospital,Japan,57,Female,46-60,Paracetamol,Analgesic,Oral,750,26,Constipation,Gastrointestinal,Non-Serious,Mild,Possible,Not Recovered,Unknown,Not Done,3,No
+PV00616,2022-11-27,2022,Pharmacist,USA,61,Female,>60,Morphine,Opioid Analgesic,IV,500,19,Hepatotoxicity,Hepatic,Serious,Moderate,Probable,Not Recovered,No,No,3,No
+PV00617,2020-12-10,2020,Physician,India,76,Male,>60,Omeprazole,PPI,Oral,200,32,Tachycardia,Cardiovascular,Serious,Mild,Probable,Unknown,Unknown,Yes,4,No
+PV00618,2022-09-05,2022,Nurse,France,23,Male,<30,Warfarin,Anticoagulant,Oral,750,13,Agranulocytosis,Haematological,Serious,Moderate,Possible,Recovering,No,Yes,3,No
+PV00619,2022-12-31,2022,Physician,Canada,56,Male,46-60,Ondansetron,Antiemetic,IV,1000,25,Bleeding,Haematological,Serious,Moderate,Probable,Recovered,Yes,No,3,No
+PV00620,2023-12-06,2023,Nurse,Japan,70,Male,>60,Omeprazole,PPI,Oral,750,3,Hypotension,Cardiovascular,Serious,Mild,Unlikely,Recovered,Yes,No,4,Yes
+PV00621,2021-12-12,2021,Hospital,Australia,55,Female,46-60,Omeprazole,PPI,Oral,200,55,Hypotension,Cardiovascular,Serious,Moderate,Probable,Recovered,No,Yes,2,Yes
+PV00622,2021-01-21,2021,Nurse,France,27,Female,<30,Atorvastatin,Statin,Oral,50,59,Dizziness,Neurological,Non-Serious,Mild,Possible,Recovering,No,Not Done,4,No
+PV00623,2020-11-03,2020,Physician,India,79,Male,>60,Amoxicillin,Antibiotic,Oral,100,25,Anaphylaxis,Immunological,Serious,Mild,Probable,Recovering,Yes,Yes,3,No
+PV00624,2021-01-22,2021,Physician,Germany,39,Female,30-45,Warfarin,Anticoagulant,Oral,750,13,Dizziness,Neurological,Non-Serious,Moderate,Possible,Recovered,Yes,Yes,3,Yes
+PV00625,2022-07-20,2022,Patient,France,71,Female,>60,Lisinopril,ACE Inhibitor,Oral,250,33,Pruritus,Dermatological,Non-Serious,Moderate,Probable,Recovered,No,No,1,Yes
+PV00626,2020-11-23,2020,Patient,Japan,40,Male,30-45,Ibuprofen,NSAID,Oral,50,8,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Unlikely,Recovering,Yes,Not Done,4,No
+PV00627,2023-07-19,2023,Nurse,India,45,Female,30-45,Atorvastatin,Statin,Oral,1000,55,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Recovering,Yes,Not Done,4,Yes
+PV00628,2023-04-09,2023,Physician,Germany,30,Male,30-45,Omeprazole,PPI,Oral,750,21,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Certain,Recovering,No,Not Done,2,Yes
+PV00629,2023-05-09,2023,Patient,Canada,32,Female,30-45,Amlodipine,Calcium Blocker,Oral,250,52,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Recovered,Yes,Not Done,3,Yes
+PV00630,2021-02-20,2021,Nurse,Australia,47,Male,46-60,Ciprofloxacin,Antibiotic,Oral,200,57,Fatigue,General,Non-Serious,Moderate,Unlikely,Recovered,Yes,No,2,Yes
+PV00631,2020-05-19,2020,Nurse,Canada,26,Male,<30,Heparin,Anticoagulant,IV,100,33,Pruritus,Dermatological,Non-Serious,Moderate,Unclassified,Recovered,Yes,Yes,2,No
+PV00632,2023-07-15,2023,Pharmacist,India,79,Female,>60,Paracetamol,Analgesic,Oral,1000,1,Headache,Neurological,Non-Serious,Moderate,Probable,Recovered,Yes,Not Done,2,No
+PV00633,2021-02-19,2021,Physician,Germany,34,Male,30-45,Ciprofloxacin,Antibiotic,Oral,200,58,Constipation,Gastrointestinal,Non-Serious,Moderate,Possible,Unknown,Yes,No,5,Yes
+PV00634,2021-09-05,2021,Physician,India,67,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,1000,37,Constipation,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,No,Not Done,0,Yes
+PV00635,2022-05-05,2022,Nurse,Germany,28,Male,<30,Ciprofloxacin,Antibiotic,Oral,100,49,Fatigue,General,Non-Serious,Mild,Probable,Recovered,No,Not Done,3,No
+PV00636,2022-10-26,2022,Nurse,Canada,34,Male,30-45,Ondansetron,Antiemetic,IV,50,19,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Probable,Recovering,Unknown,Yes,4,No
+PV00637,2023-08-15,2023,Nurse,Australia,66,Female,>60,Morphine,Opioid Analgesic,IV,750,36,Vomiting,Gastrointestinal,Non-Serious,Severe,Certain,Not Recovered,Unknown,Not Done,0,No
+PV00638,2020-03-23,2020,Patient,Canada,77,Male,>60,Amoxicillin,Antibiotic,Oral,500,58,Insomnia,Neurological,Non-Serious,Mild,Probable,Recovered,Unknown,No,3,No
+PV00639,2020-07-28,2020,Hospital,UK,18,Male,<30,Heparin,Anticoagulant,IV,50,48,Constipation,Gastrointestinal,Non-Serious,Severe,Unclassified,Recovered,No,No,1,No
+PV00640,2022-07-11,2022,Hospital,Japan,21,Female,<30,Amlodipine,Calcium Blocker,Oral,50,9,Hepatotoxicity,Hepatic,Serious,Mild,Possible,Recovered,Unknown,Yes,5,Yes
+PV00641,2022-03-12,2022,Physician,Japan,42,Male,30-45,Paracetamol,Analgesic,Oral,200,3,Hepatotoxicity,Hepatic,Serious,Mild,Possible,Recovering,Yes,Not Done,1,No
+PV00642,2023-10-15,2023,Patient,Canada,37,Male,30-45,Ondansetron,Antiemetic,IV,500,10,Fatigue,General,Non-Serious,Mild,Probable,Recovered,No,Not Done,2,No
+PV00643,2023-04-01,2023,Pharmacist,UK,32,Male,30-45,Metformin,Antidiabetic,Oral,50,12,Headache,Neurological,Non-Serious,Severe,Probable,Not Recovered,Yes,Yes,1,Yes
+PV00644,2023-03-01,2023,Hospital,Japan,29,Male,<30,Lisinopril,ACE Inhibitor,Oral,50,23,Pruritus,Dermatological,Non-Serious,Mild,Probable,Recovered,Unknown,No,1,No
+PV00645,2023-11-02,2023,Physician,India,47,Male,46-60,Aspirin,Antiplatelet,Oral,500,21,Hepatotoxicity,Hepatic,Serious,Moderate,Unlikely,Recovered,Yes,Not Done,5,No
+PV00646,2023-03-12,2023,Physician,Canada,55,Female,46-60,Morphine,Opioid Analgesic,IV,1000,58,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Possible,Recovered,Unknown,Not Done,4,No
+PV00647,2020-03-10,2020,Hospital,Australia,22,Male,<30,Heparin,Anticoagulant,IV,1000,49,Hepatotoxicity,Hepatic,Serious,Mild,Probable,Recovered,Unknown,Yes,2,Yes
+PV00648,2021-10-22,2021,Hospital,USA,35,Male,30-45,Heparin,Anticoagulant,IV,100,28,Bleeding,Haematological,Serious,Severe,Possible,Recovering,Yes,Not Done,1,Yes
+PV00649,2020-12-10,2020,Hospital,Germany,27,Male,<30,Amlodipine,Calcium Blocker,Oral,100,52,Nephrotoxicity,Renal,Serious,Mild,Unlikely,Not Recovered,Unknown,Not Done,4,Yes
+PV00650,2020-11-06,2020,Physician,Canada,70,Female,>60,Amlodipine,Calcium Blocker,Oral,750,37,Fatigue,General,Non-Serious,Mild,Unclassified,Recovered,Unknown,No,0,No
+PV00651,2022-01-21,2022,Pharmacist,Japan,76,Male,>60,Morphine,Opioid Analgesic,IV,1000,2,Headache,Neurological,Non-Serious,Moderate,Certain,Recovering,Unknown,No,3,Yes
+PV00652,2021-12-17,2021,Patient,Canada,56,Female,46-60,Amlodipine,Calcium Blocker,Oral,200,59,Constipation,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,No,No,3,No
+PV00653,2021-11-04,2021,Hospital,Germany,75,Male,>60,Heparin,Anticoagulant,IV,500,55,Anaphylaxis,Immunological,Serious,Mild,Certain,Recovering,No,Not Done,5,No
+PV00654,2020-04-20,2020,Physician,India,57,Female,46-60,Ibuprofen,NSAID,Oral,250,1,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Possible,Recovered,No,Not Done,4,Yes
+PV00655,2021-11-08,2021,Patient,Germany,39,Female,30-45,Amlodipine,Calcium Blocker,Oral,50,35,Dizziness,Neurological,Non-Serious,Mild,Probable,Not Recovered,Yes,No,0,Yes
+PV00656,2021-10-18,2021,Physician,France,30,Male,30-45,Ondansetron,Antiemetic,IV,50,38,Tachycardia,Cardiovascular,Serious,Moderate,Possible,Not Recovered,No,Yes,5,Yes
+PV00657,2023-06-16,2023,Patient,Australia,31,Male,30-45,Warfarin,Anticoagulant,Oral,100,8,Hepatotoxicity,Hepatic,Serious,Severe,Unlikely,Recovered,Yes,Not Done,0,No
+PV00658,2023-06-22,2023,Patient,France,48,Male,46-60,Paracetamol,Analgesic,Oral,750,56,Pruritus,Dermatological,Non-Serious,Severe,Probable,Unknown,Yes,No,0,Yes
+PV00659,2023-05-25,2023,Hospital,Japan,40,Male,30-45,Paracetamol,Analgesic,Oral,750,34,Bleeding,Haematological,Serious,Mild,Possible,Recovered,Yes,Yes,5,No
+PV00660,2022-01-23,2022,Physician,Germany,76,Female,>60,Ibuprofen,NSAID,Oral,1000,18,QT Prolongation,Cardiovascular,Serious,Mild,Unclassified,Not Recovered,Unknown,Not Done,3,Yes
+PV00661,2020-01-19,2020,Hospital,India,32,Male,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,200,43,Nephrotoxicity,Renal,Serious,Mild,Possible,Recovering,No,Not Done,3,Yes
+PV00662,2020-05-01,2020,Physician,Japan,52,Male,46-60,Ibuprofen,NSAID,Oral,100,48,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Probable,Recovered,No,Not Done,2,Yes
+PV00663,2022-12-24,2022,Nurse,UK,67,Female,>60,Amoxicillin,Antibiotic,Oral,1000,35,QT Prolongation,Cardiovascular,Serious,Mild,Possible,Recovering,Yes,No,5,Yes
+PV00664,2022-05-29,2022,Nurse,Australia,54,Male,46-60,Lisinopril,ACE Inhibitor,Oral,500,15,Insomnia,Neurological,Non-Serious,Mild,Probable,Recovered,Yes,No,3,No
+PV00665,2023-04-28,2023,Hospital,Germany,33,Male,30-45,Ondansetron,Antiemetic,IV,250,4,Dizziness,Neurological,Non-Serious,Moderate,Probable,Fatal,No,No,2,Yes
+PV00666,2022-03-02,2022,Physician,Australia,25,Male,<30,Amlodipine,Calcium Blocker,Oral,100,15,Constipation,Gastrointestinal,Non-Serious,Moderate,Unclassified,Recovered,No,No,3,Yes
+PV00667,2022-09-02,2022,Patient,Germany,74,Female,>60,Metformin,Antidiabetic,Oral,200,35,QT Prolongation,Cardiovascular,Serious,Mild,Probable,Recovered,No,No,4,Yes
+PV00668,2021-07-25,2021,Hospital,France,56,Male,46-60,Ondansetron,Antiemetic,IV,200,34,Bleeding,Haematological,Serious,Severe,Probable,Not Recovered,Unknown,Yes,5,No
+PV00669,2021-05-08,2021,Patient,UK,73,Male,>60,Aspirin,Antiplatelet,Oral,750,44,Hypotension,Cardiovascular,Serious,Mild,Unclassified,Recovered,Unknown,Yes,1,Yes
+PV00670,2023-12-18,2023,Pharmacist,Australia,32,Male,30-45,Ciprofloxacin,Antibiotic,Oral,500,58,Vomiting,Gastrointestinal,Non-Serious,Moderate,Probable,Recovering,Yes,No,2,Yes
+PV00671,2022-04-14,2022,Patient,Germany,80,Female,>60,Warfarin,Anticoagulant,Oral,50,42,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Unclassified,Unknown,Unknown,Not Done,3,Yes
+PV00672,2022-09-05,2022,Nurse,UK,58,Female,46-60,Amoxicillin,Antibiotic,Oral,500,5,Fatigue,General,Non-Serious,Severe,Unlikely,Recovered,Unknown,Not Done,0,Yes
+PV00673,2022-01-28,2022,Pharmacist,India,39,Male,30-45,Omeprazole,PPI,Oral,200,11,Insomnia,Neurological,Non-Serious,Moderate,Unlikely,Unknown,No,Yes,3,No
+PV00674,2020-08-12,2020,Nurse,Australia,31,Male,30-45,Aspirin,Antiplatelet,Oral,50,18,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Unclassified,Recovered,Unknown,Not Done,2,No
+PV00675,2022-12-28,2022,Nurse,Germany,64,Male,>60,Heparin,Anticoagulant,IV,200,47,Headache,Neurological,Non-Serious,Moderate,Unclassified,Not Recovered,No,Not Done,1,Yes
+PV00676,2021-12-18,2021,Hospital,USA,42,Female,30-45,Morphine,Opioid Analgesic,IV,1000,42,Anaphylaxis,Immunological,Serious,Mild,Probable,Recovered,Yes,Yes,0,No
+PV00677,2023-09-19,2023,Hospital,Australia,42,Male,30-45,Amlodipine,Calcium Blocker,Oral,100,35,Nausea,Gastrointestinal,Non-Serious,Moderate,Probable,Recovered,No,No,2,No
+PV00678,2023-05-22,2023,Patient,Canada,38,Male,30-45,Ciprofloxacin,Antibiotic,Oral,200,45,Skin Rash,Dermatological,Non-Serious,Mild,Probable,Recovered,Unknown,No,1,Yes
+PV00679,2022-09-04,2022,Patient,Japan,59,Male,46-60,Amlodipine,Calcium Blocker,Oral,750,54,Tachycardia,Cardiovascular,Serious,Mild,Possible,Recovered,Yes,Not Done,2,No
+PV00680,2021-10-17,2021,Pharmacist,USA,76,Female,>60,Amoxicillin,Antibiotic,Oral,250,6,Dizziness,Neurological,Non-Serious,Moderate,Probable,Recovered,Unknown,No,1,Yes
+PV00681,2023-09-18,2023,Patient,Canada,77,Male,>60,Omeprazole,PPI,Oral,250,4,Hypotension,Cardiovascular,Serious,Severe,Possible,Recovered,No,Not Done,2,Yes
+PV00682,2021-12-03,2021,Pharmacist,Australia,24,Male,<30,Amoxicillin,Antibiotic,Oral,1000,47,Dizziness,Neurological,Non-Serious,Moderate,Probable,Recovered,Unknown,Not Done,4,Yes
+PV00683,2020-01-17,2020,Physician,USA,60,Male,46-60,Omeprazole,PPI,Oral,200,17,Dizziness,Neurological,Non-Serious,Mild,Unlikely,Unknown,Yes,No,3,Yes
+PV00684,2021-09-21,2021,Nurse,Australia,45,Female,30-45,Ciprofloxacin,Antibiotic,Oral,250,29,Nausea,Gastrointestinal,Non-Serious,Moderate,Probable,Recovered,No,Not Done,5,No
+PV00685,2023-02-21,2023,Pharmacist,India,69,Male,>60,Atorvastatin,Statin,Oral,100,37,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Recovering,Unknown,Not Done,3,No
+PV00686,2021-04-05,2021,Pharmacist,Germany,36,Male,30-45,Paracetamol,Analgesic,Oral,500,42,Insomnia,Neurological,Non-Serious,Mild,Probable,Unknown,Unknown,Yes,4,No
+PV00687,2020-10-07,2020,Hospital,France,37,Male,30-45,Metformin,Antidiabetic,Oral,500,6,Agranulocytosis,Haematological,Serious,Mild,Possible,Recovered,Unknown,Not Done,1,No
+PV00688,2022-11-19,2022,Pharmacist,UK,71,Female,>60,Atorvastatin,Statin,Oral,250,45,Nephrotoxicity,Renal,Serious,Mild,Unlikely,Recovered,Yes,Yes,5,Yes
+PV00689,2021-11-22,2021,Pharmacist,Germany,39,Female,30-45,Omeprazole,PPI,Oral,250,52,Nausea,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Yes,Yes,5,Yes
+PV00690,2020-05-27,2020,Patient,France,74,Female,>60,Morphine,Opioid Analgesic,IV,750,9,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Probable,Recovered,Yes,No,5,No
+PV00691,2020-10-04,2020,Patient,Japan,54,Female,46-60,Ondansetron,Antiemetic,IV,750,58,Vomiting,Gastrointestinal,Non-Serious,Mild,Unclassified,Recovered,Unknown,Not Done,0,Yes
+PV00692,2021-08-02,2021,Physician,Germany,24,Female,<30,Amlodipine,Calcium Blocker,Oral,250,19,Headache,Neurological,Non-Serious,Mild,Probable,Not Recovered,Unknown,Not Done,4,No
+PV00693,2021-02-18,2021,Physician,Germany,78,Female,>60,Ciprofloxacin,Antibiotic,Oral,500,19,Vomiting,Gastrointestinal,Non-Serious,Severe,Unlikely,Recovered,No,No,1,No
+PV00694,2020-07-12,2020,Pharmacist,Japan,19,Female,<30,Morphine,Opioid Analgesic,IV,250,24,Bleeding,Haematological,Serious,Moderate,Unlikely,Recovered,No,Not Done,4,Yes
+PV00695,2023-02-04,2023,Nurse,USA,48,Male,46-60,Ciprofloxacin,Antibiotic,Oral,250,24,Muscle Pain,Musculoskeletal,Non-Serious,Severe,Possible,Not Recovered,Unknown,Not Done,1,Yes
+PV00696,2022-06-26,2022,Nurse,Canada,67,Male,>60,Atorvastatin,Statin,Oral,250,31,Insomnia,Neurological,Non-Serious,Moderate,Possible,Recovered,No,Yes,3,Yes
+PV00697,2021-09-09,2021,Physician,Australia,70,Male,>60,Lisinopril,ACE Inhibitor,Oral,250,7,Insomnia,Neurological,Non-Serious,Mild,Unlikely,Recovered,No,Not Done,1,Yes
+PV00698,2022-03-28,2022,Nurse,Canada,57,Male,46-60,Ciprofloxacin,Antibiotic,Oral,50,43,Headache,Neurological,Non-Serious,Severe,Probable,Recovered,Yes,Not Done,2,No
+PV00699,2022-08-19,2022,Hospital,Japan,71,Male,>60,Ciprofloxacin,Antibiotic,Oral,250,49,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Possible,Recovered,Yes,Yes,5,No
+PV00700,2023-01-24,2023,Pharmacist,UK,45,Male,30-45,Paracetamol,Analgesic,Oral,1000,10,Dizziness,Neurological,Non-Serious,Moderate,Probable,Recovering,Unknown,Yes,0,No
+PV00701,2020-10-29,2020,Pharmacist,USA,59,Female,46-60,Warfarin,Anticoagulant,Oral,200,37,Bleeding,Haematological,Serious,Moderate,Probable,Recovered,Yes,Yes,1,Yes
+PV00702,2020-12-01,2020,Nurse,France,44,Male,30-45,Paracetamol,Analgesic,Oral,250,34,Tachycardia,Cardiovascular,Serious,Mild,Possible,Recovered,Unknown,Yes,0,No
+PV00703,2021-05-19,2021,Nurse,France,27,Female,<30,Amoxicillin,Antibiotic,Oral,250,34,Pruritus,Dermatological,Non-Serious,Severe,Possible,Not Recovered,Yes,Not Done,2,Yes
+PV00704,2023-12-02,2023,Hospital,Germany,53,Female,46-60,Amoxicillin,Antibiotic,Oral,500,54,Fatigue,General,Non-Serious,Mild,Possible,Unknown,Yes,Yes,4,Yes
+PV00705,2021-06-07,2021,Physician,Australia,32,Male,30-45,Aspirin,Antiplatelet,Oral,100,37,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovering,No,Yes,1,Yes
+PV00706,2021-11-04,2021,Patient,UK,35,Male,30-45,Metformin,Antidiabetic,Oral,100,58,QT Prolongation,Cardiovascular,Serious,Moderate,Probable,Not Recovered,No,Not Done,3,No
+PV00707,2020-07-24,2020,Patient,Canada,39,Male,30-45,Morphine,Opioid Analgesic,IV,1000,16,Vomiting,Gastrointestinal,Non-Serious,Severe,Possible,Recovered,No,No,4,Yes
+PV00708,2020-05-27,2020,Nurse,UK,53,Male,46-60,Ondansetron,Antiemetic,IV,200,18,QT Prolongation,Cardiovascular,Serious,Moderate,Probable,Not Recovered,Yes,Not Done,2,No
+PV00709,2023-02-01,2023,Pharmacist,Germany,38,Female,30-45,Ibuprofen,NSAID,Oral,500,51,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Certain,Not Recovered,Unknown,Yes,0,Yes
+PV00710,2020-11-12,2020,Hospital,Australia,31,Male,30-45,Paracetamol,Analgesic,Oral,250,7,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Unlikely,Unknown,No,Not Done,5,No
+PV00711,2021-09-01,2021,Hospital,France,61,Female,>60,Warfarin,Anticoagulant,Oral,100,5,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Possible,Not Recovered,Unknown,Not Done,2,No
+PV00712,2022-05-14,2022,Patient,Germany,60,Male,46-60,Lisinopril,ACE Inhibitor,Oral,750,53,Skin Rash,Dermatological,Non-Serious,Moderate,Probable,Recovered,Yes,Yes,5,Yes
+PV00713,2022-03-10,2022,Hospital,Japan,79,Male,>60,Lisinopril,ACE Inhibitor,Oral,1000,40,Headache,Neurological,Non-Serious,Severe,Unlikely,Fatal,No,Yes,4,No
+PV00714,2022-04-16,2022,Pharmacist,Australia,42,Male,30-45,Ibuprofen,NSAID,Oral,50,27,Fatigue,General,Non-Serious,Mild,Certain,Recovered,No,Yes,2,No
+PV00715,2021-07-19,2021,Physician,USA,56,Female,46-60,Warfarin,Anticoagulant,Oral,1000,24,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Certain,Recovered,Unknown,No,3,No
+PV00716,2020-07-11,2020,Pharmacist,Germany,63,Male,>60,Omeprazole,PPI,Oral,1000,58,Insomnia,Neurological,Non-Serious,Moderate,Probable,Recovering,No,No,3,No
+PV00717,2020-01-29,2020,Pharmacist,France,25,Male,<30,Morphine,Opioid Analgesic,IV,750,48,Agranulocytosis,Haematological,Serious,Mild,Possible,Recovered,Yes,Not Done,2,No
+PV00718,2023-01-01,2023,Nurse,India,37,Female,30-45,Morphine,Opioid Analgesic,IV,250,39,Fatigue,General,Non-Serious,Severe,Possible,Not Recovered,Unknown,No,4,No
+PV00719,2021-10-14,2021,Hospital,Canada,60,Male,46-60,Amlodipine,Calcium Blocker,Oral,100,13,Fatigue,General,Non-Serious,Mild,Probable,Recovered,No,Yes,4,Yes
+PV00720,2020-07-29,2020,Hospital,UK,60,Female,46-60,Warfarin,Anticoagulant,Oral,250,8,Nausea,Gastrointestinal,Non-Serious,Mild,Unclassified,Recovered,Unknown,Not Done,1,No
+PV00721,2020-10-25,2020,Patient,Canada,40,Male,30-45,Atorvastatin,Statin,Oral,1000,13,Constipation,Gastrointestinal,Non-Serious,Moderate,Certain,Recovered,Unknown,Yes,2,No
+PV00722,2023-05-15,2023,Patient,France,29,Female,<30,Omeprazole,PPI,Oral,100,31,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Certain,Recovered,No,Yes,2,No
+PV00723,2021-09-01,2021,Physician,Germany,55,Female,46-60,Atorvastatin,Statin,Oral,1000,43,Headache,Neurological,Non-Serious,Mild,Probable,Recovering,Yes,No,0,Yes
+PV00724,2023-05-28,2023,Patient,France,59,Male,46-60,Ondansetron,Antiemetic,IV,100,1,Agranulocytosis,Haematological,Serious,Severe,Possible,Recovered,Unknown,Not Done,2,No
+PV00725,2023-09-09,2023,Physician,UK,78,Male,>60,Ondansetron,Antiemetic,IV,1000,25,Anaphylaxis,Immunological,Serious,Moderate,Unlikely,Recovered,Yes,Not Done,2,Yes
+PV00726,2020-02-15,2020,Patient,India,54,Male,46-60,Lisinopril,ACE Inhibitor,Oral,50,53,Nephrotoxicity,Renal,Serious,Mild,Certain,Not Recovered,Unknown,Not Done,5,Yes
+PV00727,2020-04-25,2020,Hospital,Australia,71,Male,>60,Ibuprofen,NSAID,Oral,50,54,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Unclassified,Recovering,Yes,Not Done,1,No
+PV00728,2023-10-03,2023,Pharmacist,Australia,28,Female,<30,Insulin Glargine,Antidiabetic,Subcutaneous,100,54,Pruritus,Dermatological,Non-Serious,Moderate,Unlikely,Recovered,No,Not Done,2,No
+PV00729,2021-06-21,2021,Pharmacist,UK,74,Male,>60,Ondansetron,Antiemetic,IV,200,25,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Probable,Recovering,No,Yes,5,Yes
+PV00730,2022-03-08,2022,Hospital,Canada,52,Male,46-60,Paracetamol,Analgesic,Oral,100,28,Fatigue,General,Non-Serious,Severe,Possible,Recovered,Unknown,No,4,No
+PV00731,2020-03-19,2020,Physician,Australia,62,Male,>60,Atorvastatin,Statin,Oral,100,46,Bleeding,Haematological,Serious,Severe,Possible,Recovered,Unknown,No,4,No
+PV00732,2023-06-23,2023,Physician,USA,81,Male,>60,Aspirin,Antiplatelet,Oral,250,52,Dizziness,Neurological,Non-Serious,Mild,Possible,Recovered,No,Yes,5,Yes
+PV00733,2020-11-25,2020,Hospital,France,58,Male,46-60,Omeprazole,PPI,Oral,750,10,Nephrotoxicity,Renal,Serious,Mild,Possible,Recovered,Unknown,No,2,No
+PV00734,2021-11-03,2021,Nurse,UK,69,Male,>60,Ibuprofen,NSAID,Oral,1000,1,Pruritus,Dermatological,Non-Serious,Mild,Possible,Recovered,Yes,Not Done,3,No
+PV00735,2021-05-16,2021,Nurse,France,60,Female,46-60,Metformin,Antidiabetic,Oral,750,26,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Certain,Recovered,Yes,Yes,4,Yes
+PV00736,2022-07-08,2022,Nurse,UK,52,Female,46-60,Heparin,Anticoagulant,IV,200,19,Constipation,Gastrointestinal,Non-Serious,Mild,Possible,Recovering,Unknown,Not Done,5,No
+PV00737,2023-03-25,2023,Physician,USA,35,Female,30-45,Ondansetron,Antiemetic,IV,250,29,Anaphylaxis,Immunological,Serious,Mild,Probable,Recovered,No,Yes,3,No
+PV00738,2020-10-30,2020,Patient,UK,54,Male,46-60,Lisinopril,ACE Inhibitor,Oral,200,46,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Possible,Not Recovered,Unknown,Yes,5,No
+PV00739,2023-05-11,2023,Physician,Australia,39,Female,30-45,Heparin,Anticoagulant,IV,500,2,Headache,Neurological,Non-Serious,Moderate,Unlikely,Not Recovered,Unknown,No,4,No
+PV00740,2021-01-17,2021,Pharmacist,UK,18,Male,<30,Paracetamol,Analgesic,Oral,500,58,QT Prolongation,Cardiovascular,Serious,Severe,Probable,Recovered,No,No,3,Yes
+PV00741,2021-08-20,2021,Nurse,Canada,41,Female,30-45,Ibuprofen,NSAID,Oral,1000,19,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Unknown,Unknown,Not Done,0,Yes
+PV00742,2020-02-02,2020,Hospital,France,59,Female,46-60,Atorvastatin,Statin,Oral,50,10,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Unclassified,Recovered,No,Not Done,0,Yes
+PV00743,2022-04-23,2022,Nurse,USA,38,Male,30-45,Heparin,Anticoagulant,IV,200,55,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Possible,Recovered,Unknown,Yes,1,No
+PV00744,2020-06-20,2020,Pharmacist,UK,69,Male,>60,Ibuprofen,NSAID,Oral,50,54,Agranulocytosis,Haematological,Serious,Mild,Probable,Recovering,Unknown,Not Done,5,Yes
+PV00745,2023-04-24,2023,Hospital,Australia,54,Male,46-60,Ondansetron,Antiemetic,IV,250,33,Dizziness,Neurological,Non-Serious,Severe,Probable,Recovered,No,Not Done,2,No
+PV00746,2023-04-10,2023,Hospital,Australia,39,Female,30-45,Amoxicillin,Antibiotic,Oral,200,6,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Recovered,No,Not Done,2,No
+PV00747,2023-12-06,2023,Hospital,Japan,33,Male,30-45,Metformin,Antidiabetic,Oral,500,32,Insomnia,Neurological,Non-Serious,Mild,Possible,Recovering,Yes,No,4,Yes
+PV00748,2021-02-19,2021,Hospital,Canada,39,Male,30-45,Ibuprofen,NSAID,Oral,50,5,Fatigue,General,Non-Serious,Moderate,Unlikely,Recovering,Yes,No,1,Yes
+PV00749,2022-06-08,2022,Patient,Japan,56,Female,46-60,Amoxicillin,Antibiotic,Oral,750,15,QT Prolongation,Cardiovascular,Serious,Moderate,Certain,Recovered,No,No,1,No
+PV00750,2022-09-01,2022,Pharmacist,Germany,46,Male,46-60,Amlodipine,Calcium Blocker,Oral,250,35,Pruritus,Dermatological,Non-Serious,Mild,Probable,Recovering,Unknown,No,2,No
+PV00751,2022-06-22,2022,Pharmacist,UK,84,Male,>60,Heparin,Anticoagulant,IV,200,8,QT Prolongation,Cardiovascular,Serious,Severe,Probable,Recovering,Yes,Yes,4,Yes
+PV00752,2021-07-10,2021,Physician,UK,84,Female,>60,Atorvastatin,Statin,Oral,100,8,Agranulocytosis,Haematological,Serious,Moderate,Possible,Fatal,Unknown,No,3,No
+PV00753,2022-04-18,2022,Pharmacist,France,32,Female,30-45,Morphine,Opioid Analgesic,IV,500,38,Constipation,Gastrointestinal,Non-Serious,Severe,Unclassified,Recovering,Unknown,No,3,No
+PV00754,2020-09-22,2020,Nurse,India,18,Male,<30,Omeprazole,PPI,Oral,100,43,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovering,Unknown,No,1,Yes
+PV00755,2023-09-30,2023,Hospital,Canada,29,Female,<30,Ciprofloxacin,Antibiotic,Oral,250,17,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Unlikely,Recovering,Yes,Yes,3,No
+PV00756,2020-06-19,2020,Nurse,USA,40,Male,30-45,Ciprofloxacin,Antibiotic,Oral,500,6,Hepatotoxicity,Hepatic,Serious,Moderate,Unclassified,Recovered,Yes,Not Done,4,No
+PV00757,2021-10-19,2021,Hospital,USA,60,Male,46-60,Lisinopril,ACE Inhibitor,Oral,500,59,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Possible,Recovering,Yes,No,2,Yes
+PV00758,2020-04-20,2020,Physician,Canada,49,Female,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,500,9,Fatigue,General,Non-Serious,Moderate,Certain,Recovered,Unknown,Yes,5,No
+PV00759,2022-07-10,2022,Patient,Japan,84,Female,>60,Lisinopril,ACE Inhibitor,Oral,500,8,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Unclassified,Recovered,No,No,4,No
+PV00760,2020-05-27,2020,Hospital,Australia,30,Female,30-45,Atorvastatin,Statin,Oral,750,54,Vomiting,Gastrointestinal,Non-Serious,Moderate,Probable,Recovering,Yes,Not Done,4,No
+PV00761,2021-08-10,2021,Patient,India,64,Male,>60,Paracetamol,Analgesic,Oral,750,47,Skin Rash,Dermatological,Non-Serious,Moderate,Possible,Recovering,No,No,2,Yes
+PV00762,2022-09-25,2022,Patient,Australia,52,Male,46-60,Atorvastatin,Statin,Oral,1000,53,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Unclassified,Not Recovered,Yes,Not Done,0,No
+PV00763,2021-07-16,2021,Physician,UK,82,Male,>60,Warfarin,Anticoagulant,Oral,750,43,Tachycardia,Cardiovascular,Serious,Severe,Probable,Not Recovered,Unknown,Not Done,1,Yes
+PV00764,2021-11-29,2021,Pharmacist,Australia,72,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,1000,33,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Unlikely,Fatal,Unknown,Yes,0,No
+PV00765,2021-02-13,2021,Physician,UK,54,Male,46-60,Atorvastatin,Statin,Oral,200,35,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Possible,Recovering,Unknown,Yes,4,No
+PV00766,2021-10-23,2021,Nurse,UK,71,Female,>60,Ondansetron,Antiemetic,IV,100,16,QT Prolongation,Cardiovascular,Serious,Moderate,Unlikely,Unknown,Yes,Not Done,3,No
+PV00767,2020-08-01,2020,Pharmacist,France,72,Male,>60,Aspirin,Antiplatelet,Oral,50,21,Tachycardia,Cardiovascular,Serious,Moderate,Probable,Recovered,No,No,5,No
+PV00768,2021-09-18,2021,Nurse,France,40,Male,30-45,Lisinopril,ACE Inhibitor,Oral,250,23,Fatigue,General,Non-Serious,Moderate,Possible,Recovered,No,Yes,2,No
+PV00769,2023-06-02,2023,Patient,India,35,Female,30-45,Aspirin,Antiplatelet,Oral,250,21,Bleeding,Haematological,Serious,Moderate,Possible,Recovering,Yes,Not Done,1,No
+PV00770,2021-11-10,2021,Patient,Australia,64,Female,>60,Heparin,Anticoagulant,IV,200,51,QT Prolongation,Cardiovascular,Serious,Mild,Unlikely,Recovering,Yes,No,5,No
+PV00771,2020-09-01,2020,Patient,UK,26,Male,<30,Lisinopril,ACE Inhibitor,Oral,500,45,Hypotension,Cardiovascular,Serious,Moderate,Probable,Recovering,No,Not Done,4,Yes
+PV00772,2020-12-08,2020,Nurse,USA,66,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,50,20,Nausea,Gastrointestinal,Non-Serious,Mild,Possible,Recovering,Unknown,Yes,0,No
+PV00773,2020-02-27,2020,Pharmacist,India,83,Female,>60,Ibuprofen,NSAID,Oral,200,50,Hypotension,Cardiovascular,Serious,Moderate,Unclassified,Recovered,Yes,Not Done,5,Yes
+PV00774,2023-01-03,2023,Physician,USA,62,Male,>60,Aspirin,Antiplatelet,Oral,500,14,Constipation,Gastrointestinal,Non-Serious,Mild,Probable,Recovering,Yes,Not Done,0,Yes
+PV00775,2020-05-25,2020,Pharmacist,Australia,41,Male,30-45,Omeprazole,PPI,Oral,50,49,Insomnia,Neurological,Non-Serious,Mild,Probable,Recovered,No,No,0,Yes
+PV00776,2021-03-04,2021,Nurse,Canada,42,Female,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,1000,49,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Possible,Fatal,No,Yes,1,Yes
+PV00777,2021-12-23,2021,Patient,India,36,Female,30-45,Warfarin,Anticoagulant,Oral,250,25,Vomiting,Gastrointestinal,Non-Serious,Moderate,Unclassified,Recovering,No,No,2,Yes
+PV00778,2022-05-21,2022,Hospital,Japan,51,Female,46-60,Lisinopril,ACE Inhibitor,Oral,100,55,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Possible,Recovering,Yes,Not Done,4,No
+PV00779,2021-07-04,2021,Hospital,USA,65,Female,>60,Metformin,Antidiabetic,Oral,100,31,Dizziness,Neurological,Non-Serious,Mild,Possible,Recovered,No,Not Done,3,No
+PV00780,2021-05-30,2021,Hospital,Australia,32,Male,30-45,Metformin,Antidiabetic,Oral,50,40,Vomiting,Gastrointestinal,Non-Serious,Moderate,Unlikely,Unknown,No,Yes,2,No
+PV00781,2022-12-28,2022,Nurse,Australia,69,Male,>60,Atorvastatin,Statin,Oral,750,55,Nausea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Fatal,Yes,Not Done,4,No
+PV00782,2022-02-10,2022,Nurse,France,30,Male,30-45,Morphine,Opioid Analgesic,IV,500,42,Nephrotoxicity,Renal,Serious,Moderate,Probable,Recovered,No,No,2,Yes
+PV00783,2023-10-21,2023,Nurse,USA,80,Male,>60,Amlodipine,Calcium Blocker,Oral,250,9,Hypotension,Cardiovascular,Serious,Mild,Certain,Unknown,Unknown,Not Done,1,No
+PV00784,2023-04-02,2023,Physician,Canada,30,Female,30-45,Ibuprofen,NSAID,Oral,50,56,Bleeding,Haematological,Serious,Moderate,Probable,Unknown,Unknown,No,0,Yes
+PV00785,2020-07-17,2020,Pharmacist,UK,69,Female,>60,Heparin,Anticoagulant,IV,750,2,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Unclassified,Recovering,Unknown,Yes,4,No
+PV00786,2023-05-14,2023,Nurse,USA,40,Female,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,750,26,Pruritus,Dermatological,Non-Serious,Moderate,Unlikely,Recovering,Unknown,Not Done,1,No
+PV00787,2022-01-17,2022,Pharmacist,UK,37,Female,30-45,Lisinopril,ACE Inhibitor,Oral,750,55,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Possible,Not Recovered,Yes,Yes,3,Yes
+PV00788,2021-11-28,2021,Nurse,USA,84,Male,>60,Ciprofloxacin,Antibiotic,Oral,250,35,Insomnia,Neurological,Non-Serious,Moderate,Possible,Not Recovered,Unknown,Not Done,2,No
+PV00789,2022-08-13,2022,Physician,Canada,76,Female,>60,Lisinopril,ACE Inhibitor,Oral,50,19,Fatigue,General,Non-Serious,Moderate,Unclassified,Not Recovered,Yes,No,0,Yes
+PV00790,2020-08-04,2020,Hospital,France,32,Male,30-45,Omeprazole,PPI,Oral,1000,44,Headache,Neurological,Non-Serious,Severe,Unlikely,Recovered,Unknown,Not Done,5,Yes
+PV00791,2021-04-11,2021,Physician,UK,24,Male,<30,Ciprofloxacin,Antibiotic,Oral,50,49,Insomnia,Neurological,Non-Serious,Mild,Possible,Recovered,No,Not Done,1,Yes
+PV00792,2023-07-20,2023,Pharmacist,India,59,Male,46-60,Lisinopril,ACE Inhibitor,Oral,100,45,Constipation,Gastrointestinal,Non-Serious,Severe,Unlikely,Not Recovered,Yes,Not Done,0,Yes
+PV00793,2022-07-02,2022,Hospital,UK,23,Male,<30,Morphine,Opioid Analgesic,IV,250,23,Bleeding,Haematological,Serious,Severe,Probable,Recovered,Unknown,Yes,5,Yes
+PV00794,2020-11-26,2020,Pharmacist,Japan,41,Male,30-45,Metformin,Antidiabetic,Oral,50,26,Agranulocytosis,Haematological,Serious,Mild,Probable,Recovered,No,Not Done,2,No
+PV00795,2023-04-27,2023,Pharmacist,India,55,Male,46-60,Ibuprofen,NSAID,Oral,200,14,Headache,Neurological,Non-Serious,Moderate,Certain,Recovering,Unknown,Yes,5,No
+PV00796,2023-09-13,2023,Nurse,UK,76,Female,>60,Metformin,Antidiabetic,Oral,100,51,Headache,Neurological,Non-Serious,Severe,Probable,Fatal,Unknown,No,0,Yes
+PV00797,2021-10-30,2021,Physician,Japan,18,Male,<30,Lisinopril,ACE Inhibitor,Oral,100,8,Hypotension,Cardiovascular,Serious,Moderate,Probable,Fatal,Yes,Yes,5,No
+PV00798,2020-10-09,2020,Physician,Australia,24,Male,<30,Metformin,Antidiabetic,Oral,100,1,Nausea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Recovered,No,Not Done,0,No
+PV00799,2021-11-20,2021,Patient,France,59,Male,46-60,Ciprofloxacin,Antibiotic,Oral,100,36,Dizziness,Neurological,Non-Serious,Moderate,Probable,Recovering,No,Yes,4,Yes
+PV00800,2020-08-11,2020,Nurse,USA,65,Male,>60,Paracetamol,Analgesic,Oral,750,3,Vomiting,Gastrointestinal,Non-Serious,Moderate,Probable,Not Recovered,Unknown,No,4,No
+PV00801,2021-02-18,2021,Physician,USA,78,Male,>60,Omeprazole,PPI,Oral,100,31,Nausea,Gastrointestinal,Non-Serious,Severe,Possible,Recovered,Unknown,No,1,Yes
+PV00802,2020-09-27,2020,Pharmacist,USA,44,Female,30-45,Lisinopril,ACE Inhibitor,Oral,50,50,Pruritus,Dermatological,Non-Serious,Moderate,Probable,Recovered,Yes,Not Done,4,No
+PV00803,2023-07-03,2023,Physician,India,78,Male,>60,Lisinopril,ACE Inhibitor,Oral,750,30,Skin Rash,Dermatological,Non-Serious,Severe,Probable,Recovered,Unknown,No,3,No
+PV00804,2022-02-03,2022,Hospital,France,48,Female,46-60,Amoxicillin,Antibiotic,Oral,200,25,QT Prolongation,Cardiovascular,Serious,Mild,Unclassified,Recovered,Yes,Yes,0,Yes
+PV00805,2023-01-22,2023,Physician,France,73,Male,>60,Morphine,Opioid Analgesic,IV,100,29,Fatigue,General,Non-Serious,Moderate,Possible,Not Recovered,Unknown,Yes,4,Yes
+PV00806,2020-11-01,2020,Hospital,Canada,33,Female,30-45,Morphine,Opioid Analgesic,IV,500,58,Hypotension,Cardiovascular,Serious,Moderate,Probable,Recovered,No,Yes,1,No
+PV00807,2021-08-19,2021,Physician,Germany,21,Female,<30,Amoxicillin,Antibiotic,Oral,100,39,Headache,Neurological,Non-Serious,Mild,Possible,Unknown,Unknown,No,4,Yes
+PV00808,2021-03-23,2021,Hospital,France,37,Male,30-45,Omeprazole,PPI,Oral,250,16,Hypotension,Cardiovascular,Serious,Mild,Possible,Recovering,Yes,No,1,Yes
+PV00809,2020-09-21,2020,Nurse,Canada,74,Female,>60,Amoxicillin,Antibiotic,Oral,100,43,Constipation,Gastrointestinal,Non-Serious,Severe,Unlikely,Not Recovered,Yes,No,4,Yes
+PV00810,2020-09-07,2020,Patient,UK,55,Female,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,100,46,Hepatotoxicity,Hepatic,Serious,Severe,Possible,Recovered,Yes,Not Done,0,Yes
+PV00811,2023-07-07,2023,Nurse,France,21,Male,<30,Warfarin,Anticoagulant,Oral,1000,18,Dizziness,Neurological,Non-Serious,Mild,Possible,Not Recovered,No,Yes,1,No
+PV00812,2020-08-15,2020,Hospital,UK,72,Male,>60,Amoxicillin,Antibiotic,Oral,1000,6,Bleeding,Haematological,Serious,Mild,Probable,Not Recovered,Unknown,Not Done,0,Yes
+PV00813,2022-11-07,2022,Pharmacist,France,30,Female,30-45,Metformin,Antidiabetic,Oral,1000,54,QT Prolongation,Cardiovascular,Serious,Mild,Possible,Recovering,No,No,1,Yes
+PV00814,2022-07-07,2022,Patient,Japan,35,Male,30-45,Ciprofloxacin,Antibiotic,Oral,100,54,QT Prolongation,Cardiovascular,Serious,Mild,Unlikely,Recovering,Unknown,Yes,2,Yes
+PV00815,2023-08-12,2023,Physician,India,35,Male,30-45,Morphine,Opioid Analgesic,IV,250,6,Insomnia,Neurological,Non-Serious,Mild,Possible,Unknown,No,Not Done,3,Yes
+PV00816,2022-07-05,2022,Physician,France,46,Female,46-60,Omeprazole,PPI,Oral,250,26,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Certain,Recovered,No,Yes,2,Yes
+PV00817,2021-11-21,2021,Pharmacist,Canada,73,Female,>60,Amlodipine,Calcium Blocker,Oral,100,6,Nausea,Gastrointestinal,Non-Serious,Mild,Unlikely,Recovered,No,Yes,0,Yes
+PV00818,2020-08-28,2020,Nurse,India,71,Female,>60,Aspirin,Antiplatelet,Oral,100,49,Agranulocytosis,Haematological,Serious,Mild,Certain,Recovered,No,No,0,Yes
+PV00819,2021-09-02,2021,Patient,France,72,Male,>60,Heparin,Anticoagulant,IV,1000,30,Nephrotoxicity,Renal,Serious,Moderate,Unclassified,Not Recovered,Unknown,Not Done,2,Yes
+PV00820,2021-07-07,2021,Patient,India,58,Female,46-60,Heparin,Anticoagulant,IV,750,34,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Probable,Not Recovered,No,No,1,No
+PV00821,2023-08-10,2023,Physician,Canada,34,Male,30-45,Ciprofloxacin,Antibiotic,Oral,1000,14,Constipation,Gastrointestinal,Non-Serious,Moderate,Unlikely,Unknown,Unknown,Yes,2,No
+PV00822,2021-07-22,2021,Patient,France,73,Male,>60,Morphine,Opioid Analgesic,IV,250,44,Vomiting,Gastrointestinal,Non-Serious,Mild,Unlikely,Recovered,Unknown,Yes,4,No
+PV00823,2020-11-16,2020,Pharmacist,UK,54,Male,46-60,Ibuprofen,NSAID,Oral,500,51,Skin Rash,Dermatological,Non-Serious,Moderate,Possible,Recovered,No,Yes,2,Yes
+PV00824,2022-12-13,2022,Pharmacist,Canada,78,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,1000,40,Agranulocytosis,Haematological,Serious,Mild,Probable,Not Recovered,No,No,2,No
+PV00825,2021-06-18,2021,Patient,France,34,Male,30-45,Warfarin,Anticoagulant,Oral,200,7,Vomiting,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,No,Not Done,5,Yes
+PV00826,2020-11-22,2020,Hospital,Canada,33,Female,30-45,Lisinopril,ACE Inhibitor,Oral,250,32,Fatigue,General,Non-Serious,Moderate,Probable,Recovered,Unknown,Not Done,4,Yes
+PV00827,2023-03-19,2023,Nurse,UK,29,Male,<30,Amoxicillin,Antibiotic,Oral,50,32,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Possible,Recovered,No,Yes,1,Yes
+PV00828,2022-06-20,2022,Pharmacist,France,35,Male,30-45,Atorvastatin,Statin,Oral,750,45,Tachycardia,Cardiovascular,Serious,Mild,Unclassified,Recovered,Yes,Yes,3,Yes
+PV00829,2022-03-04,2022,Patient,Japan,44,Male,30-45,Warfarin,Anticoagulant,Oral,250,33,QT Prolongation,Cardiovascular,Serious,Mild,Probable,Recovered,No,Not Done,0,Yes
+PV00830,2023-02-27,2023,Pharmacist,Canada,78,Male,>60,Warfarin,Anticoagulant,Oral,50,55,Pruritus,Dermatological,Non-Serious,Severe,Possible,Recovering,No,Not Done,5,No
+PV00831,2023-03-23,2023,Hospital,France,46,Female,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,500,35,Anaphylaxis,Immunological,Serious,Moderate,Probable,Recovered,No,No,0,Yes
+PV00832,2021-08-05,2021,Patient,Germany,58,Male,46-60,Morphine,Opioid Analgesic,IV,1000,3,Bleeding,Haematological,Serious,Severe,Possible,Unknown,No,No,0,No
+PV00833,2020-09-26,2020,Patient,France,18,Male,<30,Ondansetron,Antiemetic,IV,200,52,Vomiting,Gastrointestinal,Non-Serious,Moderate,Probable,Recovered,Yes,Not Done,1,Yes
+PV00834,2022-07-05,2022,Pharmacist,UK,47,Female,46-60,Ciprofloxacin,Antibiotic,Oral,100,17,Fatigue,General,Non-Serious,Moderate,Unclassified,Recovering,Yes,Yes,2,Yes
+PV00835,2020-02-25,2020,Patient,Canada,81,Male,>60,Aspirin,Antiplatelet,Oral,250,16,Anaphylaxis,Immunological,Serious,Moderate,Probable,Not Recovered,Yes,Yes,0,Yes
+PV00836,2020-07-05,2020,Patient,France,81,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,100,50,Anaphylaxis,Immunological,Serious,Moderate,Probable,Recovering,Unknown,Yes,4,No
+PV00837,2023-05-23,2023,Pharmacist,France,32,Female,30-45,Metformin,Antidiabetic,Oral,250,22,Nausea,Gastrointestinal,Non-Serious,Mild,Possible,Fatal,No,Yes,0,Yes
+PV00838,2021-03-02,2021,Patient,France,65,Female,>60,Ciprofloxacin,Antibiotic,Oral,750,53,Fatigue,General,Non-Serious,Mild,Certain,Recovered,No,Not Done,0,Yes
+PV00839,2021-12-28,2021,Physician,France,34,Female,30-45,Ondansetron,Antiemetic,IV,200,37,Insomnia,Neurological,Non-Serious,Severe,Probable,Recovered,Yes,Yes,0,Yes
+PV00840,2020-04-26,2020,Pharmacist,France,34,Female,30-45,Warfarin,Anticoagulant,Oral,500,50,Nausea,Gastrointestinal,Non-Serious,Severe,Probable,Not Recovered,No,Yes,4,No
+PV00841,2021-11-25,2021,Hospital,Germany,35,Male,30-45,Aspirin,Antiplatelet,Oral,500,29,Constipation,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,No,Yes,3,Yes
+PV00842,2023-01-10,2023,Physician,Japan,62,Female,>60,Metformin,Antidiabetic,Oral,750,17,Fatigue,General,Non-Serious,Mild,Unlikely,Recovered,Yes,No,1,No
+PV00843,2023-10-31,2023,Patient,Japan,37,Male,30-45,Paracetamol,Analgesic,Oral,750,56,Constipation,Gastrointestinal,Non-Serious,Moderate,Certain,Recovered,Yes,Not Done,2,No
+PV00844,2022-09-14,2022,Patient,Canada,32,Female,30-45,Ibuprofen,NSAID,Oral,50,37,Nephrotoxicity,Renal,Serious,Severe,Certain,Recovering,No,No,1,No
+PV00845,2020-04-01,2020,Nurse,Japan,43,Male,30-45,Heparin,Anticoagulant,IV,100,49,Fatigue,General,Non-Serious,Moderate,Possible,Recovered,No,No,1,Yes
+PV00846,2020-09-29,2020,Hospital,USA,36,Female,30-45,Ondansetron,Antiemetic,IV,100,44,QT Prolongation,Cardiovascular,Serious,Moderate,Unlikely,Recovered,Yes,Yes,2,No
+PV00847,2021-07-20,2021,Hospital,Japan,66,Female,>60,Lisinopril,ACE Inhibitor,Oral,50,26,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Unlikely,Unknown,Yes,Yes,5,No
+PV00848,2022-05-17,2022,Hospital,France,63,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,100,16,Tachycardia,Cardiovascular,Serious,Mild,Possible,Recovered,Unknown,Not Done,0,Yes
+PV00849,2023-02-15,2023,Hospital,France,27,Female,<30,Amoxicillin,Antibiotic,Oral,200,16,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Recovering,Yes,No,5,No
+PV00850,2020-05-27,2020,Physician,India,33,Female,30-45,Lisinopril,ACE Inhibitor,Oral,100,16,Fatigue,General,Non-Serious,Moderate,Probable,Recovered,Yes,No,5,No
+PV00851,2021-06-21,2021,Patient,Japan,50,Male,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,750,57,Agranulocytosis,Haematological,Serious,Moderate,Probable,Unknown,Yes,No,4,Yes
+PV00852,2021-04-03,2021,Physician,Canada,43,Female,30-45,Aspirin,Antiplatelet,Oral,250,2,Headache,Neurological,Non-Serious,Moderate,Possible,Fatal,Unknown,No,3,No
+PV00853,2022-02-19,2022,Physician,Canada,50,Female,46-60,Heparin,Anticoagulant,IV,750,14,Tachycardia,Cardiovascular,Serious,Mild,Possible,Recovered,Unknown,Not Done,3,Yes
+PV00854,2022-09-22,2022,Physician,UK,65,Male,>60,Heparin,Anticoagulant,IV,500,40,Tachycardia,Cardiovascular,Serious,Mild,Unclassified,Recovered,No,No,0,Yes
+PV00855,2023-11-04,2023,Patient,Japan,65,Male,>60,Ibuprofen,NSAID,Oral,200,2,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Recovering,Unknown,No,3,Yes
+PV00856,2023-09-07,2023,Pharmacist,UK,57,Male,46-60,Warfarin,Anticoagulant,Oral,500,36,Bleeding,Haematological,Serious,Moderate,Probable,Unknown,Yes,Not Done,5,Yes
+PV00857,2023-04-30,2023,Patient,Australia,23,Female,<30,Amlodipine,Calcium Blocker,Oral,1000,36,Anaphylaxis,Immunological,Serious,Mild,Probable,Not Recovered,Unknown,Not Done,5,No
+PV00858,2022-12-30,2022,Pharmacist,India,68,Female,>60,Metformin,Antidiabetic,Oral,1000,32,Fatigue,General,Non-Serious,Severe,Probable,Fatal,Yes,Not Done,2,No
+PV00859,2021-10-08,2021,Pharmacist,USA,65,Female,>60,Ibuprofen,NSAID,Oral,200,59,Agranulocytosis,Haematological,Serious,Moderate,Probable,Not Recovered,Yes,Yes,4,Yes
+PV00860,2023-08-09,2023,Nurse,USA,40,Male,30-45,Heparin,Anticoagulant,IV,250,9,Pruritus,Dermatological,Non-Serious,Moderate,Probable,Recovered,Yes,Yes,4,Yes
+PV00861,2022-06-07,2022,Patient,UK,38,Female,30-45,Lisinopril,ACE Inhibitor,Oral,750,11,Hepatotoxicity,Hepatic,Serious,Moderate,Unclassified,Not Recovered,No,Not Done,5,No
+PV00862,2022-02-16,2022,Physician,Germany,31,Male,30-45,Atorvastatin,Statin,Oral,750,12,Bleeding,Haematological,Serious,Mild,Certain,Recovering,Yes,Not Done,1,Yes
+PV00863,2022-08-20,2022,Pharmacist,UK,34,Female,30-45,Ciprofloxacin,Antibiotic,Oral,100,31,Hypotension,Cardiovascular,Serious,Moderate,Possible,Recovering,Yes,No,4,Yes
+PV00864,2022-04-29,2022,Nurse,India,21,Female,<30,Metformin,Antidiabetic,Oral,1000,5,Nausea,Gastrointestinal,Non-Serious,Mild,Probable,Not Recovered,Yes,Yes,5,Yes
+PV00865,2021-09-28,2021,Physician,Australia,25,Male,<30,Ondansetron,Antiemetic,IV,250,51,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Certain,Recovered,Yes,Yes,1,No
+PV00866,2021-09-27,2021,Physician,Germany,25,Male,<30,Insulin Glargine,Antidiabetic,Subcutaneous,1000,53,Nausea,Gastrointestinal,Non-Serious,Moderate,Unlikely,Recovered,Unknown,Yes,3,Yes
+PV00867,2022-01-21,2022,Pharmacist,Australia,31,Male,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,50,54,Hepatotoxicity,Hepatic,Serious,Moderate,Unlikely,Recovered,Unknown,No,5,No
+PV00868,2022-11-09,2022,Hospital,USA,56,Male,46-60,Atorvastatin,Statin,Oral,500,24,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Probable,Not Recovered,Yes,Not Done,5,Yes
+PV00869,2020-03-26,2020,Pharmacist,India,78,Male,>60,Amlodipine,Calcium Blocker,Oral,200,44,Pruritus,Dermatological,Non-Serious,Severe,Certain,Recovered,Unknown,Yes,2,Yes
+PV00870,2022-07-08,2022,Hospital,UK,55,Female,46-60,Morphine,Opioid Analgesic,IV,200,51,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Unclassified,Recovering,No,Not Done,4,Yes
+PV00871,2023-11-06,2023,Pharmacist,Germany,74,Female,>60,Atorvastatin,Statin,Oral,250,39,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovered,No,Yes,0,No
+PV00872,2023-08-14,2023,Pharmacist,France,65,Male,>60,Metformin,Antidiabetic,Oral,500,27,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Unlikely,Recovered,No,Not Done,1,No
+PV00873,2020-01-25,2020,Nurse,USA,43,Male,30-45,Amlodipine,Calcium Blocker,Oral,200,11,Vomiting,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,No,No,4,No
+PV00874,2021-07-29,2021,Hospital,Japan,48,Female,46-60,Paracetamol,Analgesic,Oral,100,7,Bleeding,Haematological,Serious,Moderate,Unlikely,Recovered,No,No,0,Yes
+PV00875,2021-03-10,2021,Patient,UK,52,Female,46-60,Heparin,Anticoagulant,IV,750,50,Diarrhoea,Gastrointestinal,Non-Serious,Mild,Possible,Recovered,Yes,Not Done,4,No
+PV00876,2020-11-04,2020,Hospital,USA,47,Female,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,250,10,Headache,Neurological,Non-Serious,Moderate,Unclassified,Fatal,Yes,Yes,1,No
+PV00877,2023-03-30,2023,Pharmacist,USA,53,Male,46-60,Omeprazole,PPI,Oral,750,47,Insomnia,Neurological,Non-Serious,Mild,Possible,Not Recovered,No,Yes,1,No
+PV00878,2022-08-11,2022,Pharmacist,Japan,36,Female,30-45,Amoxicillin,Antibiotic,Oral,50,23,Constipation,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Unknown,No,1,No
+PV00879,2022-10-13,2022,Nurse,Canada,70,Female,>60,Ondansetron,Antiemetic,IV,1000,8,Insomnia,Neurological,Non-Serious,Mild,Possible,Recovered,No,Not Done,5,No
+PV00880,2023-09-24,2023,Nurse,USA,30,Female,30-45,Lisinopril,ACE Inhibitor,Oral,100,29,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Possible,Recovered,Yes,No,3,No
+PV00881,2022-08-28,2022,Physician,India,19,Male,<30,Lisinopril,ACE Inhibitor,Oral,50,44,Hypotension,Cardiovascular,Serious,Severe,Probable,Recovering,Yes,No,1,Yes
+PV00882,2020-10-08,2020,Patient,USA,24,Female,<30,Atorvastatin,Statin,Oral,100,26,Nephrotoxicity,Renal,Serious,Moderate,Probable,Recovering,Yes,Not Done,3,No
+PV00883,2022-02-21,2022,Nurse,France,49,Male,46-60,Ondansetron,Antiemetic,IV,200,37,Stevens-Johnson Syndrome,Dermatological,Serious,Moderate,Probable,Not Recovered,Unknown,No,0,No
+PV00884,2020-12-31,2020,Physician,Japan,70,Male,>60,Ondansetron,Antiemetic,IV,1000,50,Fatigue,General,Non-Serious,Severe,Possible,Recovering,Yes,No,3,No
+PV00885,2023-10-10,2023,Physician,India,49,Female,46-60,Ibuprofen,NSAID,Oral,250,15,Nephrotoxicity,Renal,Serious,Mild,Unlikely,Recovering,Yes,Not Done,2,No
+PV00886,2022-08-14,2022,Pharmacist,Australia,43,Female,30-45,Morphine,Opioid Analgesic,IV,250,37,Skin Rash,Dermatological,Non-Serious,Severe,Possible,Recovered,Unknown,No,0,No
+PV00887,2021-04-05,2021,Hospital,France,57,Female,46-60,Ondansetron,Antiemetic,IV,750,23,Headache,Neurological,Non-Serious,Severe,Probable,Unknown,No,Not Done,4,Yes
+PV00888,2020-10-26,2020,Nurse,Japan,42,Female,30-45,Amlodipine,Calcium Blocker,Oral,200,12,Vomiting,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Unknown,Not Done,0,No
+PV00889,2022-08-07,2022,Physician,India,29,Female,<30,Ondansetron,Antiemetic,IV,50,52,Bleeding,Haematological,Serious,Mild,Unlikely,Recovered,Yes,No,5,No
+PV00890,2021-08-12,2021,Patient,Japan,75,Male,>60,Ondansetron,Antiemetic,IV,1000,11,Insomnia,Neurological,Non-Serious,Severe,Probable,Recovered,Yes,No,0,No
+PV00891,2021-01-11,2021,Pharmacist,Germany,68,Female,>60,Ibuprofen,NSAID,Oral,50,15,QT Prolongation,Cardiovascular,Serious,Moderate,Certain,Recovered,Yes,Not Done,2,No
+PV00892,2023-11-20,2023,Patient,USA,27,Male,<30,Paracetamol,Analgesic,Oral,1000,54,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Possible,Not Recovered,No,Yes,0,Yes
+PV00893,2020-04-10,2020,Nurse,Japan,53,Male,46-60,Amlodipine,Calcium Blocker,Oral,250,3,Anaphylaxis,Immunological,Serious,Moderate,Unlikely,Not Recovered,No,Yes,5,No
+PV00894,2020-08-13,2020,Hospital,Japan,80,Female,>60,Paracetamol,Analgesic,Oral,250,41,Nausea,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,No,Not Done,1,Yes
+PV00895,2021-11-12,2021,Pharmacist,Canada,45,Male,30-45,Ondansetron,Antiemetic,IV,750,16,Agranulocytosis,Haematological,Serious,Mild,Probable,Recovering,No,Not Done,1,No
+PV00896,2021-01-02,2021,Nurse,Germany,34,Female,30-45,Atorvastatin,Statin,Oral,200,59,Constipation,Gastrointestinal,Non-Serious,Mild,Possible,Fatal,No,Not Done,1,Yes
+PV00897,2020-10-20,2020,Patient,India,66,Male,>60,Heparin,Anticoagulant,IV,200,23,Fatigue,General,Non-Serious,Moderate,Possible,Recovered,No,Not Done,1,No
+PV00898,2021-04-16,2021,Hospital,USA,66,Male,>60,Ondansetron,Antiemetic,IV,750,40,Hypotension,Cardiovascular,Serious,Moderate,Certain,Recovered,Unknown,No,2,No
+PV00899,2021-11-19,2021,Pharmacist,Canada,60,Female,46-60,Metformin,Antidiabetic,Oral,250,26,Insomnia,Neurological,Non-Serious,Moderate,Unlikely,Fatal,Yes,Not Done,3,No
+PV00900,2021-04-22,2021,Hospital,Canada,81,Female,>60,Amlodipine,Calcium Blocker,Oral,750,44,Bleeding,Haematological,Serious,Moderate,Unlikely,Recovering,Yes,No,1,No
+PV00901,2021-08-10,2021,Hospital,UK,66,Female,>60,Warfarin,Anticoagulant,Oral,750,55,Constipation,Gastrointestinal,Non-Serious,Mild,Possible,Fatal,Yes,Not Done,1,Yes
+PV00902,2023-01-12,2023,Nurse,Australia,70,Male,>60,Paracetamol,Analgesic,Oral,750,15,Agranulocytosis,Haematological,Serious,Severe,Probable,Recovered,Unknown,Not Done,0,No
+PV00903,2020-11-28,2020,Pharmacist,Canada,54,Male,46-60,Morphine,Opioid Analgesic,IV,500,19,Insomnia,Neurological,Non-Serious,Mild,Probable,Recovered,No,Yes,3,Yes
+PV00904,2020-01-19,2020,Patient,USA,69,Female,>60,Atorvastatin,Statin,Oral,250,45,Bleeding,Haematological,Serious,Mild,Certain,Recovered,Unknown,Yes,2,No
+PV00905,2020-11-20,2020,Hospital,Germany,51,Male,46-60,Warfarin,Anticoagulant,Oral,200,55,Bleeding,Haematological,Serious,Severe,Possible,Recovered,No,Yes,4,Yes
+PV00906,2023-10-13,2023,Patient,France,27,Male,<30,Atorvastatin,Statin,Oral,100,27,Pruritus,Dermatological,Non-Serious,Severe,Certain,Recovered,No,Not Done,3,No
+PV00907,2020-02-18,2020,Patient,UK,47,Male,46-60,Omeprazole,PPI,Oral,100,9,Vomiting,Gastrointestinal,Non-Serious,Mild,Certain,Recovered,Yes,No,3,No
+PV00908,2023-08-12,2023,Physician,France,78,Male,>60,Insulin Glargine,Antidiabetic,Subcutaneous,750,38,Fatigue,General,Non-Serious,Moderate,Probable,Recovering,Yes,Yes,4,Yes
+PV00909,2020-08-08,2020,Physician,Japan,79,Female,>60,Ibuprofen,NSAID,Oral,1000,43,Constipation,Gastrointestinal,Non-Serious,Moderate,Possible,Recovered,No,Not Done,5,Yes
+PV00910,2022-06-15,2022,Hospital,USA,74,Male,>60,Omeprazole,PPI,Oral,50,7,Dizziness,Neurological,Non-Serious,Mild,Possible,Unknown,Unknown,Not Done,5,No
+PV00911,2021-04-30,2021,Physician,Canada,37,Male,30-45,Lisinopril,ACE Inhibitor,Oral,500,54,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Probable,Recovering,No,Not Done,5,No
+PV00912,2020-01-19,2020,Pharmacist,USA,74,Female,>60,Ondansetron,Antiemetic,IV,100,33,Hypotension,Cardiovascular,Serious,Severe,Certain,Recovering,Yes,Yes,0,No
+PV00913,2023-09-08,2023,Hospital,India,57,Female,46-60,Lisinopril,ACE Inhibitor,Oral,1000,25,QT Prolongation,Cardiovascular,Serious,Moderate,Possible,Recovered,No,Not Done,3,No
+PV00914,2020-04-18,2020,Nurse,France,61,Female,>60,Ciprofloxacin,Antibiotic,Oral,500,34,Headache,Neurological,Non-Serious,Mild,Unclassified,Unknown,Unknown,Yes,2,No
+PV00915,2020-10-01,2020,Patient,Australia,83,Female,>60,Morphine,Opioid Analgesic,IV,250,19,Dizziness,Neurological,Non-Serious,Moderate,Possible,Recovering,Yes,Not Done,2,Yes
+PV00916,2020-11-24,2020,Hospital,Japan,37,Male,30-45,Heparin,Anticoagulant,IV,200,17,Vomiting,Gastrointestinal,Non-Serious,Mild,Possible,Recovering,No,Not Done,2,No
+PV00917,2022-04-16,2022,Nurse,Japan,34,Male,30-45,Morphine,Opioid Analgesic,IV,1000,39,Headache,Neurological,Non-Serious,Severe,Unclassified,Recovered,Yes,No,3,No
+PV00918,2021-03-04,2021,Pharmacist,UK,57,Male,46-60,Warfarin,Anticoagulant,Oral,200,4,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Unlikely,Recovering,No,Not Done,4,No
+PV00919,2020-01-14,2020,Physician,France,68,Male,>60,Morphine,Opioid Analgesic,IV,200,5,QT Prolongation,Cardiovascular,Serious,Moderate,Unclassified,Recovering,No,Not Done,0,No
+PV00920,2020-12-09,2020,Physician,UK,47,Female,46-60,Morphine,Opioid Analgesic,IV,1000,11,Anaphylaxis,Immunological,Serious,Mild,Probable,Recovered,Unknown,No,3,Yes
+PV00921,2020-09-27,2020,Physician,India,26,Female,<30,Ibuprofen,NSAID,Oral,250,28,QT Prolongation,Cardiovascular,Serious,Moderate,Unlikely,Recovering,Unknown,Not Done,2,Yes
+PV00922,2023-09-06,2023,Nurse,Germany,37,Male,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,50,21,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Possible,Recovered,Unknown,No,2,No
+PV00923,2020-04-12,2020,Pharmacist,UK,79,Male,>60,Paracetamol,Analgesic,Oral,100,22,Diarrhoea,Gastrointestinal,Non-Serious,Moderate,Unclassified,Recovering,Unknown,Not Done,1,No
+PV00924,2022-09-15,2022,Pharmacist,Australia,56,Female,46-60,Ondansetron,Antiemetic,IV,250,18,Anaphylaxis,Immunological,Serious,Severe,Possible,Not Recovered,Yes,Not Done,3,No
+PV00925,2022-11-27,2022,Nurse,Canada,35,Male,30-45,Ondansetron,Antiemetic,IV,50,59,Bleeding,Haematological,Serious,Mild,Unlikely,Recovered,Yes,No,2,No
+PV00926,2021-08-16,2021,Physician,Germany,52,Male,46-60,Heparin,Anticoagulant,IV,50,5,Insomnia,Neurological,Non-Serious,Moderate,Possible,Not Recovered,Yes,No,0,Yes
+PV00927,2023-05-12,2023,Hospital,Japan,45,Male,30-45,Warfarin,Anticoagulant,Oral,250,2,Skin Rash,Dermatological,Non-Serious,Moderate,Possible,Recovered,Unknown,No,3,Yes
+PV00928,2023-08-27,2023,Physician,India,55,Male,46-60,Metformin,Antidiabetic,Oral,500,4,Hepatotoxicity,Hepatic,Serious,Severe,Probable,Not Recovered,Unknown,Not Done,3,No
+PV00929,2020-06-26,2020,Pharmacist,Germany,22,Female,<30,Ondansetron,Antiemetic,IV,50,42,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Unclassified,Recovered,Yes,No,1,No
+PV00930,2023-05-04,2023,Nurse,Germany,34,Female,30-45,Ciprofloxacin,Antibiotic,Oral,100,7,Agranulocytosis,Haematological,Serious,Moderate,Possible,Recovering,Unknown,Yes,1,No
+PV00931,2020-11-09,2020,Nurse,UK,62,Female,>60,Ciprofloxacin,Antibiotic,Oral,100,51,Pruritus,Dermatological,Non-Serious,Mild,Unlikely,Recovered,Yes,No,1,No
+PV00932,2021-05-29,2021,Patient,France,49,Female,46-60,Amoxicillin,Antibiotic,Oral,100,22,Constipation,Gastrointestinal,Non-Serious,Moderate,Probable,Recovered,Yes,Yes,4,No
+PV00933,2021-10-18,2021,Pharmacist,Japan,65,Female,>60,Atorvastatin,Statin,Oral,750,7,Anaphylaxis,Immunological,Serious,Mild,Unlikely,Recovered,Unknown,No,0,No
+PV00934,2020-11-20,2020,Patient,Germany,69,Male,>60,Metformin,Antidiabetic,Oral,50,32,Headache,Neurological,Non-Serious,Moderate,Probable,Recovered,No,No,5,Yes
+PV00935,2020-05-31,2020,Nurse,Canada,21,Female,<30,Aspirin,Antiplatelet,Oral,200,59,Tachycardia,Cardiovascular,Serious,Moderate,Possible,Recovered,Yes,Not Done,5,Yes
+PV00936,2022-12-15,2022,Hospital,France,52,Female,46-60,Paracetamol,Analgesic,Oral,100,44,Skin Rash,Dermatological,Non-Serious,Moderate,Certain,Not Recovered,No,No,4,Yes
+PV00937,2020-09-18,2020,Patient,USA,44,Female,30-45,Metformin,Antidiabetic,Oral,100,17,Anaphylaxis,Immunological,Serious,Mild,Probable,Recovering,No,Yes,1,Yes
+PV00938,2020-03-06,2020,Patient,Australia,69,Female,>60,Lisinopril,ACE Inhibitor,Oral,250,52,Tachycardia,Cardiovascular,Serious,Mild,Unlikely,Recovered,Unknown,No,2,No
+PV00939,2022-04-14,2022,Nurse,UK,72,Female,>60,Omeprazole,PPI,Oral,750,35,Skin Rash,Dermatological,Non-Serious,Severe,Unclassified,Unknown,Unknown,Not Done,4,No
+PV00940,2021-11-23,2021,Pharmacist,UK,58,Male,46-60,Aspirin,Antiplatelet,Oral,50,45,Pruritus,Dermatological,Non-Serious,Moderate,Unclassified,Recovered,Yes,No,5,No
+PV00941,2020-09-15,2020,Nurse,India,62,Female,>60,Atorvastatin,Statin,Oral,50,56,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Possible,Fatal,No,No,1,No
+PV00942,2021-06-26,2021,Pharmacist,USA,51,Male,46-60,Lisinopril,ACE Inhibitor,Oral,1000,11,Agranulocytosis,Haematological,Serious,Moderate,Probable,Unknown,No,Yes,3,Yes
+PV00943,2022-01-07,2022,Pharmacist,Australia,74,Male,>60,Heparin,Anticoagulant,IV,1000,50,Bleeding,Haematological,Serious,Moderate,Possible,Recovered,Unknown,Not Done,4,Yes
+PV00944,2020-11-21,2020,Physician,Germany,28,Male,<30,Paracetamol,Analgesic,Oral,250,23,Nausea,Gastrointestinal,Non-Serious,Mild,Unlikely,Not Recovered,No,Not Done,5,Yes
+PV00945,2020-02-18,2020,Physician,Japan,54,Male,46-60,Morphine,Opioid Analgesic,IV,200,52,Anaphylaxis,Immunological,Serious,Mild,Unlikely,Recovered,No,Not Done,1,Yes
+PV00946,2023-10-29,2023,Physician,France,55,Male,46-60,Heparin,Anticoagulant,IV,50,53,Anaphylaxis,Immunological,Serious,Severe,Possible,Recovered,Unknown,Not Done,1,No
+PV00947,2023-08-16,2023,Physician,France,65,Male,>60,Lisinopril,ACE Inhibitor,Oral,200,18,Tachycardia,Cardiovascular,Serious,Mild,Probable,Recovering,No,Not Done,1,Yes
+PV00948,2021-05-28,2021,Physician,USA,45,Female,30-45,Amoxicillin,Antibiotic,Oral,200,30,Vomiting,Gastrointestinal,Non-Serious,Moderate,Probable,Unknown,Unknown,Not Done,3,No
+PV00949,2022-01-12,2022,Pharmacist,Japan,70,Female,>60,Metformin,Antidiabetic,Oral,100,45,Nephrotoxicity,Renal,Serious,Moderate,Possible,Recovered,Yes,Yes,4,Yes
+PV00950,2020-05-07,2020,Pharmacist,USA,44,Female,30-45,Atorvastatin,Statin,Oral,200,7,Nephrotoxicity,Renal,Serious,Mild,Probable,Recovered,No,No,3,No
+PV00951,2020-08-11,2020,Physician,Canada,70,Male,>60,Ciprofloxacin,Antibiotic,Oral,200,26,Bleeding,Haematological,Serious,Moderate,Possible,Unknown,Unknown,Yes,5,No
+PV00952,2022-11-28,2022,Hospital,Japan,68,Female,>60,Lisinopril,ACE Inhibitor,Oral,200,4,Nephrotoxicity,Renal,Serious,Moderate,Unlikely,Recovering,Yes,No,2,No
+PV00953,2023-05-11,2023,Nurse,USA,75,Female,>60,Paracetamol,Analgesic,Oral,750,27,Skin Rash,Dermatological,Non-Serious,Mild,Possible,Recovered,Yes,Not Done,1,No
+PV00954,2023-02-08,2023,Hospital,USA,53,Male,46-60,Lisinopril,ACE Inhibitor,Oral,250,18,Hypotension,Cardiovascular,Serious,Severe,Possible,Recovering,No,No,3,No
+PV00955,2020-10-07,2020,Pharmacist,Australia,18,Female,<30,Metformin,Antidiabetic,Oral,100,43,Agranulocytosis,Haematological,Serious,Moderate,Certain,Recovered,Yes,Not Done,1,No
+PV00956,2022-08-27,2022,Physician,India,81,Male,>60,Warfarin,Anticoagulant,Oral,500,5,Insomnia,Neurological,Non-Serious,Severe,Possible,Not Recovered,Unknown,Yes,1,No
+PV00957,2021-05-16,2021,Hospital,Australia,53,Female,46-60,Omeprazole,PPI,Oral,750,21,Headache,Neurological,Non-Serious,Mild,Unclassified,Recovered,No,No,1,Yes
+PV00958,2022-10-02,2022,Nurse,UK,22,Male,<30,Ondansetron,Antiemetic,IV,50,26,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Possible,Not Recovered,Yes,No,3,Yes
+PV00959,2023-07-08,2023,Hospital,France,43,Female,30-45,Metformin,Antidiabetic,Oral,200,15,QT Prolongation,Cardiovascular,Serious,Moderate,Certain,Recovering,Unknown,No,3,No
+PV00960,2022-05-12,2022,Physician,Australia,64,Male,>60,Ibuprofen,NSAID,Oral,100,13,Skin Rash,Dermatological,Non-Serious,Moderate,Possible,Recovered,Unknown,Yes,5,No
+PV00961,2023-01-18,2023,Physician,India,44,Male,30-45,Amlodipine,Calcium Blocker,Oral,250,58,Nausea,Gastrointestinal,Non-Serious,Moderate,Probable,Unknown,Yes,Not Done,0,No
+PV00962,2021-04-30,2021,Hospital,Canada,81,Female,>60,Lisinopril,ACE Inhibitor,Oral,200,21,Nephrotoxicity,Renal,Serious,Mild,Possible,Recovered,Unknown,Not Done,3,No
+PV00963,2022-12-17,2022,Pharmacist,India,25,Male,<30,Ondansetron,Antiemetic,IV,100,46,Bleeding,Haematological,Serious,Moderate,Probable,Recovering,Yes,Yes,5,Yes
+PV00964,2023-11-18,2023,Nurse,UK,43,Male,30-45,Ciprofloxacin,Antibiotic,Oral,100,29,Pruritus,Dermatological,Non-Serious,Moderate,Unlikely,Recovered,Unknown,Yes,4,No
+PV00965,2023-12-19,2023,Patient,France,40,Male,30-45,Heparin,Anticoagulant,IV,50,40,Fatigue,General,Non-Serious,Mild,Possible,Recovered,Yes,No,5,No
+PV00966,2022-09-14,2022,Nurse,France,46,Male,46-60,Aspirin,Antiplatelet,Oral,100,28,Headache,Neurological,Non-Serious,Moderate,Possible,Fatal,No,Yes,1,No
+PV00967,2022-05-22,2022,Hospital,Japan,53,Male,46-60,Paracetamol,Analgesic,Oral,200,27,Hypotension,Cardiovascular,Serious,Moderate,Probable,Not Recovered,Yes,No,2,Yes
+PV00968,2022-04-21,2022,Nurse,Australia,18,Female,<30,Metformin,Antidiabetic,Oral,1000,42,QT Prolongation,Cardiovascular,Serious,Mild,Probable,Not Recovered,Yes,No,4,No
+PV00969,2023-09-11,2023,Physician,India,75,Female,>60,Lisinopril,ACE Inhibitor,Oral,100,53,Muscle Pain,Musculoskeletal,Non-Serious,Moderate,Possible,Not Recovered,No,Not Done,3,No
+PV00970,2022-03-15,2022,Nurse,France,39,Female,30-45,Amlodipine,Calcium Blocker,Oral,750,20,Diarrhoea,Gastrointestinal,Non-Serious,Severe,Probable,Recovering,Yes,No,0,No
+PV00971,2020-04-26,2020,Patient,Germany,18,Male,<30,Lisinopril,ACE Inhibitor,Oral,100,52,QT Prolongation,Cardiovascular,Serious,Severe,Probable,Not Recovered,No,No,2,No
+PV00972,2022-04-24,2022,Patient,France,81,Male,>60,Amoxicillin,Antibiotic,Oral,500,1,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Unclassified,Unknown,Yes,No,3,No
+PV00973,2020-08-30,2020,Pharmacist,Germany,33,Female,30-45,Omeprazole,PPI,Oral,1000,54,Hepatotoxicity,Hepatic,Serious,Severe,Possible,Recovered,No,Not Done,0,Yes
+PV00974,2021-01-31,2021,Pharmacist,UK,60,Male,46-60,Insulin Glargine,Antidiabetic,Subcutaneous,100,10,Agranulocytosis,Haematological,Serious,Mild,Unclassified,Unknown,Unknown,No,1,Yes
+PV00975,2022-11-28,2022,Pharmacist,Germany,76,Female,>60,Ondansetron,Antiemetic,IV,200,3,QT Prolongation,Cardiovascular,Serious,Mild,Unlikely,Recovered,Unknown,Yes,1,Yes
+PV00976,2020-10-02,2020,Pharmacist,UK,49,Female,46-60,Ibuprofen,NSAID,Oral,750,50,Tachycardia,Cardiovascular,Serious,Moderate,Probable,Recovering,Unknown,Yes,3,Yes
+PV00977,2021-06-30,2021,Pharmacist,USA,73,Male,>60,Ibuprofen,NSAID,Oral,500,48,QT Prolongation,Cardiovascular,Serious,Severe,Probable,Recovering,Unknown,Yes,1,No
+PV00978,2023-09-10,2023,Physician,Australia,82,Female,>60,Warfarin,Anticoagulant,Oral,1000,51,Anaphylaxis,Immunological,Serious,Mild,Possible,Recovered,Yes,Not Done,4,Yes
+PV00979,2020-03-08,2020,Nurse,USA,53,Female,46-60,Ciprofloxacin,Antibiotic,Oral,1000,36,Vomiting,Gastrointestinal,Non-Serious,Mild,Probable,Recovered,Yes,Not Done,1,Yes
+PV00980,2020-03-06,2020,Physician,UK,39,Male,30-45,Heparin,Anticoagulant,IV,500,21,Fatigue,General,Non-Serious,Mild,Certain,Recovered,Unknown,Yes,4,Yes
+PV00981,2021-08-24,2021,Patient,France,71,Male,>60,Morphine,Opioid Analgesic,IV,750,21,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Recovered,Unknown,No,5,Yes
+PV00982,2020-04-10,2020,Pharmacist,USA,66,Female,>60,Atorvastatin,Statin,Oral,1000,2,Hepatotoxicity,Hepatic,Serious,Moderate,Possible,Unknown,Yes,No,2,No
+PV00983,2022-05-20,2022,Nurse,Canada,75,Male,>60,Ondansetron,Antiemetic,IV,1000,58,Nausea,Gastrointestinal,Non-Serious,Mild,Unlikely,Recovered,No,Not Done,2,Yes
+PV00984,2023-11-12,2023,Nurse,Canada,33,Female,30-45,Metformin,Antidiabetic,Oral,750,12,Tachycardia,Cardiovascular,Serious,Moderate,Probable,Recovered,Unknown,Not Done,4,Yes
+PV00985,2023-01-02,2023,Pharmacist,UK,49,Female,46-60,Atorvastatin,Statin,Oral,1000,43,Muscle Pain,Musculoskeletal,Non-Serious,Mild,Unlikely,Not Recovered,No,No,0,No
+PV00986,2020-01-09,2020,Nurse,UK,35,Female,30-45,Morphine,Opioid Analgesic,IV,50,57,Stevens-Johnson Syndrome,Dermatological,Serious,Mild,Probable,Recovered,Yes,Not Done,5,Yes
+PV00987,2020-06-05,2020,Pharmacist,Japan,59,Female,46-60,Metformin,Antidiabetic,Oral,250,15,Anaphylaxis,Immunological,Serious,Mild,Possible,Recovered,Yes,No,3,Yes
+PV00988,2021-09-17,2021,Hospital,Australia,31,Male,30-45,Insulin Glargine,Antidiabetic,Subcutaneous,750,42,Dizziness,Neurological,Non-Serious,Mild,Certain,Unknown,No,No,3,No
+PV00989,2020-04-21,2020,Patient,UK,75,Female,>60,Ciprofloxacin,Antibiotic,Oral,50,25,Anaphylaxis,Immunological,Serious,Severe,Certain,Recovered,Unknown,No,0,No
+PV00990,2021-06-03,2021,Patient,Japan,69,Female,>60,Insulin Glargine,Antidiabetic,Subcutaneous,750,44,Pruritus,Dermatological,Non-Serious,Moderate,Possible,Unknown,Yes,No,4,Yes
+PV00991,2020-08-21,2020,Pharmacist,Australia,26,Female,<30,Aspirin,Antiplatelet,Oral,250,32,Fatigue,General,Non-Serious,Moderate,Possible,Recovered,Yes,Yes,4,No
+PV00992,2021-04-18,2021,Physician,Australia,20,Male,<30,Amlodipine,Calcium Blocker,Oral,50,57,Anaphylaxis,Immunological,Serious,Mild,Certain,Recovered,Yes,No,2,No
+PV00993,2021-08-02,2021,Patient,Australia,63,Male,>60,Amlodipine,Calcium Blocker,Oral,1000,25,Headache,Neurological,Non-Serious,Moderate,Unclassified,Recovered,Unknown,Not Done,0,No
+PV00994,2022-03-19,2022,Patient,India,19,Male,<30,Metformin,Antidiabetic,Oral,250,44,Vomiting,Gastrointestinal,Non-Serious,Mild,Possible,Unknown,No,No,1,Yes
+PV00995,2023-02-03,2023,Patient,Australia,75,Male,>60,Ondansetron,Antiemetic,IV,200,44,Insomnia,Neurological,Non-Serious,Moderate,Unclassified,Recovered,Unknown,Not Done,1,Yes
+PV00996,2022-12-30,2022,Patient,Germany,47,Male,46-60,Ciprofloxacin,Antibiotic,Oral,50,6,Nephrotoxicity,Renal,Serious,Moderate,Probable,Recovered,No,No,0,Yes
+PV00997,2023-05-06,2023,Physician,India,41,Female,30-45,Atorvastatin,Statin,Oral,50,43,QT Prolongation,Cardiovascular,Serious,Mild,Unlikely,Not Recovered,No,Yes,3,No
+PV00998,2021-06-06,2021,Hospital,Japan,83,Male,>60,Amoxicillin,Antibiotic,Oral,200,39,Stevens-Johnson Syndrome,Dermatological,Serious,Severe,Probable,Recovering,Unknown,Not Done,3,No
+PV00999,2021-07-09,2021,Nurse,France,63,Female,>60,Heparin,Anticoagulant,IV,750,22,Tachycardia,Cardiovascular,Serious,Mild,Possible,Recovered,Unknown,No,4,No
+PV01000,2023-07-11,2023,Pharmacist,France,47,Male,46-60,Heparin,Anticoagulant,IV,500,34,Skin Rash,Dermatological,Non-Serious,Mild,Unclassified,Fatal,Unknown,No,0,Yes

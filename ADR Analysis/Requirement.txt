@@ -1,0 +1,5 @@
+Power BI (Dashboard & Visualization)
+Google Colab (Python Development)
+Pandas, NumPy
+Matplotlib, Seaborn
+YData Profiling (EDA Report)
